@@ -1,4 +1,4 @@
-name: HSK 3급 1분 중국어 웹페이지 자동 업데이트 & 알림
+name: HSK 3급 1분 중국어 웹페이지 자동 업데이트
 
 on:
   schedule:
@@ -26,19 +26,18 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install edge-tts
+      - name: Install TTS dependencies
         run: pip install -r requirements.txt
 
       - name: Build next episode audio & web data
         run: |
           if [ -n "${{ github.event.inputs.topic_id }}" ]; then
-            python3 run_hsk3.py --topic-id "${{ github.event.inputs.topic_id }}" --build-only --force
+            python3 run_hsk3.py --topic-id "${{ github.event.inputs.topic_id }}" --force
           else
-            python3 run_hsk3.py --build-only
+            python3 run_hsk3.py
           fi
 
       - name: Commit & push updated website (GitHub Pages)
-        id: push_site
         run: |
           git config user.name "hsk3-conv-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -46,21 +45,5 @@ jobs:
           if ! git diff --cached --quiet; then
             EP=$(python3 -c "import json; print(json.load(open('history.json'))['episode'])")
             git commit -m "feat: publish HSK3 EP.${EP} web & audio"
-            git push
-            echo "published=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "published=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Notify Telegram with interactive web button
-        if: steps.push_site.outputs.published == 'true'
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          python3 run_hsk3.py --notify-only --wait-pages
-          git add history.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: record Telegram delivery status"
             git push
           fi
