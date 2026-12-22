@@ -1,0 +1,61 @@
+name: HSK 3급 1분 중국어 회화 자동 발송
+
+on:
+  schedule:
+    # 매주 월·수·금 오전 9:00 KST (UTC 00:00 Mon, Wed, Fri)
+    - cron: '0 0 * * 1,3,5'
+  workflow_dispatch:
+    inputs:
+      topic_id:
+        description: '특정 주제 ID 수동 발송 (비워두면 다음 미발송 주제 자동 선정)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  hsk3-conv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install CJK & Pinyin diacritic fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-noto-core
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright & Chromium
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Generate conversation card & send to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.topic_id }}" ]; then
+            python3 run_hsk3.py --topic-id "${{ github.event.inputs.topic_id }}" --force
+          else
+            python3 run_hsk3.py
+          fi
+
+      - name: Commit updated history
+        run: |
+          git config user.name "hsk3-conv-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add history.json
+          if ! git diff --cached --quiet; then
+            EP=$(python3 -c "import json; print(json.load(open('history.json'))['episode'])")
+            git commit -m "chore: record EP.${EP} HSK3 delivery"
+            git push
+          fi

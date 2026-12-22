@@ -1,0 +1,2426 @@
+[
+  {
+    "id": "travel_immigration",
+    "category": "여행",
+    "title_ko": "공항 입국 심사",
+    "title_zh": "机场入境检查",
+    "title_pinyin": "Jīchǎng rùjìng jiǎnchá",
+    "dialogue": [
+      {
+        "speaker": "심사관",
+        "zh": "您好，请把您的护照和入境卡给我看一下。",
+        "pinyin": "Nín hǎo, qǐng bǎ nín de hùzhào hé rùjìngkǎ gěi wǒ kàn yīxià.",
+        "ko": "안녕하세요, 여권과 입국신고서를 좀 보여 주세요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "好的，给您。入境卡我已经填好了。",
+        "pinyin": "Hǎo de, gěi nín. Rùjìngkǎ wǒ yǐjīng tiánhǎo le.",
+        "ko": "네, 여기 있습니다. 입국신고서는 이미 다 작성했어요."
+      },
+      {
+        "speaker": "심사관",
+        "zh": "请问您这次来中国是旅游还是工作？",
+        "pinyin": "Qǐngwèn nín zhè cì lái Zhōngguó shì lǚyóu háishi gōngzuò?",
+        "ko": "이번에 중국에는 여행으로 오셨나요, 아니면 일하러 오셨나요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "我是来旅游的，这是我第二次来中国。",
+        "pinyin": "Wǒ shì lái lǚyóu de, zhè shì wǒ dì-èr cì lái Zhōngguó.",
+        "ko": "여행하러 왔어요. 이번이 중국에 두 번째 방문입니다."
+      },
+      {
+        "speaker": "심사관",
+        "zh": "您打算在这里待几天？住在哪家酒店？",
+        "pinyin": "Nín dǎsuàn zài zhèlǐ dāi jǐ tiān? Zhù zài nǎ jiā jiǔdiàn?",
+        "ko": "여기서 며칠 머무를 예정이신가요? 어느 호텔에 묵으시나요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "我打算待五天，住在市中心的和平酒店。这是我的回程机票。",
+        "pinyin": "Wǒ dǎsuàn dāi wǔ tiān, zhù zài shìzhōngxīn de Hépíng Jiǔdiàn. Zhè shì wǒ de huíchéng jīpiào.",
+        "ko": "닷새 머무를 예정이고, 시내 중심에 있는 허핑 호텔에 묵어요. 여기 귀국 항공권입니다."
+      },
+      {
+        "speaker": "심사관",
+        "zh": "没问题，请看摄像头，再按一下右手食指。",
+        "pinyin": "Méi wèntí, qǐng kàn shèxiàngtóu, zài àn yīxià yòushǒu shízhǐ.",
+        "ko": "문제없습니다. 카메라를 보시고 오른손 검지를 살짝 눌러 주세요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "好的，按好了。谢谢您！",
+        "pinyin": "Hǎo de, ànhǎo le. Xièxie nín!",
+        "ko": "네, 눌렀습니다. 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "护照",
+        "pinyin": "hùzhào",
+        "meaning": "여권",
+        "tip": "hù와 zhào 모두 4성이므로 또박또박 내리꽂듯 읽고, zh는 혀끝을 말아 권설음으로 발음하세요."
+      },
+      {
+        "hanzi": "旅游",
+        "pinyin": "lǚyóu",
+        "meaning": "여행, 여행하다",
+        "tip": "lǚ의 ü는 입술을 둥글게 오므린 채 '이' 소리를 내며 3성으로 낮게 깔아 주세요."
+      },
+      {
+        "hanzi": "打算",
+        "pinyin": "dǎsuàn",
+        "meaning": "~할 계획이다, 예정하다",
+        "tip": "3성(dǎ) 뒤에 4성(suàn)이 오므로 dǎ는 반3성으로 낮게만 내리고 suàn을 힘 있게 읽으세요."
+      },
+      {
+        "hanzi": "回程机票",
+        "pinyin": "huíchéng jīpiào",
+        "meaning": "귀국 항공권, 돌아가는 비행기 표",
+        "tip": "huíchéng / jīpiào로 두 음절씩 끊어 읽고, chéng은 혀를 말아 숨을 거세게 내쉬세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_cafe_order",
+    "category": "일상",
+    "title_ko": "카페에서 음료 주문하기",
+    "title_zh": "在咖啡馆点单",
+    "title_pinyin": "Zài kāfēiguǎn diǎndān",
+    "dialogue": [
+      {
+        "speaker": "직원",
+        "zh": "欢迎光临！请问您今天想喝点儿什么？",
+        "pinyin": "Huānyíng guānglín! Qǐngwèn nín jīntiān xiǎng hē diǎnr shénme?",
+        "ko": "어서 오세요! 오늘 무엇을 드시겠어요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "你好，我要一杯冰拿铁，再来一块巧克力蛋糕。",
+        "pinyin": "Nǐhǎo, wǒ yào yī bēi bīng nátiě, zài lái yī kuài qiǎokèlì dàngāo.",
+        "ko": "안녕하세요, 아이스 라떼 한 잔이랑 초콜릿 케이크 한 조각 주세요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "好的。您的冰拿铁要大杯还是中杯？需要加糖吗？",
+        "pinyin": "Hǎo de. Nín de bīng nátiě yào dàbēi háishi zhōngbēi? Xūyào jiātáng ma?",
+        "ko": "네. 아이스 라떼는 라지 사이즈로 하시겠어요, 미디엄으로 하시겠어요? 설탕은 넣으실까요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "中杯就可以了。我不喜欢太甜的，请少放冰，不要糖。",
+        "pinyin": "Zhōngbēi jiù kěyǐ le. Wǒ bù xǐhuan tài tián de, qǐng shǎo fàng bīng, bù yào táng.",
+        "ko": "미디엄이면 충분해요. 너무 단 건 싫어해서 얼음은 적게, 설탕은 빼 주세요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "明白了，中杯冰拿铁少冰无糖。您是在这儿喝还是打包？",
+        "pinyin": "Míngbai le, zhōngbēi bīng nátiě shǎobīng wútáng. Nín shì zài zhèr hē háishi dǎbāo?",
+        "ko": "알겠습니다, 미디엄 아이스 라떼 얼음 적게, 무가당이요. 매장에서 드시나요, 포장하시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "在这儿喝，我一会儿还要等一个朋友。一共多少钱？",
+        "pinyin": "Zài zhèr hē, wǒ yīhuìr hái yào děng yī gè péngyou. Yīgòng duōshao qián?",
+        "ko": "여기서 마실게요, 이따가 친구를 한 명 기다려야 해서요. 모두 얼마인가요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "一共四十八块。您可以扫这边的二维码付款，请到旁边稍等一下。",
+        "pinyin": "Yīgòng sìshíbā kuài. Nín kěyǐ sǎo zhèbiān de èrwéimǎ fùkuǎn, qǐng dào pángbiān shāoděng yīxià.",
+        "ko": "모두 48위안입니다. 여기 QR코드를 스캔해서 결제하시면 되고, 옆에서 잠시만 기다려 주세요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "点儿",
+        "pinyin": "diǎnr",
+        "meaning": "조금, 약간",
+        "tip": "얼화(儿)가 붙어 '디엔얼'이 아니라 혀끝을 말며 '디알(diǎnr)'처럼 한 음절로 매끄럽게 발음하세요."
+      },
+      {
+        "hanzi": "还是",
+        "pinyin": "háishi",
+        "meaning": "(의문문에서) ~인지 아니면 ~인지",
+        "tip": "뒤의 是(shi)는 경성으로 힘을 빼고 가볍게 이어 읽으세요."
+      },
+      {
+        "hanzi": "打包",
+        "pinyin": "dǎbāo",
+        "meaning": "포장하다, 테이크아웃하다",
+        "tip": "dǎ(3성)를 끝까지 올리지 말고 낮게 반3성으로 깐 뒤 bāo(1성)를 높게 연결하세요."
+      },
+      {
+        "hanzi": "一会儿",
+        "pinyin": "yīhuìr",
+        "meaning": "잠시 후, 이따가",
+        "tip": "一(yī)는 4성(huìr) 앞에서 2성(yíhuìr)으로 변조해 읽는 것이 자연스럽습니다."
+      }
+    ]
+  },
+  {
+    "id": "travel_hotel_checkin",
+    "category": "여행",
+    "title_ko": "호텔 체크인",
+    "title_zh": "办理酒店入住",
+    "title_pinyin": "Bànlǐ jiǔdiàn rùzhù",
+    "dialogue": [
+      {
+        "speaker": "손님",
+        "zh": "你好，我在网上订了一间房，现在可以办理入住吗？",
+        "pinyin": "Nǐ hǎo, wǒ zài wǎngshang dìng le yī jiān fáng, xiànzài kěyǐ bànlǐ rùzhù ma?",
+        "ko": "안녕하세요, 인터넷으로 방을 하나 예약했는데 지금 체크인할 수 있을까요?"
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "您好，欢迎光临！请问您贵姓？请把护照给我一下。",
+        "pinyin": "Nín hǎo, huānyíng guānglín! Qǐngwèn nín guìxìng? Qǐng bǎ hùzhào gěi wǒ yīxià.",
+        "ko": "안녕하세요, 어서 오세요! 성함이 어떻게 되시나요? 여권을 잠시 주시겠어요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "我姓金，叫金智勋，订的是大床房，住三个晚上。",
+        "pinyin": "Wǒ xìng Jīn, jiào Jīn Zhìxūn, dìng de shì dàchuángfáng, zhù sān gè wǎnshang.",
+        "ko": "성은 김이고 김지훈입니다. 더블룸으로 3박 예약했어요."
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "查到了，房费您已经在网上付过了。需要一间安静一点儿的房间吗？",
+        "pinyin": "Chádào le, fángfèi nín yǐjīng zài wǎngshang fùguo le. Xūyào yī jiān ānjìng yīdiǎnr de fángjiān ma?",
+        "ko": "확인되었습니다. 숙박비는 이미 온라인으로 결제하셨네요. 좀 조용한 방을 원하시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "是的，如果高一点儿的楼层有空房，就更好了。早餐包含吗？",
+        "pinyin": "Shì de, rúguǒ gāo yīdiǎnr de lóucéng yǒu kōngfáng, jiù gèng hǎo le. Zǎocān bāohán ma?",
+        "ko": "네, 좀 높은 층에 빈 방이 있으면 더 좋겠어요. 조식은 포함인가요?"
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "包含的，每天早上七点到十点在二楼餐厅。这是您的房卡，房间在十二楼。",
+        "pinyin": "Bāohán de, měitiān zǎoshang qī diǎn dào shí diǎn zài èr lóu cāntīng. Zhè shì nín de fángkǎ, fángjiān zài shí'èr lóu.",
+        "ko": "포함입니다. 매일 아침 7시부터 10시까지 2층 식당에서 드실 수 있어요. 여기 객실 카드고, 방은 12층입니다."
+      },
+      {
+        "speaker": "손님",
+        "zh": "太好了，谢谢！电梯在右边吗？",
+        "pinyin": "Tài hǎo le, xièxie! Diàntī zài yòubian ma?",
+        "ko": "정말 좋네요, 감사합니다! 엘리베이터는 오른쪽에 있나요?"
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "对，直走向右拐就是。祝您入住愉快！",
+        "pinyin": "Duì, zhízǒu xiàng yòu guǎi jiù shì. Zhù nín rùzhù yúkuài!",
+        "ko": "네, 직진해서 오른쪽으로 돌면 바로 있습니다. 편안한 투숙 되세요!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "办理入住",
+        "pinyin": "bànlǐ rùzhù",
+        "meaning": "체크인하다, 입실 수속을 밟다",
+        "tip": "bànlǐ(4-3) / rùzhù(4-4)로 나누어 읽으며 rù는 혀를 말아 부드럽게 발음하세요."
+      },
+      {
+        "hanzi": "包含",
+        "pinyin": "bāohán",
+        "meaning": "포함하다",
+        "tip": "bāo는 1성으로 높고 평평하게 유지한 뒤 hán을 2성으로 매끄럽게 올려 주세요."
+      },
+      {
+        "hanzi": "房卡",
+        "pinyin": "fángkǎ",
+        "meaning": "객실 카드키",
+        "tip": "fáng의 f는 윗니로 아랫입술을 가볍게 스치며 발음하고 kǎ는 숨을 강하게 내쉬세요."
+      },
+      {
+        "hanzi": "电梯",
+        "pinyin": "diàntī",
+        "meaning": "엘리베이터",
+        "tip": "diàn(4성)에서 힘 있게 내린 뒤 tī(1성)를 높게 올려 대비를 살려 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_hospital_cold",
+    "category": "일상",
+    "title_ko": "병원에서 감기 진료받기",
+    "title_zh": "去医院看感冒",
+    "title_pinyin": "Qù yīyuàn kàn gǎnmào",
+    "dialogue": [
+      {
+        "speaker": "의사",
+        "zh": "请坐。你哪儿不舒服？这种情况有几天了？",
+        "pinyin": "Qǐng zuò. Nǐ nǎr bù shūfu? Zhè zhǒng qíngkuàng yǒu jǐ tiān le?",
+        "ko": "앉으세요. 어디가 불편하신가요? 이런 증상이 며칠이나 됐나요?"
+      },
+      {
+        "speaker": "환자",
+        "zh": "医生，我从前天开始头疼，一直咳嗽，嗓子也非常疼。",
+        "pinyin": "Yīshēng, wǒ cóng qiántiān kāishǐ tóuténg, yīzhí késou, sǎngzi yě fēicháng téng.",
+        "ko": "선생님, 그저께부터 머리가 아프고 계속 기침이 나는데 목도 아주 아파요."
+      },
+      {
+        "speaker": "의사",
+        "zh": "量过体温了吗？有没有发烧或者流鼻涕？",
+        "pinyin": "Liáng guo tǐwēn le ma? Yǒu méiyǒu fāshāo huòzhě liú bítì?",
+        "ko": "체온은 재 보셨나요? 열이 나거나 콧물이 흐르지는 않나요?"
+      },
+      {
+        "speaker": "환자",
+        "zh": "今天早上量了一下，三十七度八，有点儿低烧，晚上也睡不好。",
+        "pinyin": "Jīntiān zǎoshang liáng le yīxià, sānshíqī dù bā, yǒudiǎnr dīshāo, wǎnshang yě shuì bù hǎo.",
+        "ko": "오늘 아침에 재 보니 37.8도로 미열이 좀 있고, 밤에도 잠을 잘 못 자요."
+      },
+      {
+        "speaker": "의사",
+        "zh": "来，张开嘴我看看你的嗓子。嗯，有点儿红肿，是普通感冒。",
+        "pinyin": "Lái, zhāngkāi zuǐ wǒ kànkan nǐ de sǎngzi. Èn, yǒudiǎnr hóngzhǒng, shì pǔtōng gǎnmào.",
+        "ko": "자, 입을 벌려 보세요, 목 좀 볼게요. 음, 조금 부었네요, 일반 감기입니다."
+      },
+      {
+        "speaker": "환자",
+        "zh": "严不严重？需要打针吗？我明天还得去公司上班。",
+        "pinyin": "Yán bù yánzhòng? Xūyào dǎzhēn ma? Wǒ míngtiān hái děi qù gōngsī shàngbān.",
+        "ko": "심한가요? 주사를 맞아야 하나요? 내일도 회사에 출근해야 해서요."
+      },
+      {
+        "speaker": "의사",
+        "zh": "不严重，不用打针。我给你开点儿感冒药，一天吃三次，饭后吃。",
+        "pinyin": "Bù yánzhòng, bù yòng dǎzhēn. Wǒ gěi nǐ kāi diǎnr gǎnmàoyào, yī tiān chī sāncì, fànhòu chī.",
+        "ko": "심하지 않으니 주사는 안 맞아도 돼요. 감기약을 좀 처방해 드릴 테니 하루 세 번 식후에 드세요."
+      },
+      {
+        "speaker": "환자",
+        "zh": "好的，谢谢医生。我回家一定多喝热水，好好休息。",
+        "pinyin": "Hǎo de, xièxie yīshēng. Wǒ huíjiā yīdìng duō hē rèshuǐ, hǎohāo xiūxi.",
+        "ko": "네, 감사합니다 선생님. 집에 가서 꼭 따뜻한 물을 많이 마시고 푹 쉴게요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "不舒服",
+        "pinyin": "bù shūfu",
+        "meaning": "몸이 안 좋다, 불편하다",
+        "tip": "服(fu)는 경성으로 짧게 발음하고, 舒(shū)는 혀를 말아 올리는 권설음으로 내세요."
+      },
+      {
+        "hanzi": "一直",
+        "pinyin": "yīzhí",
+        "meaning": "계속, 줄곧",
+        "tip": "一(yī)는 2성(zhí) 앞에서 4성(yìzhí)으로 변조해 또렷하게 발음하세요."
+      },
+      {
+        "hanzi": "咳嗽",
+        "pinyin": "késou",
+        "meaning": "기침하다",
+        "tip": "앞 글자 ké(2성)를 올려 읽은 뒤 뒤의 sou는 경성으로 가볍게 떨어뜨리세요."
+      },
+      {
+        "hanzi": "打针",
+        "pinyin": "dǎzhēn",
+        "meaning": "주사를 맞다",
+        "tip": "dǎ(반3성) 뒤에 권설음 zhēn(1성)을 높고 길게 이어 발음하세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_restaurant_order",
+    "category": "여행",
+    "title_ko": "식당에서 음식 주문하기",
+    "title_zh": "在餐厅点菜",
+    "title_pinyin": "Zài cāntīng diǎncài",
+    "dialogue": [
+      {
+        "speaker": "직원",
+        "zh": "欢迎光临！请问您几位？这边请坐。",
+        "pinyin": "Huānyíng guānglín! Qǐngwèn nín jǐ wèi? Zhèbiān qǐng zuò.",
+        "ko": "어서 오세요! 몇 분이신가요? 이쪽으로 앉으세요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "两位，谢谢。可以给我们看一下菜单吗？",
+        "pinyin": "Liǎng wèi, xièxie. Kěyǐ gěi wǒmen kàn yīxià càidān ma?",
+        "ko": "두 명이에요, 감사합니다. 메뉴판 좀 볼 수 있을까요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "好的，请看。或者您也可以扫桌上的二维码点菜。",
+        "pinyin": "Hǎo de, qǐng kàn. Huòzhě nín yě kěyǐ sǎo zhuōshang de èrwéimǎ diǎncài.",
+        "ko": "네, 여기 있습니다. 아니면 테이블 위 QR코드를 스캔해서 주문하셔도 돼요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "请问这里有什么特色菜？我以前没吃过正宗的川菜。",
+        "pinyin": "Qǐngwèn zhèlǐ yǒu shénme tèsècài? Wǒ yǐqián méi chīguo zhèngzōng de Chuāncài.",
+        "ko": "여기 대표 메뉴가 뭐가 있나요? 예전에 정통 사천요리를 먹어 본 적이 없어요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "宫保鸡丁和麻婆豆腐都很受欢迎。你们能吃辣吗？",
+        "pinyin": "Gōngbǎo Jīdīng hé Mápó Dòufu dōu hěn shòu huānyíng. Nǐmen néng chī là ma?",
+        "ko": "궁바오지딩과 마파두부가 둘 다 인기가 많아요. 매운 음식 잘 드시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "不太能吃辣，可以做得微辣一点儿吗？另外不要放香菜。",
+        "pinyin": "Bù tài néng chī là, kěyǐ zuò de wēilà yīdiǎnr ma? Lìngwài bù yào fàng xiāngcài.",
+        "ko": "매운 걸 잘 못 먹는데 조금만 맵게 해 주실 수 있나요? 그리고 고수는 빼 주세요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "没问题，微辣、不放香菜。还要点饮料或者米饭吗？",
+        "pinyin": "Méi wèntí, wēilà, bù fàng xiāngcài. Hái yào diǎn yǐnliào huòzhě mǐfàn ma?",
+        "ko": "알겠습니다, 약간 맵게 하고 고수 빼 드릴게요. 음료나 공깃밥도 주문하시겠어요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "来两碗米饭和一壶热茶吧，先点这些。",
+        "pinyin": "Lái liǎng wǎn mǐfàn hé yī hú rèchá ba, xiān diǎn zhèxiē.",
+        "ko": "공깃밥 두 그릇이랑 따뜻한 차 한 주전자 주세요. 우선 이것만 시킬게요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "点菜",
+        "pinyin": "diǎncài",
+        "meaning": "음식을 주문하다",
+        "tip": "diǎn(3성)은 4성(cài) 앞에서 반3성으로 낮게 끊어 읽고, cài는 숨을 세게 내뱉으세요."
+      },
+      {
+        "hanzi": "特色菜",
+        "pinyin": "tèsècài",
+        "meaning": "대표 요리, 특선 요리",
+        "tip": "세 음절 모두 4성이므로 각 음절을 또렷하게 끊어 읽되 마지막 cài에 강세를 두세요."
+      },
+      {
+        "hanzi": "微辣",
+        "pinyin": "wēilà",
+        "meaning": "약간 매운맛",
+        "tip": "wēi(1성)를 높고 안정적으로 낸 뒤 là(4성)를 짧고 강하게 내려 발음하세요."
+      },
+      {
+        "hanzi": "不要放香菜",
+        "pinyin": "bù yào fàng xiāngcài",
+        "meaning": "고수를 넣지 마세요",
+        "tip": "不(bù) 뒤에 4성 yào가 오므로 실제 발음은 2성(bú yào)으로 올려 읽어야 자연스럽습니다."
+      }
+    ]
+  },
+  {
+    "id": "daily_subway_transfer",
+    "category": "일상",
+    "title_ko": "지하철 노선과 환승 묻기",
+    "title_zh": "问地铁换乘",
+    "title_pinyin": "Wèn dìtiě huànchéng",
+    "dialogue": [
+      {
+        "speaker": "나",
+        "zh": "不好意思，打扰一下！请问去市图书馆坐地铁怎么走？",
+        "pinyin": "Bù hǎoyìsi, dǎrǎo yīxià! Qǐngwèn qù shì túshūguǎn zuò dìtiě zěnme zǒu?",
+        "ko": "죄송합니다, 잠시만 여쭤볼게요! 시립도서관에 지하철로 가려면 어떻게 가야 하나요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "你可以先在这儿坐二号线，往东坐四站，到人民广场站下车。",
+        "pinyin": "Nǐ kěyǐ xiān zài zhèr zuò èrhàoxiàn, wǎng dōng zuò sì zhàn, dào Rénmín Guǎngchǎng zhàn xiàchē.",
+        "ko": "먼저 여기서 2호선을 타고 동쪽 방면으로 네 정거장 가서 인민광장역에서 내리세요."
+      },
+      {
+        "speaker": "나",
+        "zh": "到人民广场站以后，需要换乘别的线路吗？",
+        "pinyin": "Dào Rénmín Guǎngchǎng zhàn yǐhòu, xūyào huànchéng biéde xiànlù ma?",
+        "ko": "인민광장역에 도착한 뒤에 다른 노선으로 갈아타야 하나요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "对，在那里换乘五号线，再坐两站就到图书馆站了。",
+        "pinyin": "Duì, zài nàlǐ huànchéng wǔhàoxiàn, zài zuò liǎng zhàn jiù dào Túshūguǎn zhàn le.",
+        "ko": "네, 거기서 5호선으로 갈아타고 두 정거장만 더 가면 도서관역이에요."
+      },
+      {
+        "speaker": "나",
+        "zh": "请问到站以后从哪个出口出去离图书馆最近？",
+        "pinyin": "Qǐngwèn dào zhàn yǐhòu cóng nǎge chūkǒu chūqù lí túshūguǎn zuì jìn?",
+        "ko": "혹시 역에 내린 뒤 어느 출구로 나가야 도서관과 제일 가까운가요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "从B出口出去，往前走三百米左右，马路对面就是。",
+        "pinyin": "Cóng B chūkǒu chūqù, wǎng qián zǒu sānbǎi mǐ zuǒyòu, mǎlù duìmiàn jiù shì.",
+        "ko": "B 출구로 나가서 앞으로 300미터쯤 걸어가면 길 건너편에 바로 있어요."
+      },
+      {
+        "speaker": "나",
+        "zh": "路上大概需要多长时间？",
+        "pinyin": "Lùshang dàgài xūyào duō cháng shíjiān?",
+        "ko": "가는 데 대략 얼마나 걸릴까요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "包括换乘和走路，一共差不多二十五分钟。别客气，一路顺风！",
+        "pinyin": "Bāokuò huànchéng hé zǒulù, yīgòng chàbuduō èrshíwǔ fēnzhōng. Bié kèqi, yīlù shùnfēng!",
+        "ko": "환승이랑 걷는 시간까지 합쳐서 대략 25분 정도 걸려요. 천만에요, 잘 다녀오세요!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "打扰一下",
+        "pinyin": "dǎrǎo yīxià",
+        "meaning": "잠시 실례합니다",
+        "tip": "dǎ와 rǎo가 연속 3성이므로 앞의 dǎ를 2성(dárǎo)으로 올려 읽으세요."
+      },
+      {
+        "hanzi": "换乘",
+        "pinyin": "huànchéng",
+        "meaning": "환승하다, 갈아타다",
+        "tip": "huàn(4성)을 강하게 내린 뒤 권설음 chéng(2성)을 받침 ng 울림과 함께 올려 읽으세요."
+      },
+      {
+        "hanzi": "差不多",
+        "pinyin": "chàbuduō",
+        "meaning": "거의, 대략",
+        "tip": "가운데 不(bu)를 경성으로 가볍게 스치듯 발음하면 원어민처럼 자연스럽습니다."
+      },
+      {
+        "hanzi": "离……最近",
+        "pinyin": "lí ... zuì jìn",
+        "meaning": "~에서 가장 가깝다",
+        "tip": "lí(2성) 뒤에 장소명을 붙여 한 덩어리로 끊어 읽은 뒤 zuì jìn을 또렷하게 마무리하세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_asking_directions",
+    "category": "여행",
+    "title_ko": "관광지 가는 길 묻기",
+    "title_zh": "问路去景点",
+    "title_pinyin": "Wènlù qù jǐngdiǎn",
+    "dialogue": [
+      {
+        "speaker": "여행객",
+        "zh": "打扰一下，请问去故宫怎么走？",
+        "pinyin": "Dǎrǎo yīxià, qǐngwèn qù Gùgōng zěnme zǒu?",
+        "ko": "실례합니다, 자금성에 가려면 어떻게 가야 하나요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "故宫离这儿不算远，走路大概二十分钟，坐地铁更快。",
+        "pinyin": "Gùgōng lí zhèr bù suàn yuǎn, zǒulù dàgài èrshí fēnzhōng, zuò dìtiě gèng kuài.",
+        "ko": "자금성은 여기서 그리 멀지 않아요. 걸어서 20분쯤 걸리고 지하철 타면 더 빨라요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "那最近的地铁站在哪儿？我用地图看不太明白。",
+        "pinyin": "Nà zuìjìn de dìtiězhàn zài nǎr? Wǒ yòng dìtú kàn bù tài míngbai.",
+        "ko": "그럼 가장 가까운 지하철역이 어디인가요? 지도를 봐도 잘 모르겠어요."
+      },
+      {
+        "speaker": "행인",
+        "zh": "你沿着这条路一直往前走，到第二个红绿灯再往左拐。",
+        "pinyin": "Nǐ yánzhe zhè tiáo lù yīzhí wǎng qián zǒu, dào dì-èr gè hónglǜdēng zài wǎng zuǒ guǎi.",
+        "ko": "이 길을 따라 쭉 앞으로 가다가 두 번째 신호등에서 왼쪽으로 도세요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "往左拐以后就能看到地铁站吗？坐几号线？",
+        "pinyin": "Wǎng zuǒ guǎi yǐhòu jiù néng kàndào dìtiězhàn ma? Zuò jǐ hàoxiàn?",
+        "ko": "왼쪽으로 돌면 바로 지하철역이 보이나요? 몇 호선을 타야 해요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "对，就在银行旁边。你坐一号线，坐两站在天安门东站下车就行。",
+        "pinyin": "Duì, jiù zài yínháng pángbiān. Nǐ zuò yī hàoxiàn, zuò liǎng zhàn zài Tiān'ānmén Dōngzhàn xiàchē jiù xíng.",
+        "ko": "네, 바로 은행 옆에 있어요. 1호선을 타고 두 정거장 가서 톈안먼동역에서 내리면 됩니다."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "明白了，真是太感谢您了！",
+        "pinyin": "Míngbai le, zhēn shì tài gǎnxiè nín le!",
+        "ko": "이해했어요, 정말 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "打扰一下",
+        "pinyin": "dǎrǎo yīxià",
+        "meaning": "실례하겠습니다, 잠시만요",
+        "tip": "dǎ와 rǎo가 연속 3성이므로 앞의 dǎ를 2성(dá)으로 올려 'dárǎo'로 읽고, 一(yī)는 4성 앞에서 2성(yí)으로 읽으세요."
+      },
+      {
+        "hanzi": "一直往前走",
+        "pinyin": "yīzhí wǎng qián zǒu",
+        "meaning": "계속 앞으로 직진하다",
+        "tip": "一(yī) 뒤에 2성 zhí가 오므로 실제 발음은 4성(yìzhí)으로 바뀝니다."
+      },
+      {
+        "hanzi": "红绿灯",
+        "pinyin": "hónglǜdēng",
+        "meaning": "신호등",
+        "tip": "lǜ의 ü 발음에 주의하세요. 입술을 둥글게 모은 상태에서 4성으로 짧게 떨어뜨립니다."
+      },
+      {
+        "hanzi": "往左拐",
+        "pinyin": "wǎng zuǒ guǎi",
+        "meaning": "왼쪽으로 돌다",
+        "tip": "3성이 세 개 이어지므로 'wǎng / zuó guǎi'처럼 의미 단위로 끊어 zuǒ를 2성으로 올려 읽으면 편해요."
+      }
+    ]
+  },
+  {
+    "id": "daily_office_meeting",
+    "category": "일상",
+    "title_ko": "회사 회의 일정 조율하기",
+    "title_zh": "安排公司会议",
+    "title_pinyin": "Ānpái gōngsī huìyì",
+    "dialogue": [
+      {
+        "speaker": "동료",
+        "zh": "小李，我们这周的项目会议定在什么时候开比较好？",
+        "pinyin": "Xiǎo Lǐ, wǒmen zhè zhōu de xiàngmù huìyì dìng zài shénme shíhou kāi bǐjiào hǎo?",
+        "ko": "샤오리 씨, 이번 주 프로젝트 회의는 언제로 잡는 게 좋을까요?"
+      },
+      {
+        "speaker": "나",
+        "zh": "我看看日程表。周三上午十点你有空吗？",
+        "pinyin": "Wǒ kànkan rìchéngbiǎo. Zhōusān shàngwǔ shí diǎn nǐ yǒukòng ma?",
+        "ko": "일정표 좀 볼게요. 수요일 오전 10시에 시간 되세요?"
+      },
+      {
+        "speaker": "동료",
+        "zh": "真不好意思，周三上午我要去见一个客户，可能回不来。",
+        "pinyin": "Zhēn bù hǎoyìsi, zhōusān shàngwǔ wǒ yào qù jiàn yī gè kèhù, kěnéng huí bù lái.",
+        "ko": "정말 죄송한데 수요일 오전에는 고객을 만나러 가야 해서 못 돌아올 것 같아요."
+      },
+      {
+        "speaker": "나",
+        "zh": "那改到周四下午两点怎么样？王经理那天也在公司。",
+        "pinyin": "Nà gǎi dào zhōusì xiàwǔ liǎng diǎn zěnmeyàng? Wáng jīnglǐ nàtiān yě zài gōngsī.",
+        "ko": "그럼 목요일 오후 2시로 바꾸는 건 어때요? 왕 부장님도 그날 회사에 계세요."
+      },
+      {
+        "speaker": "동료",
+        "zh": "周四下午两点没问题，我正好有时间。会议大概开多久？",
+        "pinyin": "Zhōusì xiàwǔ liǎng diǎn méi wèntí, wǒ zhènghǎo yǒu shíjiān. Huìyì dàgài kāi duōjiǔ?",
+        "ko": "목요일 오후 2시 괜찮아요, 저 마침 시간 있어요. 회의는 대략 얼마나 할까요?"
+      },
+      {
+        "speaker": "나",
+        "zh": "大概一个小时左右。我们主要讨论下个月的计划和预算。",
+        "pinyin": "Dàgài yī gè xiǎoshí zuǒyòu. Wǒmen zhǔyào tǎolùn xià gè yuè de jìhuà hé yùsuàn.",
+        "ko": "대략 1시간 정도요. 주로 다음 달 계획이랑 예산을 논의할 거예요."
+      },
+      {
+        "speaker": "동료",
+        "zh": "好的，那我今天下班前把会议室订好，再发邮件通知大家。",
+        "pinyin": "Hǎo de, nà wǒ jīntiān xiàbān qián bǎ huìyìshì dìnghǎo, zài fā yóujiàn tōngzhī dàjiā.",
+        "ko": "알겠어요, 그럼 오늘 퇴근 전에 회의실을 예약해 두고 모두에게 이메일로 공지할게요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "安排",
+        "pinyin": "ānpái",
+        "meaning": "일정을 잡다, 배치하다",
+        "tip": "ān(1성)을 길고 평탄하게 시작한 뒤 pái(2성)를 부드럽게 올려 읽으세요."
+      },
+      {
+        "hanzi": "有空",
+        "pinyin": "yǒukòng",
+        "meaning": "시간이 있다, 한가하다",
+        "tip": "空은 '시간·여유' 뜻일 때 1성(kōng)이 아니라 반드시 4성(kòng)으로 읽습니다."
+      },
+      {
+        "hanzi": "回不来",
+        "pinyin": "huí bù lái",
+        "meaning": "돌아올 수 없다",
+        "tip": "가능보어 속 不는 약하게 경성(bu)처럼 힘을 빼고 huí-bu-lái로 이어 발음하세요."
+      },
+      {
+        "hanzi": "讨论",
+        "pinyin": "tǎolùn",
+        "meaning": "토론하다, 논의하다",
+        "tip": "tǎo(반3성)를 낮게 깐 뒤 lùn(4성)을 단호하게 내려 끊어 주세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_shopping_clothes",
+    "category": "여행",
+    "title_ko": "옷가게 쇼핑과 사이즈 문의",
+    "title_zh": "买衣服问尺码",
+    "title_pinyin": "Mǎi yīfu wèn chǐmǎ",
+    "dialogue": [
+      {
+        "speaker": "점원",
+        "zh": "你好，随便看看，想找什么样的衣服？",
+        "pinyin": "Nǐ hǎo, suíbiàn kànkan, xiǎng zhǎo shénme yàng de yīfu?",
+        "ko": "안녕하세요, 편하게 둘러보세요. 어떤 스타일의 옷을 찾으세요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "我看中了那件蓝色的外套，请问可以试穿一下吗？",
+        "pinyin": "Wǒ kànzhòng le nà jiàn lánsè de wàitào, qǐngwèn kěyǐ shìchuān yīxià ma?",
+        "ko": "저 파란색 외투가 마음에 드는데, 한번 입어 봐도 될까요?"
+      },
+      {
+        "speaker": "점원",
+        "zh": "当然可以，试衣间在那边。您平时穿多大码的？",
+        "pinyin": "Dāngrán kěyǐ, shìyījiān zài nàbiān. Nín píngshí chuān duō dà mǎ de?",
+        "ko": "물론이죠, 탈의실은 저쪽에 있어요. 평소 어떤 사이즈 입으세요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "我一般穿中号的。哎呀，这件中号好像有点儿小。",
+        "pinyin": "Wǒ yībān chuān zhōnghào de. Āiyā, zhè jiàn zhōnghào hǎoxiàng yǒudiǎnr xiǎo.",
+        "ko": "보통 M 사이즈를 입어요. 어머, 이 M 사이즈는 좀 작은 것 같네요."
+      },
+      {
+        "speaker": "점원",
+        "zh": "这款版型比一般的稍微瘦一点儿，我帮您拿件大号的试试吧。",
+        "pinyin": "Zhè kuǎn bǎnxíng bǐ yībān de shāowēi shòu yīdiǎnr, wǒ bāng nín ná jiàn dàhào de shìshi ba.",
+        "ko": "이 디자인이 보통보다 약간 슬림하게 나왔어요. 제가 L 사이즈 가져다드릴 테니 입어 보세요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "嗯，大号的穿着很舒服，颜色也很好看。这件多少钱？",
+        "pinyin": "Ǹg, dàhào de chuānzhe hěn shūfu, yánsè yě hěn hǎokàn. Zhè jiàn duōshao qián?",
+        "ko": "음, L 사이즈가 입었을 때 아주 편하고 색도 예쁘네요. 이거 얼마예요?"
+      },
+      {
+        "speaker": "점원",
+        "zh": "原价三百八十块，今天搞活动打八折，只要三百零四块。",
+        "pinyin": "Yuánjià sānbǎi bāshí kuài, jīntiān gǎo huódòng dǎ bā zhé, zhǐyào sānbǎi líng sì kuài.",
+        "ko": "정가는 380위안인데 오늘 행사 중이라 20% 할인해서 304위안이에요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "挺划算的，那我就买这件吧，可以刷信用卡吗？",
+        "pinyin": "Tǐng huásuàn de, nà wǒ jiù mǎi zhè jiàn ba, kěyǐ shuā xìnyòngkǎ ma?",
+        "ko": "꽤 괜찮네요, 그럼 이걸로 살게요. 신용카드 결제 되나요?"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "试穿",
+        "pinyin": "shìchuān",
+        "meaning": "입어 보다",
+        "tip": "shì와 chuān 모두 권설음이므로 혀를 말아 올리고, chuān은 숨을 강하게 내쉬며 1성으로 길게 빼세요."
+      },
+      {
+        "hanzi": "有点儿小",
+        "pinyin": "yǒudiǎnr xiǎo",
+        "meaning": "조금 작다",
+        "tip": "yǒu와 diǎnr 모두 3성이므로 앞의 yǒu를 2성(yóu)으로 올려 읽고, r은 혀를 살짝 말아 붙이세요."
+      },
+      {
+        "hanzi": "打八折",
+        "pinyin": "dǎ bā zhé",
+        "meaning": "20% 할인하다 (정가의 80%)",
+        "tip": "중국어 할인은 내는 비율을 말합니다. bā(1성)와 zhé(2성, 권설음)를 또렷하게 구분해 읽으세요."
+      },
+      {
+        "hanzi": "划算",
+        "pinyin": "huásuàn",
+        "meaning": "가성비가 좋다, 남는 장사다",
+        "tip": "huá를 2성으로 올려 읽고 suàn을 4성으로 또박또박 내려 끊어 주세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_weekend_plan",
+    "category": "일상",
+    "title_ko": "친구와 주말 약속 잡기",
+    "title_zh": "约朋友周末见面",
+    "title_pinyin": "Yuē péngyou zhōumò jiànmiàn",
+    "dialogue": [
+      {
+        "speaker": "친구A",
+        "zh": "喂，大卫，好久不见！你这个周末有什么打算？",
+        "pinyin": "Wéi, Dàwèi, hǎojiǔ bùjiàn! Nǐ zhège zhōumò yǒu shénme dǎsuàn?",
+        "ko": "여보세요, 다웨이, 오랜만이야! 이번 주말에 무슨 계획 있어?"
+      },
+      {
+        "speaker": "친구B",
+        "zh": "我周六上午要打扫房间，下午和周日都没什么事。你呢？",
+        "pinyin": "Wǒ zhōuliù shàngwǔ yào dǎsǎo fángjiān, xiàwǔ hé zhōurì dōu méi shénme shì. Nǐ ne?",
+        "ko": "토요일 오전엔 방 청소해야 하고, 오후랑 일요일엔 별일 없어. 너는?"
+      },
+      {
+        "speaker": "친구A",
+        "zh": "听说最近新开了一家四川菜馆，味道特别好，我想约你一起去尝尝。",
+        "pinyin": "Tīngshuō zuìjìn xīn kāi le yī jiā Sìchuān càiguǎn, wèidào tèbié hǎo, wǒ xiǎng yuē nǐ yīqǐ qù chángchang.",
+        "ko": "최근에 새로 문을 연 사천요리 식당이 맛이 아주 좋대, 너랑 같이 먹으러 가고 싶어서."
+      },
+      {
+        "speaker": "친구B",
+        "zh": "太好了，我正好也很想吃辣的！我们周六晚上去怎么样？",
+        "pinyin": "Tài hǎo le, wǒ zhènghǎo yě hěn xiǎng chī là de! Wǒmen zhōuliù wǎnshang qù zěnmeyàng?",
+        "ko": "너무 좋다, 나도 마침 매운 게 엄청 먹고 싶었어! 우리 토요일 저녁에 갈까?"
+      },
+      {
+        "speaker": "친구A",
+        "zh": "行啊！吃完饭如果时间还早，我们还可以顺便看一场电影。",
+        "pinyin": "Xíng a! Chī wán fàn rúguǒ shíjiān hái zǎo, wǒmen hái kěyǐ shùnbiàn kàn yī chǎng diànyǐng.",
+        "ko": "좋지! 밥 다 먹고 시간 이르면 겸사겸사 영화도 한 편 보자."
+      },
+      {
+        "speaker": "친구B",
+        "zh": "好主意！那我们周六下午五点半在地铁站门口见面吧。",
+        "pinyin": "Hǎo zhǔyi! Nà wǒmen zhōuliù xiàwǔ wǔ diǎn bàn zài dìtiězhàn ménkǒu jiànmiàn ba.",
+        "ko": "좋은 생각이야! 그럼 토요일 오후 5시 반에 지하철역 입구에서 만나자."
+      },
+      {
+        "speaker": "친구A",
+        "zh": "没问题，周末人多，我先在网上订个位子。周六见！",
+        "pinyin": "Méi wèntí, zhōumò rén duō, wǒ xiān zài wǎngshang dìng gè wèizi. Zhōuliù jiàn!",
+        "ko": "알겠어, 주말엔 사람 많으니까 내가 먼저 인터넷으로 자리 예약해 둘게. 토요일에 봐!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "打算",
+        "pinyin": "dǎsuàn",
+        "meaning": "계획, ~할 작정이다",
+        "tip": "dǎ(반3성)에서 낮게 시작해 suàn(4성)으로 힘 있게 떨어뜨리세요."
+      },
+      {
+        "hanzi": "打扫",
+        "pinyin": "dǎsǎo",
+        "meaning": "청소하다",
+        "tip": "3성+3성 조합이므로 앞의 打를 2성(dásǎo)으로 변조해 읽어야 합니다."
+      },
+      {
+        "hanzi": "顺便",
+        "pinyin": "shùnbiàn",
+        "meaning": "가는 길에, 겸사겸사",
+        "tip": "shùn은 권설음 4성으로 혀를 말고 강하게, biàn도 4성으로 또렷하게 끊어 읽으세요."
+      },
+      {
+        "hanzi": "好主意",
+        "pinyin": "hǎo zhǔyi",
+        "meaning": "좋은 생각",
+        "tip": "hǎo와 zhǔ가 연속 3성이므로 háo zhǔyi로 읽고, 끝의 yi는 경성으로 가볍게 처리하세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_taxi",
+    "category": "여행",
+    "title_ko": "택시 타고 목적지 말하기",
+    "title_zh": "坐出租车",
+    "title_pinyin": "Zuò chūzūchē",
+    "dialogue": [
+      {
+        "speaker": "기사",
+        "zh": "您好，请问您去哪儿？请系好安全带。",
+        "pinyin": "Nín hǎo, qǐngwèn nín qù nǎr? Qǐng jìhǎo ānquándài.",
+        "ko": "안녕하세요, 어디로 가시나요? 안전벨트 매 주세요."
+      },
+      {
+        "speaker": "승객",
+        "zh": "师傅你好，我要去外滩。大概需要多长时间？",
+        "pinyin": "Shīfu nǐ hǎo, wǒ yào qù Wàitān. Dàgài xūyào duō cháng shíjiān?",
+        "ko": "기사님 안녕하세요, 와이탄으로 가 주세요. 시간은 대략 얼마나 걸릴까요?"
+      },
+      {
+        "speaker": "기사",
+        "zh": "如果不堵车的话，二十五分钟就能到。现在快到下班时间了，路上可能有点儿堵。",
+        "pinyin": "Rúguǒ bù dǔchē dehuà, èrshíwǔ fēnzhōng jiù néng dào. Xiànzài kuài dào xiàbān shíjiān le, lùshang kěnéng yǒudiǎnr dǔ.",
+        "ko": "차가 안 막히면 25분이면 도착해요. 지금 곧 퇴근 시간이라 길이 좀 막힐 수도 있어요."
+      },
+      {
+        "speaker": "승객",
+        "zh": "没关系，我不着急。麻烦您走最近的路就行。",
+        "pinyin": "Méi guānxi, wǒ bù zháojí. Máfan nín zǒu zuìjìn de lù jiù xíng.",
+        "ko": "괜찮아요, 급하지 않아요. 가장 가까운 길로만 가 주시면 됩니다."
+      },
+      {
+        "speaker": "기사",
+        "zh": "好的！车里空调温度合适吗？冷的话跟我说。",
+        "pinyin": "Hǎo de! Chēlǐ kōngtiáo wēndù héshì ma? Lěng dehuà gēn wǒ shuō.",
+        "ko": "알겠습니다! 차 안 에어컨 온도는 괜찮으세요? 추우시면 말씀하세요."
+      },
+      {
+        "speaker": "승객",
+        "zh": "挺舒服的。到了前面那个路口，在右边停一下就可以。",
+        "pinyin": "Tǐng shūfu de. Dào le qiánmiàn nàge lùkǒu, zài yòubian tíng yīxià jiù kěyǐ.",
+        "ko": "아주 쾌적해요. 저 앞 사거리에 도착하면 오른쪽에 세워 주시면 됩니다."
+      },
+      {
+        "speaker": "기사",
+        "zh": "到了，一共四十二块。您现金还是手机支付？",
+        "pinyin": "Dào le, yīgòng sìshí'èr kuài. Nín xiànjīn háishi shǒujī zhīfù?",
+        "ko": "도착했습니다, 총 42위안이에요. 현금으로 내실 건가요, 모바일 결제하시나요?"
+      },
+      {
+        "speaker": "승객",
+        "zh": "我用手机扫码支付，请给我一张发票，谢谢师傅！",
+        "pinyin": "Wǒ yòng shǒujī sǎomǎ zhīfù, qǐng gěi wǒ yī zhāng fāpiào, xièxie shīfu!",
+        "ko": "휴대폰으로 QR코드 스캔해서 결제할게요. 영수증 한 장 주세요, 기사님 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "系好安全带",
+        "pinyin": "jìhǎo ānquándài",
+        "meaning": "안전벨트를 잘 매다",
+        "tip": "여기서 系는 '매다' 뜻이므로 xì가 아니라 반드시 jì(4성)로 읽어야 합니다."
+      },
+      {
+        "hanzi": "堵车",
+        "pinyin": "dǔchē",
+        "meaning": "차가 막히다, 교통 체증",
+        "tip": "dǔ(3성) 뒤에 1성(chē)이 오므로 dǔ는 반3성으로 낮게 깔고 chē를 혀를 말아 높게 읽으세요."
+      },
+      {
+        "hanzi": "不着急",
+        "pinyin": "bù zháojí",
+        "meaning": "급하지 않다, 서두르지 않다",
+        "tip": "着는 여기서 zhe가 아니라 zháo(2성)로 읽고, 不는 2성 앞이라 원래 4성(bù)을 유지합니다."
+      },
+      {
+        "hanzi": "扫码支付",
+        "pinyin": "sǎomǎ zhīfù",
+        "meaning": "QR코드를 스캔해 결제하다",
+        "tip": "sǎo와 mǎ가 연속 3성이므로 'sáomǎ'로 3성 변조해서 자연스럽게 연결해 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_pharmacy",
+    "category": "일상",
+    "title_ko": "약국에서 소화제 사기",
+    "title_zh": "在药店买药",
+    "title_pinyin": "Zài yàodiàn mǎiyào",
+    "dialogue": [
+      {
+        "speaker": "약사",
+        "zh": "您好，欢迎光临！请问您想买什么药？",
+        "pinyin": "Nínhǎo, huānyíng guānglín! Qǐngwèn nín xiǎng mǎi shénme yào?",
+        "ko": "안녕하세요, 어서 오세요! 어떤 약을 찾으시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "你好，我昨晚吃得太多了，今天肚子一直胀胀的，有点儿消化不良。",
+        "pinyin": "Nǐhǎo, wǒ zuówǎn chī de tài duō le, jīntiān dùzi yīzhí zhàngzhàng de, yǒudiǎnr xiāohuà bùliáng.",
+        "ko": "안녕하세요, 어젯밤에 너무 많이 먹어서 오늘 배가 계속 더부룩하고 소화가 좀 안 돼요."
+      },
+      {
+        "speaker": "약사",
+        "zh": "除了肚子胀，还有没有胃疼或者拉肚子的情况？",
+        "pinyin": "Chúle dùzi zhàng, hái yǒu méiyǒu wèiténg huòzhě lā dùzi de qíngkuàng?",
+        "ko": "배가 더부룩한 것 말고 위가 아프거나 설사를 하지는 않으시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "没有拉肚子，就是胃里觉得不太舒服，也不太想吃东西。",
+        "pinyin": "Méiyǒu lā dùzi, jiùshì wèi lǐ juéde bù tài shūfu, yě bù tài xiǎng chī dōngxi.",
+        "ko": "설사는 안 하고 그냥 속이 좀 불편하고 입맛이 별로 없어요."
+      },
+      {
+        "speaker": "약사",
+        "zh": "那我推荐您买这种帮助消化的药，效果不错，而且很安全。",
+        "pinyin": "Nà wǒ tuījiàn nín mǎi zhè zhǒng bāngzhù xiāohuà de yào, xiàoguǒ bùcuò, érqiě hěn ānquán.",
+        "ko": "그럼 소화를 돕는 이 약을 추천해 드릴게요. 효과도 괜찮고 아주 안전해요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "请问这种药怎么吃？有没有什么需要注意的？",
+        "pinyin": "Qǐngwèn zhè zhǒng yào zěnme chī? Yǒu méiyǒu shénme xūyào zhùyì de?",
+        "ko": "이 약은 어떻게 먹나요? 주의해야 할 점이 있을까요?"
+      },
+      {
+        "speaker": "약사",
+        "zh": "每次两片，一天三次，用温水送服。这两天饮食尽量清淡一点儿。",
+        "pinyin": "Měi cì liǎng piàn, yī tiān sāncì, yòng wēnshuǐ sòngfú. Zhè liǎng tiān yǐnshí jǐnliàng qīngdàn yīdiǎnr.",
+        "ko": "한 번에 두 알씩 하루 세 번 따뜻한 물과 함께 드세요. 이틀 정도는 음식을 되도록 담백하게 드세요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "明白了，那就拿一盒吧。请问多少钱？",
+        "pinyin": "Míngbai le, nà jiù ná yī hé ba. Qǐngwèn duōshao qián?",
+        "ko": "알겠습니다, 그럼 한 통 주세요. 얼마인가요?"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "消化",
+        "pinyin": "xiāohuà",
+        "meaning": "소화, 소화하다",
+        "tip": "xiāo(1성)를 높고 고르게 낸 뒤 huà(4성)를 뚝 떨어뜨려 성조 대비를 살리세요."
+      },
+      {
+        "hanzi": "拉肚子",
+        "pinyin": "lā dùzi",
+        "meaning": "설사하다",
+        "tip": "子(zi)는 경성으로 짧게 발음하고, lā(1성)-dù(4성) 리듬을 분명하게 유지하세요."
+      },
+      {
+        "hanzi": "推荐",
+        "pinyin": "tuījiàn",
+        "meaning": "추천하다",
+        "tip": "tuī는 '투이'가 아니라 중간에 약한 e 소리가 섞인 '투웨이(tuēi)' 느낌으로 1성을 내세요."
+      },
+      {
+        "hanzi": "尽量",
+        "pinyin": "jǐnliàng",
+        "meaning": "되도록, 가능한 한",
+        "tip": "尽은 여기서 3성(jǐn)으로 반3성 처리한 뒤 liàng(4성)으로 강하게 내립니다."
+      }
+    ]
+  },
+  {
+    "id": "travel_hotel_checkout",
+    "category": "여행",
+    "title_ko": "호텔 체크아웃과 짐 보관",
+    "title_zh": "退房与寄存行李",
+    "title_pinyin": "Tuìfáng yǔ jìcún xíngli",
+    "dialogue": [
+      {
+        "speaker": "손님",
+        "zh": "你好，我住一二零八号房，现在想办理退房。",
+        "pinyin": "Nǐ hǎo, wǒ zhù yāo-èr-líng-bā hào fáng, xiànzài xiǎng bànlǐ tuìfáng.",
+        "ko": "안녕하세요, 1208호 손님인데 지금 체크아웃하려고요."
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "好的，请把房卡给我。请问您在房间里消费迷你吧的东西了吗？",
+        "pinyin": "Hǎo de, qǐng bǎ fángkǎ gěi wǒ. Qǐngwèn nín zài fángjiān lǐ xiāofèi mínǐbā de dōngxi le ma?",
+        "ko": "네, 객실 카드를 주시겠어요? 방에서 미니바 물품을 이용하신 게 있나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "没有，只喝了免费的矿泉水。押金什么时候退回来？",
+        "pinyin": "Méiyǒu, zhǐ hē le miǎnfèi de kuàngquánshuǐ. Yājīn shénme shíhou tuì huílai?",
+        "ko": "아니요, 무료 생수만 마셨어요. 보증금은 언제 환불되나요?"
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "退房已经办好了，押金会在三到五个工作日内退回您的信用卡。",
+        "pinyin": "Tuìfáng yǐjīng bànhǎo le, yājīn huì zài sān dào wǔ gè gōngzuòrì nèi tuìhuí nín de xìnyòngkǎ.",
+        "ko": "체크아웃이 완료되었습니다. 보증금은 영업일 기준 3~5일 이내에 신용카드로 환불됩니다."
+      },
+      {
+        "speaker": "손님",
+        "zh": "好的。另外，我的航班是晚上八点的，可以把行李寄存在这儿吗？",
+        "pinyin": "Hǎo de. Lìngwài, wǒ de hángbān shì wǎnshang bā diǎn de, kěyǐ bǎ xíngli jìcún zài zhèr ma?",
+        "ko": "알겠어요. 그리고 제 비행기가 저녁 8시인데, 짐을 여기에 맡겨 둘 수 있을까요?"
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "当然可以，而且是免费的。您一共有几件行李？",
+        "pinyin": "Dāngrán kěyǐ, érqiě shì miǎnfèi de. Nín yīgòng yǒu jǐ jiàn xíngli?",
+        "ko": "물론이죠, 게다가 무료입니다. 짐이 총 몇 개인가요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "一个大行李箱和一个背包，下午五点左右我回来取。",
+        "pinyin": "Yī gè dà xínglixiāng hé yī gè bēibāo, xiàwǔ wǔ diǎn zuǒyòu wǒ huílai qǔ.",
+        "ko": "큰 캐리어 하나랑 배낭 하나예요. 오후 5시쯤 돌아와서 찾을게요."
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "好的，这是行李牌，请保管好，取行李的时候出示一下就行。",
+        "pinyin": "Hǎo de, zhè shì xínglipái, qǐng bǎoguǎnhǎo, qǔ xíngli de shíhou chūshì yīxià jiù xíng.",
+        "ko": "네, 여기 짐 보관증입니다. 잘 보관하셨다가 짐 찾으실 때 보여 주시면 됩니다."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "退房",
+        "pinyin": "tuìfáng",
+        "meaning": "체크아웃하다",
+        "tip": "tuì(t+u+èi 축약)는 '투이'에 가깝게 4성으로 내린 뒤 fáng을 2성으로 올려 읽으세요."
+      },
+      {
+        "hanzi": "押金",
+        "pinyin": "yājīn",
+        "meaning": "보증금",
+        "tip": "두 음절 모두 1성이므로 끝까지 높고 평평한 음정을 유지하는 것이 핵심입니다."
+      },
+      {
+        "hanzi": "寄存行李",
+        "pinyin": "jìcún xíngli",
+        "meaning": "짐을 맡기다, 수하물을 보관하다",
+        "tip": "行李의 li는 3성이 아니라 경성으로 가볍게 떨어뜨려 'xíngli'라고 읽으세요."
+      },
+      {
+        "hanzi": "保管好",
+        "pinyin": "bǎoguǎnhǎo",
+        "meaning": "잘 보관하다",
+        "tip": "3성이 세 개 연속되므로 'báoguán hǎo'처럼 앞 두 음절을 2성으로 올려 읽으면 자연스럽습니다."
+      }
+    ]
+  },
+  {
+    "id": "daily_lunch_colleague",
+    "category": "일상",
+    "title_ko": "직장 동료와 점심 메뉴 고르기",
+    "title_zh": "和同事商量午饭",
+    "title_pinyin": "Hé tóngshì shāngliang wǔfàn",
+    "dialogue": [
+      {
+        "speaker": "동료",
+        "zh": "快十二点了，你肚子饿不饿？我们今天中午吃什么？",
+        "pinyin": "Kuài shí'èr diǎn le, nǐ dùzi è bù è? Wǒmen jīntiān zhōngwǔ chī shénme?",
+        "ko": "벌써 12시 다 됐네, 배 안 고파요? 우리 오늘 점심 뭐 먹을까요?"
+      },
+      {
+        "speaker": "나",
+        "zh": "饿死了，一上午忙得连水都没喝几口。你有什么想吃的吗？",
+        "pinyin": "È sǐ le, yī shàngwǔ máng de lián shuǐ dōu méi hē jǐ kǒu. Nǐ yǒu shénme xiǎng chī de ma?",
+        "ko": "배고파 죽겠어요, 오전 내내 바빠서 물도 몇 모금 못 마셨어요. 먹고 싶은 거 있어요?"
+      },
+      {
+        "speaker": "동료",
+        "zh": "公司楼下新开了一家牛肉面馆，要不要去试试？",
+        "pinyin": "Gōngsī lóuxià xīn kāi le yī jiā niúròumiànguǎn, yào bù yào qù shìshi?",
+        "ko": "회사 아래층에 우육면 집이 새로 생겼는데 한번 가 볼까요?"
+      },
+      {
+        "speaker": "나",
+        "zh": "牛肉面不错，不过今天天气这么热，喝热汤可能会有点儿出汗。",
+        "pinyin": "Niúròumiàn bùcuò, bùguò jīntiān tiānqì zhème rè, hē rètāng kěnéng huì yǒudiǎnr chūhàn.",
+        "ko": "우육면 좋긴 한데, 오늘 날씨가 이렇게 더워서 뜨거운 국물 먹으면 땀이 좀 날 것 같아요."
+      },
+      {
+        "speaker": "동료",
+        "zh": "说得也是。那我们去对面商场吃冷面或者盖浇饭怎么样？那边有空调。",
+        "pinyin": "Shuō de yě shì. Nà wǒmen qù duìmiàn shāngchǎng chī lěngmiàn huòzhě gàijiāofàn zěnmeyàng? Nàbiān yǒu kōngtiáo.",
+        "ko": "그 말도 맞네요. 그럼 건너편 쇼핑몰 가서 냉면이나 덮밥 먹는 건 어때요? 거기 에어컨도 나오고요."
+      },
+      {
+        "speaker": "나",
+        "zh": "太棒了，我想吃清爽一点儿的冷面，正好解解暑。",
+        "pinyin": "Tài bàng le, wǒ xiǎng chī qīngshuǎng yīdiǎnr de lěngmiàn, zhènghǎo jiějie shǔ.",
+        "ko": "완전 좋아요, 시원하고 깔끔한 냉면 먹고 싶어요, 마침 더위도 식히고요."
+      },
+      {
+        "speaker": "동료",
+        "zh": "好，那我们现在就出发吧，去晚了可能要排队。",
+        "pinyin": "Hǎo, nà wǒmen xiànzài jiù chūfā ba, qù wǎn le kěnéng yào páiduì.",
+        "ko": "좋아요, 그럼 지금 바로 출발해요, 늦게 가면 줄 서야 할지도 몰라요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "商量",
+        "pinyin": "shāngliang",
+        "meaning": "상의하다, 의논하다",
+        "tip": "shāng(권설음 1성)을 길게 낸 뒤 量(liang)은 경성으로 가볍게 붙이세요."
+      },
+      {
+        "hanzi": "连……都……",
+        "pinyin": "lián ... dōu ...",
+        "meaning": "~조차도 ~하다",
+        "tip": "강조하고 싶은 대상(水)에 살짝 힘을 주고 dōu(1성)로 이어 말하면 뜻이 살아납니다."
+      },
+      {
+        "hanzi": "不过",
+        "pinyin": "bùguò",
+        "meaning": "하지만, 그런데",
+        "tip": "不(bù)가 4성(guò) 앞이므로 2성(búguò)으로 변조해 부드럽게 화제를 전환하세요."
+      },
+      {
+        "hanzi": "排队",
+        "pinyin": "páiduì",
+        "meaning": "줄을 서다",
+        "tip": "pái(2성)를 올려 읽은 뒤 duì(4성, 두웨이 느낌)를 짧고 강하게 내리세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_train_ticket",
+    "category": "여행",
+    "title_ko": "고속철도(기차) 표 예매하기",
+    "title_zh": "买高铁票",
+    "title_pinyin": "Mǎi gāotiěpiào",
+    "dialogue": [
+      {
+        "speaker": "여행객",
+        "zh": "你好，我想买一张明天上午去杭州的高铁票。",
+        "pinyin": "Nǐ hǎo, wǒ xiǎng mǎi yī zhāng míngtiān shàngwǔ qù Hángzhōu de gāotiěpiào.",
+        "ko": "안녕하세요, 내일 오전 항저우행 고속철도 표 한 장 사고 싶은데요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "好的，请给我看一下您的护照。您想买几点左右的？",
+        "pinyin": "Hǎo de, qǐng gěi wǒ kàn yīxià nín de hùzhào. Nín xiǎng mǎi jǐ diǎn zuǒyòu de?",
+        "ko": "네, 여권 좀 보여 주세요. 몇 시쯤 출발하는 걸로 찾으시나요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "九点到十点之间的都可以，请问还有二等座吗？",
+        "pinyin": "Jiǔ diǎn dào shí diǎn zhījiān de dōu kěyǐ, qǐngwèn hái yǒu èrděngzuò ma?",
+        "ko": "9시에서 10시 사이라면 다 괜찮아요. 혹시 2등석 남아 있나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "我查一下。九点半那趟已经卖完了，九点五十的还有二等座。",
+        "pinyin": "Wǒ chá yīxià. Jiǔ diǎn bàn nà tàng yǐjīng màiwán le, jiǔ diǎn wǔshí de hái yǒu èrděngzuò.",
+        "ko": "확인해 볼게요. 9시 반 열차는 이미 매진이고, 9시 50분 열차에는 2등석이 남아 있어요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "九点五十也挺好的。如果可以的话，我想要一个靠窗的座位。",
+        "pinyin": "Jiǔ diǎn wǔshí yě tǐng hǎo de. Rúguǒ kěyǐ dehuà, wǒ xiǎng yào yī gè kàochuāng de zuòwèi.",
+        "ko": "9시 50분도 아주 좋네요. 가능하면 창가 자리로 부탁드려요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "正好有靠窗的，票价七十三块。您要顺便买返程票吗？",
+        "pinyin": "Zhènghǎo yǒu kàochuāng de, piàojià qīshísān kuài. Nín yào shùnbiàn mǎi fǎnchéngpiào ma?",
+        "ko": "마침 창가 자리가 있네요. 요금은 73위안입니다. 돌아오는 표도 같이 사실 건가요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "不用了，我还没决定哪天回来。刷护照就可以进站吗？",
+        "pinyin": "Bùyòng le, wǒ hái méi juédìng nǎ tiān huílai. Shuā hùzhào jiù kěyǐ jìnzhàn ma?",
+        "ko": "아니요, 아직 언제 돌아올지 정하지 못했어요. 여권만 찍으면 개찰구 통과할 수 있나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "是的，直接走人工通道刷护照就行，记得提前二十分钟检票。",
+        "pinyin": "Shì de, zhíjiē zǒu réngōng tōngdào shuā hùzhào jiù xíng, jìde tíqián èrshí fēnzhōng jiǎnpiào.",
+        "ko": "네, 바로 유인 통로로 가셔서 여권 스캔하시면 돼요. 20분 전에는 개찰하시는 걸 잊지 마세요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "二等座",
+        "pinyin": "èrděngzuò",
+        "meaning": "2등석",
+        "tip": "èr는 혀를 뒤로 말아 올리는 권설 모음이고, děng(3성)은 4성 zuò 앞에서 반3성으로 낮게 읽으세요."
+      },
+      {
+        "hanzi": "靠窗",
+        "pinyin": "kàochuāng",
+        "meaning": "창가 쪽, 창에 붙은",
+        "tip": "kào와 chuāng 모두 유기음이므로 숨을 거세게 내쉬고, chuāng은 권설음으로 1성 높이를 유지하세요."
+      },
+      {
+        "hanzi": "卖完",
+        "pinyin": "màiwán",
+        "meaning": "다 팔리다, 매진되다",
+        "tip": "买(mǎi, 3성)와 卖(mài, 4성)는 성조가 다릅니다. mài를 4성으로 확실히 내리꽂아야 '팔다'가 됩니다."
+      },
+      {
+        "hanzi": "检票",
+        "pinyin": "jiǎnpiào",
+        "meaning": "개찰하다, 표를 검사하다",
+        "tip": "jiǎn(3성) 뒤에 4성(piào)이 오므로 jiǎn을 반3성으로 짧고 낮게 누른 뒤 piào로 강하게 떨어뜨리세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_supermarket",
+    "category": "일상",
+    "title_ko": "마트에서 장보고 계산하기",
+    "title_zh": "在超市买东西结账",
+    "title_pinyin": "Zài chāoshì mǎi dōngxi jiézhàng",
+    "dialogue": [
+      {
+        "speaker": "계산원",
+        "zh": "您好，请问您有我们超市的会员卡吗？",
+        "pinyin": "Nínhǎo, qǐngwèn nín yǒu wǒmen chāoshì de huìyuánkǎ ma?",
+        "ko": "안녕하세요, 저희 마트 회원 카드 있으신가요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "有的，我报一下手机号可以吗？",
+        "pinyin": "Yǒu de, wǒ bào yīxià shǒujīhào kěyǐ ma?",
+        "ko": "네, 있어요. 휴대폰 번호 불러드려도 될까요?"
+      },
+      {
+        "speaker": "계산원",
+        "zh": "可以，请说。另外，您需要购物袋吗？大号一块，小号五毛。",
+        "pinyin": "Kěyǐ, qǐng shuō. Lìngwài, nín xūyào gòuwùdài ma? Dàhào yī kuài, xiǎohào wǔ máo.",
+        "ko": "네, 말씀해 주세요. 그리고 쇼핑백 필요하신가요? 큰 건 1위안, 작은 건 5마오입니다."
+      },
+      {
+        "speaker": "손님",
+        "zh": "不用了，我自己带了环保袋。对了，这盒酸奶今天是不是打折？",
+        "pinyin": "Bù yòng le, wǒ zìjǐ dài le huánbǎodài. Duìle, zhè hé suānnǎi jīntiān shì bù shì dǎzhé?",
+        "ko": "괜찮아요, 제가 장바구니를 가져왔어요. 맞다, 이 요거트 오늘 할인하는 거 맞나요?"
+      },
+      {
+        "speaker": "계산원",
+        "zh": "对，今天买一送一，而且用会员卡还能再减五块钱。",
+        "pinyin": "Duì, jīntiān mǎi yī sòng yī, érqiě yòng huìyuánkǎ hái néng zài jiǎn wǔ kuài qián.",
+        "ko": "네, 오늘 1+1 행사 중이고 회원 카드 쓰시면 5위안 더 할인돼요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "那真划算！请问一共多少钱？我用手机支付。",
+        "pinyin": "Nà zhēn huásuàn! Qǐngwèn yīgòng duōshao qián? Wǒ yòng shǒujī zhīfù.",
+        "ko": "정말 알뜰하네요! 모두 얼마인가요? 모바일 결제로 할게요."
+      },
+      {
+        "speaker": "계산원",
+        "zh": "打完折一共八十六块五。好了，这是您的小票，请拿好您的东西。",
+        "pinyin": "Dǎ wán zhé yīgòng bāshíliù kuài wǔ. Hǎo le, zhè shì nín de xiǎopiào, qǐng náhǎo nín de dōngxi.",
+        "ko": "할인 후 총 86.5위안입니다. 결제됐고요, 영수증 여기 있습니다. 물건 잘 챙겨 가세요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "结账",
+        "pinyin": "jiézhàng",
+        "meaning": "계산하다",
+        "tip": "jié(2성)를 올려 읽은 뒤 권설음 zhàng(4성)을 또렷하게 내려 끊으세요."
+      },
+      {
+        "hanzi": "打折",
+        "pinyin": "dǎzhé",
+        "meaning": "할인하다",
+        "tip": "dǎ(반3성)를 낮게 깐 뒤 권설음 zhé(2성)를 올려 발음합니다."
+      },
+      {
+        "hanzi": "划算",
+        "pinyin": "huásuàn",
+        "meaning": "수지맞다, 가성비 좋다",
+        "tip": "huá(2성)에서 자연스럽게 올라갔다 suàn(4성)으로 강하게 마무리하세요."
+      },
+      {
+        "hanzi": "小票",
+        "pinyin": "xiǎopiào",
+        "meaning": "영수증",
+        "tip": "xiǎo(반3성) 뒤에 piào(4성)를 꺾어 내리며 빠르고 가볍게 이어 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_restaurant_bill",
+    "category": "여행",
+    "title_ko": "식당 계산과 남은 음식 포장",
+    "title_zh": "结账与打包",
+    "title_pinyin": "Jiézhàng yǔ dǎbāo",
+    "dialogue": [
+      {
+        "speaker": "손님",
+        "zh": "服务员，您好！请帮我们结一下账。",
+        "pinyin": "Fúwùyuán, nín hǎo! Qǐng bāng wǒmen jié yīxià zhàng.",
+        "ko": "직원분, 안녕하세요! 저희 계산 좀 부탁드릴게요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "好的，您稍等。我看一下账单，一共是两百一十八块。",
+        "pinyin": "Hǎo de, nín shāoděng. Wǒ kàn yīxià zhàngdān, yīgòng shì liǎngbǎi yīshíbā kuài.",
+        "ko": "네, 잠시만 기다려 주세요. 계산서 확인해 보니 총 218위안입니다."
+      },
+      {
+        "speaker": "손님",
+        "zh": "菜分量真大，味道也特别好，就是我们实在吃不完了。",
+        "pinyin": "Cài fènliàng zhēn dà, wèidao yě tèbié hǎo, jiùshì wǒmen shízài chī bù wán le.",
+        "ko": "음식 양이 정말 많고 맛도 너무 좋은데, 도저히 다 못 먹겠어요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "需要帮您把剩下的菜打包吗？带回去热一下还能吃。",
+        "pinyin": "Xūyào bāng nín bǎ shèngxia de cài dǎbāo ma? Dài huíqù rè yīxià hái néng chī.",
+        "ko": "남은 음식 포장해 드릴까요? 가져가서 데워 드시면 아직 맛있어요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "好啊，麻烦帮我把这道烤鸭和青菜打包吧。打包盒收费吗？",
+        "pinyin": "Hǎo a, máfan bāng wǒ bǎ zhè dào kǎoyā hé qīngcài dǎbāo ba. Dǎbāohé shōufèi ma?",
+        "ko": "좋아요, 이 오리구이랑 채소 볶음 좀 포장해 주세요. 포장 용기 비용이 있나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "一个打包盒两块钱，两个一共四块，所以总共是两百二十二块。",
+        "pinyin": "Yī gè dǎbāohé liǎng kuài qián, liǎng gè yīgòng sì kuài, suǒyǐ zǒnggòng shì liǎngbǎi èrshí'èr kuài.",
+        "ko": "포장 용기 하나에 2위안이라 두 개 4위안 추가돼서, 모두 222위안입니다."
+      },
+      {
+        "speaker": "손님",
+        "zh": "好的，我用支付宝付，扫这个码对吧？",
+        "pinyin": "Hǎo de, wǒ yòng Zhīfùbǎo fù, sǎo zhège mǎ duì ba?",
+        "ko": "알겠어요, 알리페이로 결제할게요. 이 코드 스캔하면 되죠?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "对，已经收到了。这是打包好的菜，欢迎下次再来！",
+        "pinyin": "Duì, yǐjīng shōudào le. Zhè shì dǎbāohǎo de cài, huānyíng xià cì zài lái!",
+        "ko": "네, 결제 확인되었습니다. 여기 포장된 음식입니다, 다음에 또 오세요!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "结账",
+        "pinyin": "jiézhàng",
+        "meaning": "계산하다",
+        "tip": "jié(2성)로 깔끔하게 올린 뒤 zhàng(4성, 권설음)을 힘 있게 내려 읽으세요."
+      },
+      {
+        "hanzi": "吃不完",
+        "pinyin": "chī bù wán",
+        "meaning": "다 먹을 수 없다",
+        "tip": "가능보어의 不는 약하게 경성처럼(chī bu wán) 빨리 지나가듯 읽으면 훨씬 원어민답습니다."
+      },
+      {
+        "hanzi": "打包",
+        "pinyin": "dǎbāo",
+        "meaning": "포장하다, 테이크아웃하다",
+        "tip": "dǎ(3성)는 1성(bāo) 앞에서 반3성으로 낮게 깔고 bāo를 높고 길게 발음하세요."
+      },
+      {
+        "hanzi": "剩下的菜",
+        "pinyin": "shèngxia de cài",
+        "meaning": "남은 음식",
+        "tip": "shèng(권설음 4성) 뒤에 xia와 de는 경성으로 가볍게 붙여 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_food_delivery",
+    "category": "일상",
+    "title_ko": "배달 음식 확인 전화하기",
+    "title_zh": "确认外卖订单",
+    "title_pinyin": "Quèrèn wàimài dìngdān",
+    "dialogue": [
+      {
+        "speaker": "배달기사",
+        "zh": "喂，您好！我是外卖员，您刚才点的午饭已经到了。",
+        "pinyin": "Wéi, nínhǎo! Wǒ shì wàimàiyuán, nín gāngcái diǎn de wǔfàn yǐjīng dào le.",
+        "ko": "여보세요, 안녕하세요! 배달 기사인데요, 아까 주문하신 점심이 도착했습니다."
+      },
+      {
+        "speaker": "나",
+        "zh": "哦，这么快啊！请问您现在到哪里了？",
+        "pinyin": "Ò, zhème kuài a! Qǐngwèn nín xiànzài dào nǎlǐ le?",
+        "ko": "어, 벌써 왔나요! 지금 어디쯤 계신가요?"
+      },
+      {
+        "speaker": "배달기사",
+        "zh": "我在小区南门这边，但是保安说外卖车不能骑进去。",
+        "pinyin": "Wǒ zài xiǎoqū nánmén zhèbiān, dànshì bǎo'ān shuō wàimàichē bù néng qí jìnqù.",
+        "ko": "단지 남문 쪽에 있는데 경비원 분이 배달 오토바이는 안으로 못 들어간다고 하시네요."
+      },
+      {
+        "speaker": "나",
+        "zh": "真不好意思，我现在正好在开会，不太方便下去拿。",
+        "pinyin": "Zhēn bù hǎoyìsi, wǒ xiànzài zhènghǎo zài kāihuì, bù tài fāngbiàn xiàqù ná.",
+        "ko": "정말 죄송한데 제가 지금 마침 회의 중이라 내려가서 받기가 조금 곤란해요."
+      },
+      {
+        "speaker": "배달기사",
+        "zh": "没关系，南门旁边有一个外卖柜，我帮您放进柜子里行吗？",
+        "pinyin": "Méi guānxi, nánmén pángbiān yǒu yī gè wàimàiguì, wǒ bāng nín fàng jìn guìzi lǐ xíng ma?",
+        "ko": "괜찮습니다, 남문 옆에 배달 보관함이 있는데 거기 넣어 드릴까요?"
+      },
+      {
+        "speaker": "나",
+        "zh": "太好了，麻烦您放进去吧。对了，里面有两双筷子吗？",
+        "pinyin": "Tài hǎo le, máfan nín fàng jìnqù ba. Duìle, lǐmiàn yǒu liǎng shuāng kuàizi ma?",
+        "ko": "너무 감사합니다, 번거로우시겠지만 거기 넣어 주세요. 참, 안에 젓가락 두 벌 들어 있나요?"
+      },
+      {
+        "speaker": "배달기사",
+        "zh": "我刚才帮您看过了，筷子和汤勺都在袋子里。放好后系统会发取餐码给您。",
+        "pinyin": "Wǒ gāngcái bāng nín kàn guo le, kuàizi hé tāngsháo dōu zài dàizi lǐ. Fànghǎo hòu xìtǒng huì fā qǔcānmǎ gěi nín.",
+        "ko": "제가 아까 확인했는데 젓가락이랑 숟가락 다 봉투에 들어 있어요. 넣어 두면 시스템에서 수령 번호를 보내 드릴 거예요."
+      },
+      {
+        "speaker": "나",
+        "zh": "好的，辛苦您了！我马上给您点个好评。",
+        "pinyin": "Hǎo de, xīnkǔ nín le! Wǒ mǎshàng gěi nín diǎn gè hǎopíng.",
+        "ko": "네, 수고 많으셨어요! 바로 좋은 평가 남겨 드릴게요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "外卖",
+        "pinyin": "wàimài",
+        "meaning": "배달 음식",
+        "tip": "4성+4성 조합이므로 wài와 mài를 모두 힘 있게 내려 짧고 선명하게 끊어 읽으세요."
+      },
+      {
+        "hanzi": "方便",
+        "pinyin": "fāngbiàn",
+        "meaning": "편리하다, 형편이 되다",
+        "tip": "fāng(1성)은 윗니로 아랫입술을 살짝 스치는 f 발음과 ng 비음을 살려 읽으세요."
+      },
+      {
+        "hanzi": "麻烦",
+        "pinyin": "máfan",
+        "meaning": "번거롭게 하다, 실례지만 ~해 주다",
+        "tip": "뒤의 烦(fan)을 경성으로 가볍게 읽으면 정중하고 자연스러운 어감이 납니다."
+      },
+      {
+        "hanzi": "辛苦",
+        "pinyin": "xīnkǔ",
+        "meaning": "수고하다, 고생하다",
+        "tip": "xīn(1성) 뒤에 kǔ(3성)를 반3성으로 낮게 내려 얹듯 발음하세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_currency_exchange",
+    "category": "여행",
+    "title_ko": "공항 환전소에서 환전하기",
+    "title_zh": "在机场换钱",
+    "title_pinyin": "Zài jīchǎng huànqián",
+    "dialogue": [
+      {
+        "speaker": "여행객",
+        "zh": "你好，请问这里可以把韩元换成人民币吗？",
+        "pinyin": "Nǐ hǎo, qǐngwèn zhèlǐ kěyǐ bǎ Hányuán huànchéng Rénmínbì ma?",
+        "ko": "안녕하세요, 여기서 한국 원화를 중국 위안화로 바꿀 수 있나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "可以的，请出示您的护照。您想换多少？",
+        "pinyin": "Kěyǐ de, qǐng chūshì nín de hùzhào. Nín xiǎng huàn duōshao?",
+        "ko": "네, 가능합니다. 여권을 보여 주세요. 얼마를 환전하시겠어요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "请问今天韩元对人民币的汇率是多少？需要手续费吗？",
+        "pinyin": "Qǐngwèn jīntiān Hányuán duì Rénmínbì de huìlǜ shì duōshao? Xūyào shǒuxùfèi ma?",
+        "ko": "오늘 원화 대 위안화 환율이 어떻게 되나요? 수수료가 있나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "今天的汇率您可以看上面的牌子，每一笔收取五十块手续费。",
+        "pinyin": "Jīntiān de huìlǜ nín kěyǐ kàn shàngmiàn de páizi, měi yī bǐ shōuqǔ wǔshí kuài shǒuxùfèi.",
+        "ko": "오늘 환율은 위 전광판을 보시면 되고, 건당 50위안의 수수료가 있습니다."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "好的，那我先换二十万韩元吧。能多给我一些零钱吗？",
+        "pinyin": "Hǎo de, nà wǒ xiān huàn èrshí wàn Hányuán ba. Néng duō gěi wǒ yīxiē língqián ma?",
+        "ko": "알겠어요, 그럼 우선 20만 원만 바꿀게요. 잔돈을 좀 섞어 주실 수 있나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "没问题，我给您换几张二十块和十块的。请您在这张单子上签字。",
+        "pinyin": "Méi wèntí, wǒ gěi nín huàn jǐ zhāng èrshí kuài hé shí kuài de. Qǐng nín zài zhè zhāng dānzi shang qiānzì.",
+        "ko": "문제없습니다, 20위안짜리랑 10위안짜리 몇 장 섞어 드릴게요. 이 영수증에 서명해 주세요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "签好了。我数一下，数目正好，谢谢您！",
+        "pinyin": "Qiānhǎo le. Wǒ shǔ yīxià, shùmù zhènghǎo, xièxie nín!",
+        "ko": "서명했습니다. 세어 보니 금액이 딱 맞네요, 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "汇率",
+        "pinyin": "huìlǜ",
+        "meaning": "환율",
+        "tip": "lǜ는 '루'가 아니라 입술을 모으는 ü 발음으로, 두 음절 모두 4성으로 또렷하게 내리세요."
+      },
+      {
+        "hanzi": "手续费",
+        "pinyin": "shǒuxùfèi",
+        "meaning": "수수료",
+        "tip": "shǒu(권설음 3성)를 반3성으로 낮춘 뒤 xù와 fèi를 연속 4성으로 또박또박 읽으세요."
+      },
+      {
+        "hanzi": "零钱",
+        "pinyin": "língqián",
+        "meaning": "잔돈",
+        "tip": "líng과 qián 모두 2성이며, líng은 비음(-ng)을 울리고 qián은 숨을 내쉬며 올려 읽으세요."
+      },
+      {
+        "hanzi": "签字",
+        "pinyin": "qiānzì",
+        "meaning": "서명하다, 사인하다",
+        "tip": "qiān은 혀앞소리에 숨을 내쉬어 1성으로, zì는 혀끝을 윗니 뒤에 대고 4성으로 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_weather_umbrella",
+    "category": "일상",
+    "title_ko": "갑작스러운 비와 우산 빌리기",
+    "title_zh": "下雨借雨伞",
+    "title_pinyin": "Xiàyǔ jiè yǔsǎn",
+    "dialogue": [
+      {
+        "speaker": "나",
+        "zh": "哎呀，怎么突然下起大雨来了！早上出门的时候还是晴天呢。",
+        "pinyin": "Āiyā, zěnme tūrán xià qǐ dàyǔ lái le! Zǎoshang chūmén de shíhou hái shì qíngtiān ne.",
+        "ko": "어머, 갑자기 왜 이렇게 큰비가 오지! 아침에 나올 때만 해도 맑았는데."
+      },
+      {
+        "speaker": "동료",
+        "zh": "是啊，天气预报说今天傍晚有雷阵雨，你没带伞吗？",
+        "pinyin": "Shì a, tiānqì yùbào shuō jīntiān bàngwǎn yǒu léizhènyǔ, nǐ méi dài sǎn ma?",
+        "ko": "그러게, 일기예보에서 오늘 저녁 무렵에 소나기가 온다고 했는데 우산 안 챙겼어?"
+      },
+      {
+        "speaker": "나",
+        "zh": "我忘了看天气预报。看这样子，雨一时半会儿停不了。",
+        "pinyin": "Wǒ wàng le kàn tiānqì yùbào. Kàn zhè yàngzi, yǔ yīshí bànhuìr tíng bù liǎo.",
+        "ko": "일기예보 보는 걸 깜빡했어. 보아하니 비가 당장 그칠 것 같지 않네."
+      },
+      {
+        "speaker": "동료",
+        "zh": "别着急，我办公室里多放了一把备用伞，可以借给你用。",
+        "pinyin": "Bié zháojí, wǒ bàngōngshì lǐ duō fàng le yī bǎ bèiyòngsǎn, kěyǐ jiè gěi nǐ yòng.",
+        "ko": "걱정 마, 내 사무실에 여분 우산 하나 더 놔둔 게 있으니까 너한테 빌려줄게."
+      },
+      {
+        "speaker": "나",
+        "zh": "真的吗？那太感谢你了！你不会自己淋雨吧？",
+        "pinyin": "Zhēnde ma? Nà tài gǎnxiè nǐ le! Nǐ bù huì zìjǐ línyǔ ba?",
+        "ko": "정말? 진짜 고마워! 너 혼자 비 맞는 건 아니지?"
+      },
+      {
+        "speaker": "동료",
+        "zh": "不会，我自己包里还有一把折伞。明天你来公司的时候再还我就行。",
+        "pinyin": "Bù huì, wǒ zìjǐ bāo lǐ hái yǒu yī bǎ zhésǎn. Míngtiān nǐ lái gōngsī de shíhou zài huán wǒ jiù xíng.",
+        "ko": "아니야, 내 가방에도 접이식 우산 하나 더 있어. 내일 회사 올 때 돌려주면 돼."
+      },
+      {
+        "speaker": "나",
+        "zh": "太贴心了！路上滑，你回家的时候也一定要小心点儿。",
+        "pinyin": "Tài tiēxīn le! Lùshang huá, nǐ huíjiā de shíhou yě yīdìng yào xiǎoxīn diǎnr.",
+        "ko": "너무 세심하다! 길 미끄러우니까 너도 집에 갈 때 꼭 조심해."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "突然",
+        "pinyin": "tūrán",
+        "meaning": "갑자기, 돌연히",
+        "tip": "tū(1성)를 평탄하게 낸 뒤 권설음 rán(2성)을 혀끝을 말아 올려 발음하세요."
+      },
+      {
+        "hanzi": "雨伞",
+        "pinyin": "yǔsǎn",
+        "meaning": "우산",
+        "tip": "3성+3성이므로 앞의 雨를 2성(yúsǎn)으로 변조해 읽어야 합니다."
+      },
+      {
+        "hanzi": "着急",
+        "pinyin": "zháojí",
+        "meaning": "조급해하다, 걱정하다",
+        "tip": "着는 여기서 zhe가 아니라 2성(zháo)입니다. 2성+2성을 연속해 부드럽게 올리세요."
+      },
+      {
+        "hanzi": "还",
+        "pinyin": "huán",
+        "meaning": "돌려주다",
+        "tip": "'아직(hái)'이 아니라 '돌려주다' 뜻일 때는 반드시 huán(2성)으로 읽습니다."
+      }
+    ]
+  },
+  {
+    "id": "travel_ticket_booth",
+    "category": "여행",
+    "title_ko": "관광지 매표소에서 표 사기",
+    "title_zh": "买景点门票",
+    "title_pinyin": "Mǎi jǐngdiǎn ménpiào",
+    "dialogue": [
+      {
+        "speaker": "여행객",
+        "zh": "你好，请问买两张成人票多少钱？",
+        "pinyin": "Nǐ hǎo, qǐngwèn mǎi liǎng zhāng chéngrénpiào duōshao qián?",
+        "ko": "안녕하세요, 성인 표 두 장 사면 얼마인가요?"
+      },
+      {
+        "speaker": "매표원",
+        "zh": "旺季成人票一张六十块，两张一共一百二十块。",
+        "pinyin": "Wàngjì chéngrénpiào yī zhāng liùshí kuài, liǎng zhāng yīgòng yībǎi èrshí kuài.",
+        "ko": "성수기 성인 표가 한 장에 60위안이라서 두 장에 총 120위안입니다."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "我朋友是大学生，带了国际学生证，可以买半价票吗？",
+        "pinyin": "Wǒ péngyou shì dàxuéshēng, dài le guójì xuéshengzhèng, kěyǐ mǎi bànjiàpiào ma?",
+        "ko": "제 친구가 대학생이고 국제학생증을 가져왔는데, 반값 표를 살 수 있나요?"
+      },
+      {
+        "speaker": "매표원",
+        "zh": "可以的，请出示一下学生证。学生票三十块，加上您的，一共九十块。",
+        "pinyin": "Kěyǐ de, qǐng chūshì yīxià xuéshengzhèng. Xuéshengpiào sānshí kuài, jiāshang nín de, yīgòng jiǔshí kuài.",
+        "ko": "가능합니다, 학생증 좀 보여 주세요. 학생 표가 30위안이라 손님 거 합쳐서 총 90위안이에요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "请问这里有韩语语音导览机可以租吗？",
+        "pinyin": "Qǐngwèn zhèlǐ yǒu Hányǔ yǔyīn dǎolǎnjī kěyǐ zū ma?",
+        "ko": "혹시 여기 한국어 오디오 가이드를 대여할 수 있나요?"
+      },
+      {
+        "speaker": "매표원",
+        "zh": "有的，进门以后在左手边的服务台租，租金二十块一台。",
+        "pinyin": "Yǒu de, jìnmén yǐhòu zài zuǒshǒubiān de fúwùtái zū, zūjīn èrshí kuài yī tái.",
+        "ko": "네, 있어요. 들어가신 뒤 왼쪽 안내 데스크에서 빌리시면 되고, 대여료는 한 대에 20위안입니다."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "知道了。对了，景点下午几点关门？",
+        "pinyin": "Zhīdao le. Duì le, jǐngdiǎn xiàwǔ jǐ diǎn guānmén?",
+        "ko": "알겠습니다. 참, 관광지는 오후 몇 시에 문을 닫나요?"
+      },
+      {
+        "speaker": "매표원",
+        "zh": "下午五点半停止入场，六点正式关门，请安排好时间。",
+        "pinyin": "Xiàwǔ wǔ diǎn bàn tíngzhǐ rùchǎng, liù diǎn zhèngshì guānmén, qǐng ānpáihǎo shíjiān.",
+        "ko": "오후 5시 반에 입장이 마감되고 6시에 정식 폐장하니 시간을 잘 맞춰 주세요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "成人票",
+        "pinyin": "chéngrénpiào",
+        "meaning": "성인 입장권",
+        "tip": "chéng과 rén 모두 혀를 마는 권설음 2성이라 부드럽게 이어 올린 뒤 piào(4성)로 마무리하세요."
+      },
+      {
+        "hanzi": "半价票",
+        "pinyin": "bànjiàpiào",
+        "meaning": "반값 표, 할인 티켓",
+        "tip": "4성이 세 번 연달아 나오므로 한 음절씩 리듬감 있게 끊어 읽으세요."
+      },
+      {
+        "hanzi": "服务台",
+        "pinyin": "fúwùtái",
+        "meaning": "안내 데스크, 서비스 센터",
+        "tip": "fú(2성)에서 올라갔다가 wù(4성)로 떨어지고 다시 tái(2성)로 올라가는 높낮이를 살려 읽으세요."
+      },
+      {
+        "hanzi": "停止入场",
+        "pinyin": "tíngzhǐ rùchǎng",
+        "meaning": "입장을 마감하다",
+        "tip": "tíngzhǐ / rùchǎng 두 덩어리로 끊어 읽고, zhǐ·rù·chǎng 모두 권설음으로 발음하세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_gym_hobby",
+    "category": "일상",
+    "title_ko": "주말 운동과 취미 이야기",
+    "title_zh": "聊运动和爱好",
+    "title_pinyin": "Liáo yùndòng hé àihào",
+    "dialogue": [
+      {
+        "speaker": "친구A",
+        "zh": "你最近气色看起来真不错，是不是一直在坚持锻炼？",
+        "pinyin": "Nǐ zuìjìn qìsè kàn qǐlái zhēn bùcuò, shì bù shì yīzhí zài jiānchí duànliàn?",
+        "ko": "너 요즘 안색이 정말 좋아 보인다, 계속 꾸준히 운동하고 있는 거야?"
+      },
+      {
+        "speaker": "친구B",
+        "zh": "被你发现了！我上个月办了健身房的年卡，现在每周去三次。",
+        "pinyin": "Bèi nǐ fāxiàn le! Wǒ shàng gè yuè bàn le jiànshēnfáng de niánkǎ, xiànzài měi zhōu qù sāncì.",
+        "ko": "들켰네! 지난달에 헬스장 연간 회원권을 끊어서 요즘 일주일에 세 번 가고 있어."
+      },
+      {
+        "speaker": "친구A",
+        "zh": "真厉害！你平时在健身房主要做什么运动？",
+        "pinyin": "Zhēn lìhai! Nǐ píngshí zài jiànshēnfáng zhǔyào zuò shénme yùndòng?",
+        "ko": "대단하다! 평소 헬스장에서는 주로 어떤 운동 해?"
+      },
+      {
+        "speaker": "친구B",
+        "zh": "我一般先跑步半个小时，再举一会儿哑铃。周末天气好的话，也会去公园骑车。",
+        "pinyin": "Wǒ yībān xiān pǎobù bàn gè xiǎoshí, zài jǔ yīhuìr yǎlíng. Zhōumò tiānqì hǎo de huà, yě huì qù gōngyuán qíchē.",
+        "ko": "보통 먼저 30분 뛰고 나서 잠깐 아령 들어. 주말에 날씨 좋으면 공원에 자전거 타러 가기도 해."
+      },
+      {
+        "speaker": "친구A",
+        "zh": "听起来真健康！我最近总是坐着工作，肩膀特别酸，也想开始运动了。",
+        "pinyin": "Tīng qǐlái zhēn jiànkāng! Wǒ zuìjìn zǒngshì zuòzhe gōngzuò, jiānbǎng tèbié suān, yě xiǎng kāishǐ yùndòng le.",
+        "ko": "진짜 건강해 보인다! 나도 요즘 맨날 앉아서 일하니까 어깨가 너무 뻐근해서 운동 시작하고 싶어."
+      },
+      {
+        "speaker": "친구B",
+        "zh": "除了去健身房，你也可以试试游泳或者打羽毛球，对肩膀很有帮助。",
+        "pinyin": "Chúle qù jiànshēnfáng, nǐ yě kěyǐ shìshi yóuyǒng huòzhě dǎ yǔmáoqiú, duì jiānbǎng hěn yǒu bāngzhù.",
+        "ko": "헬스장 말고 수영이나 배드민턴도 해 봐, 어깨에 진짜 도움이 많이 돼."
+      },
+      {
+        "speaker": "친구A",
+        "zh": "我挺喜欢打羽毛球的！这周日上午你有空吗？我们一起去打球吧。",
+        "pinyin": "Wǒ tǐng xǐhuan dǎ yǔmáoqiú de! Zhè zhōurì shàngwǔ nǐ yǒukòng ma? Wǒmen yīqǐ qù dǎqiú ba.",
+        "ko": "나 배드민턴 치는 거 꽤 좋아해! 이번 일요일 오전에 시간 돼? 같이 치러 가자."
+      },
+      {
+        "speaker": "친구B",
+        "zh": "没问题，一言为定！记得穿舒服一点儿的运动鞋。",
+        "pinyin": "Méi wèntí, yī yán wéi dìng! Jìde chuān shūfu yīdiǎnr de yùndòngxié.",
+        "ko": "좋아, 약속한 거다! 편한 운동화 꼭 신고 와."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "坚持",
+        "pinyin": "jiānchí",
+        "meaning": "꾸준히 하다, 견지하다",
+        "tip": "jiān(1성)을 길게 뽑은 뒤 권설음 chí(2성)를 또렷하게 올려 읽으세요."
+      },
+      {
+        "hanzi": "锻炼",
+        "pinyin": "duànliàn",
+        "meaning": "단련하다, 운동하다",
+        "tip": "4성+4성이므로 두 음절 모두 힘 있게 내려 읽되 리듬이 뭉개지지 않게 끊어 주세요."
+      },
+      {
+        "hanzi": "一般",
+        "pinyin": "yībān",
+        "meaning": "보통, 일반적으로",
+        "tip": "一(yī)는 1성(bān) 앞에서 4성(yìbān)으로 변조해 읽습니다."
+      },
+      {
+        "hanzi": "羽毛球",
+        "pinyin": "yǔmáoqiú",
+        "meaning": "배드민턴",
+        "tip": "yǔ(반3성)에서 낮게 시작해 máo(2성)와 qiú(2성)를 계단처럼 부드럽게 이어 올리세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_photo_request",
+    "category": "여행",
+    "title_ko": "여행지에서 사진 부탁하기",
+    "title_zh": "请人帮忙拍照",
+    "title_pinyin": "Qǐng rén bāngmáng pāizhào",
+    "dialogue": [
+      {
+        "speaker": "여행객",
+        "zh": "不好意思，打扰一下，可以请您帮我们拍张合照吗？",
+        "pinyin": "Bù hǎoyìsi, dǎrǎo yīxià, kěyǐ qǐng nín bāng wǒmen pāi zhāng hézhào ma?",
+        "ko": "죄송합니다, 실례지만 저희 단체 사진 한 장만 찍어 주실 수 있을까요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "没问题，把手机给我吧。你们想站在哪儿拍？",
+        "pinyin": "Méi wèntí, bǎ shǒujī gěi wǒ ba. Nǐmen xiǎng zhàn zài nǎr pāi?",
+        "ko": "물론이죠, 휴대폰 주세요. 어디에 서서 찍고 싶으세요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "我们想站在桥前面，麻烦把后面的塔也拍进去，谢谢！",
+        "pinyin": "Wǒmen xiǎng zhàn zài qiáo qiánmiàn, máfan bǎ hòumiàn de tǎ yě pāi jìnqù, xièxie!",
+        "ko": "다리 앞에 서려고요. 뒤에 있는 탑도 같이 나오게 찍어 주시면 감사하겠습니다!"
+      },
+      {
+        "speaker": "행인",
+        "zh": "好，你们再往左靠一点儿，对，这样背景正好。看镜头，一、二、三，笑一个！",
+        "pinyin": "Hǎo, nǐmen zài wǎng zuǒ kào yīdiǎnr, duì, zhèyàng bèijǐng zhènghǎo. Kàn jìngtóu, yī, èr, sān, xiào yī gè!",
+        "ko": "좋아요, 왼쪽으로 조금만 더 붙어 주세요. 네, 이러면 배경이 딱 좋네요. 카메라 보시고 하나, 둘, 셋, 웃으세요!"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "辛苦了！可以麻烦您再竖着拍一张全身照吗？",
+        "pinyin": "Xīnkǔ le! Kěyǐ máfan nín zài shùzhe pāi yī zhāng quánshēnzhào ma?",
+        "ko": "수고하셨어요! 혹시 세로로 전신사진도 한 장만 더 부탁드려도 될까요?"
+      },
+      {
+        "speaker": "행인",
+        "zh": "当然可以，我多拍两张，你们自己挑。好了，看看满意吗？",
+        "pinyin": "Dāngrán kěyǐ, wǒ duō pāi liǎng zhāng, nǐmen zìjǐ tiāo. Hǎo le, kànkan mǎnyì ma?",
+        "ko": "그럼요, 두 장 더 찍어 드릴 테니 직접 골라 보세요. 다 찍었어요, 마음에 드시나요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "哇，您拍得太专业了，光线和角度都特别好！太谢谢您了！",
+        "pinyin": "Wa, nín pāi de tài zhuānyè le, guāngxiàn hé jiǎodù dōu tèbié hǎo! Tài xièxie nín le!",
+        "ko": "와, 정말 전문가처럼 찍어 주셨네요! 빛이랑 각도가 다 너무 좋아요. 정말 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "合照",
+        "pinyin": "hézhào",
+        "meaning": "같이 찍은 사진, 단체 사진",
+        "tip": "hé는 목 안쪽에서 부드럽게 마찰음을 내며 2성으로 올리고 zhào는 권설음 4성으로 내리세요."
+      },
+      {
+        "hanzi": "拍进去",
+        "pinyin": "pāi jìnqù",
+        "meaning": "(사진 프레임 안에) 담다, 나오게 찍다",
+        "tip": "pāi(1성)는 숨을 강하게 내쉬며 읽고, 방향보어 jìnqù의 qù는 가볍게 힘을 빼 읽어도 자연스럽습니다."
+      },
+      {
+        "hanzi": "竖着拍",
+        "pinyin": "shùzhe pāi",
+        "meaning": "세로로 찍다",
+        "tip": "shù(4성 권설음) 뒤에 zhe는 경성으로 짧게 붙이고 pāi를 1성으로 또렷하게 읽으세요."
+      },
+      {
+        "hanzi": "看镜头",
+        "pinyin": "kàn jìngtóu",
+        "meaning": "카메라(렌즈)를 보다",
+        "tip": "kàn과 jìng 모두 4성이라 앞부분을 짧고 명확하게 끊고 tóu를 2성으로 길게 올려 주세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_hair_salon",
+    "category": "일상",
+    "title_ko": "미용실에서 머리 스타일 요청",
+    "title_zh": "在理发店剪头发",
+    "title_pinyin": "Zài lǐfàdiàn jiǎn tóufa",
+    "dialogue": [
+      {
+        "speaker": "미용사",
+        "zh": "您好，欢迎光临！请问您今天想怎么剪？",
+        "pinyin": "Nínhǎo, huānyíng guānglín! Qǐngwèn nín jīntiān xiǎng zěnme jiǎn?",
+        "ko": "안녕하세요, 어서 오세요! 오늘 머리 어떻게 잘라 드릴까요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "你好，我的头发最近太长了，我想剪短一点儿，显得精神些。",
+        "pinyin": "Nǐhǎo, wǒ de tóufa zuìjìn tài cháng le, wǒ xiǎng jiǎn duǎn yīdiǎnr, xiǎnde jīngshen xiē.",
+        "ko": "안녕하세요, 요즘 머리가 너무 길어서 조금 짧고 깔끔해 보이게 자르고 싶어요."
+      },
+      {
+        "speaker": "미용사",
+        "zh": "没问题。您想剪掉多少？两边需要推短一点儿吗？",
+        "pinyin": "Méi wèntí. Nín xiǎng jiǎndiào duōshao? Liǎngbiān xūyào tuī duǎn yīdiǎnr ma?",
+        "ko": "알겠습니다. 얼마나 자르실까요? 양옆은 좀 짧게 밀어 드릴까요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "大概剪掉两三厘米吧，两边稍微剪短一点儿，不过前面别剪太短。",
+        "pinyin": "Dàgài jiǎndiào liǎng sān límǐ ba, liǎngbiān shāowēi jiǎn duǎn yīdiǎnr, bùguò qiánmiàn bié jiǎn tài duǎn.",
+        "ko": "대략 2~3센티 정도 잘라 주시고, 양옆은 살짝만 짧게, 대신 앞머리는 너무 짧지 않게 해 주세요."
+      },
+      {
+        "speaker": "미용사",
+        "zh": "好的，刘海我给您留到眉毛上面一点儿，这样比较好打理。要顺便染发或者烫发吗？",
+        "pinyin": "Hǎo de, liúhǎi wǒ gěi nín liú dào méimao shàngmiàn yīdiǎnr, zhèyàng bǐjiào hǎo dǎlǐ. Yào shùnbiàn rǎnfà huòzhě tàngfà ma?",
+        "ko": "네, 앞머리는 눈썹 살짝 위 정도로 남겨 드릴게요, 그래야 손질하기 편해요. 겸사겸사 염색이나 파마도 하시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "今天只洗剪吹就可以了，我赶时间。大概需要多长时间？",
+        "pinyin": "Jīntiān zhǐ xǐjiǎnchuī jiù kěyǐ le, wǒ gǎn shíjiān. Dàgài xūyào duō cháng shíjiān?",
+        "ko": "오늘은 샴푸랑 커트, 드라이만 할게요, 시간이 좀 급해서요. 대략 얼마나 걸릴까요?"
+      },
+      {
+        "speaker": "미용사",
+        "zh": "半个小时左右就能剪好。来，请先跟我到里面洗个头吧。",
+        "pinyin": "Bàn gè xiǎoshí zuǒyòu jiù néng jiǎnhǎo. Lái, qǐng xiān gēn wǒ dào lǐmiàn xǐ gè tóu ba.",
+        "ko": "30분 정도면 끝납니다. 자, 먼저 저랑 안쪽으로 가서 머리부터 감으실게요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "剪头发",
+        "pinyin": "jiǎn tóufa",
+        "meaning": "머리를 자르다",
+        "tip": "发(fa)는 경성으로 가볍게 읽고, jiǎn(반3성)-tóu(2성)로 자연스럽게 이어 주세요."
+      },
+      {
+        "hanzi": "稍微",
+        "pinyin": "shāowēi",
+        "meaning": "조금, 약간",
+        "tip": "1성+1성 조합으로 두 음절 모두 높고 일정한 음높이를 유지하며 읽으세요."
+      },
+      {
+        "hanzi": "打理",
+        "pinyin": "dǎlǐ",
+        "meaning": "손질하다, 관리하다",
+        "tip": "3성+3성이므로 앞의 打를 2성(dálǐ)으로 올려 발음해야 자연스럽습니다."
+      },
+      {
+        "hanzi": "赶时间",
+        "pinyin": "gǎn shíjiān",
+        "meaning": "시간이 급하다, 시간에 쫓기다",
+        "tip": "gǎn(반3성) 뒤에 shí(권설음 2성)-jiān(1성)을 한 호흡으로 매끄럽게 이어 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_lost_item",
+    "category": "여행",
+    "title_ko": "가방 분실 신고하기",
+    "title_zh": "寻找丢失的包",
+    "title_pinyin": "Xúnzhǎo diūshī de bāo",
+    "dialogue": [
+      {
+        "speaker": "여행객",
+        "zh": "您好，请问有人捡到一个黑色的双肩包吗？我刚才好像落在大厅了。",
+        "pinyin": "Nín hǎo, qǐngwèn yǒu rén jiǎndào yī gè hēisè de shuāngjiānbāo ma? Wǒ gāngcái hǎoxiàng là zài dàtīng le.",
+        "ko": "안녕하세요, 혹시 검은색 백팩 주우신 분 있나요? 방금 로비에 두고 온 것 같아요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "您别着急，慢慢说。您最后一次看到包是什么时候、在什么地方？",
+        "pinyin": "Nín bié zháojí, mànmàn shuō. Nín zuìhòu yī cì kàndào bāo shì shénme shíhou, zài shénme dìfang?",
+        "ko": "너무 걱정 마시고 천천히 말씀하세요. 마지막으로 가방을 보신 게 언제, 어디였나요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "大概二十分钟前，我在咖啡店门口的椅子上休息过，走的时候忘了拿。",
+        "pinyin": "Dàgài èrshí fēnzhōng qián, wǒ zài kāfēidiàn ménkǒu de yǐzi shang xiūxiguo, zǒu de shíhou wàng le ná.",
+        "ko": "20분쯤 전에 카페 앞 의자에서 쉬었는데, 떠날 때 챙기는 걸 깜빡했어요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "包里都有什么东西？外面有什么特别的标志吗？",
+        "pinyin": "Bāo lǐ dōu yǒu shénme dōngxi? Wàimiàn yǒu shénme tèbié de biāozhì ma?",
+        "ko": "가방 안에 어떤 물건들이 들어 있나요? 겉면에 특별한 표시가 있나요?"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "里面有一把雨伞、充电宝和一本旅游书，拉链上挂着一个白色的小熊挂件。",
+        "pinyin": "Lǐmiàn yǒu yī bǎ yǔsǎn, chōngdiànbǎo hé yī běn lǚyóushū, lāliàn shang guàzhe yī gè báisè de xiǎoxióng guàjiàn.",
+        "ko": "안에 우산 하나, 보조배터리, 여행 책 한 권이 있고 지퍼에 하얀 곰돌이 키링이 달려 있어요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "真幸运！刚才保洁阿姨正好送来一个黑色双肩包，我拿出来您确认一下。",
+        "pinyin": "Zhēn xìngyùn! Gāngcái bǎojié āyí zhènghǎo sònglái yī gè hēisè shuāngjiānbāo, wǒ ná chūlái nín quèrèn yīxià.",
+        "ko": "정말 다행이네요! 방금 청소 아주머니께서 검은 백팩을 하나 가져다주셨는데, 꺼내 드릴 테니 확인해 보세요."
+      },
+      {
+        "speaker": "여행객",
+        "zh": "太好了，这就是我的包！里面的东西一样也没少，真是太感谢您了！",
+        "pinyin": "Tài hǎo le, zhè jiù shì wǒ de bāo! Lǐmiàn de dōngxi yī yàng yě méi shǎo, zhēn shì tài gǎnxiè nín le!",
+        "ko": "다행이다, 바로 제 가방이에요! 안에 물건도 하나도 안 없어졌네요, 정말 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "落在大厅",
+        "pinyin": "là zài dàtīng",
+        "meaning": "로비에 두고 오다",
+        "tip": "落는 '떨어지다'일 때는 luò지만, '물건을 깜빡 두고 오다' 뜻일 때는 반드시 là(4성)로 읽습니다."
+      },
+      {
+        "hanzi": "充电宝",
+        "pinyin": "chōngdiànbǎo",
+        "meaning": "보조배터리",
+        "tip": "chōng(1성 권설음) → diàn(4성) → bǎo(3성) 순으로 성조 굴곡을 살려 읽으세요."
+      },
+      {
+        "hanzi": "确认一下",
+        "pinyin": "quèrèn yīxià",
+        "meaning": "한번 확인하다",
+        "tip": "què(q+üè)의 u는 ü 소리로 읽고, 一(yī)는 4성 xià 앞이라 2성(yíxià)으로 올려 읽으세요."
+      },
+      {
+        "hanzi": "一样也没少",
+        "pinyin": "yī yàng yě méi shǎo",
+        "meaning": "하나도 빠지지 않았다",
+        "tip": "一(yī) 뒤에 4성 yàng이 오므로 'yí yàng'으로 읽고, yě는 반3성으로 가볍게 낮춰 주세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_bank_card",
+    "category": "일상",
+    "title_ko": "은행에서 카드 재발급 문의",
+    "title_zh": "在银行咨询补办银行卡",
+    "title_pinyin": "Zài yínháng zīxún bǔbàn yínhángkǎ",
+    "dialogue": [
+      {
+        "speaker": "고객",
+        "zh": "你好，我的银行卡昨天不小心弄丢了，想来咨询一下怎么补办。",
+        "pinyin": "Nǐhǎo, wǒ de yínhángkǎ zuótiān bù xiǎoxīn nòngdiū le, xiǎng lái zīxún yīxià zěnme bǔbàn.",
+        "ko": "안녕하세요, 어제 실수로 은행 카드를 잃어버려서 재발급 방법을 문의하러 왔어요."
+      },
+      {
+        "speaker": "은행원",
+        "zh": "您好！请问您之前在手机银行或者电话里办理过挂失吗？",
+        "pinyin": "Nínhǎo! Qǐngwèn nín zhīqián zài shǒujī yínháng huòzhě diànhuà lǐ bànlǐ guo guàshī ma?",
+        "ko": "안녕하세요! 혹시 먼저 모바일 뱅킹이나 전화로 분실 신고는 하셨나요?"
+      },
+      {
+        "speaker": "고객",
+        "zh": "昨晚发现以后，我马上打电话办了临时挂失。里面的钱安全吧？",
+        "pinyin": "Zuówǎn fāxiàn yǐhòu, wǒ mǎshàng dǎ diànhuà bàn le línshí guàshī. Lǐmiàn de qián ānquán ba?",
+        "ko": "어젯밤에 알자마자 바로 전화해서 임시 분실 신고를 했어요. 안에 든 돈은 안전하겠죠?"
+      },
+      {
+        "speaker": "은행원",
+        "zh": "您放心，挂失以后别人就用不了了。您今天带身份证或者护照了吗？",
+        "pinyin": "Nín fàngxīn, guàshī yǐhòu biérén jiù yòng bù liǎo le. Nín jīntiān dài shēnfènzhèng huòzhě hùzhào le ma?",
+        "ko": "안심하세요, 분실 신고를 하셨으면 다른 사람이 못 써요. 오늘 신분증이나 여권 가져오셨나요?"
+      },
+      {
+        "speaker": "고객",
+        "zh": "带了，这是我的护照。请问补办新卡需要交手续费吗？",
+        "pinyin": "Dài le, zhè shì wǒ de hùzhào. Qǐngwèn bǔbàn xīnkǎ xūyào jiāo shǒuxùfèi ma?",
+        "ko": "가져왔어요, 여기 제 여권이에요. 새 카드 재발급받을 때 수수료가 있나요?"
+      },
+      {
+        "speaker": "은행원",
+        "zh": "只需要十块钱工本费。请问您要保留原来的卡号，还是换一个新卡号？",
+        "pinyin": "Zhǐ xūyào shí kuài qián gōngběnfèi. Qǐngwèn nín yào bǎoliú yuánlái de kǎhào, háishi huàn yī gè xīn kǎhào?",
+        "ko": "발급비 10위안만 내시면 됩니다. 기존 카드 번호를 유지하시겠어요, 새 번호로 바꾸시겠어요?"
+      },
+      {
+        "speaker": "고객",
+        "zh": "换新卡号当天就能拿到吗？如果可以，我就换个新卡号吧。",
+        "pinyin": "Huàn xīn kǎhào dàngtiān jiù néng nádào ma? Rúguǒ kěyǐ, wǒ jiù huàn gè xīn kǎhào ba.",
+        "ko": "새 번호로 하면 당일에 바로 받을 수 있나요? 된다면 새 번호로 할게요."
+      },
+      {
+        "speaker": "은행원",
+        "zh": "对，换新卡号大概十五分钟就能办好。请您先取个号，在这边填一下表格。",
+        "pinyin": "Duì, huàn xīn kǎhào dàgài shíwǔ fēnzhōng jiù néng bànhǎo. Qǐng nín xiān qǔ gè hào, zài zhèbiān tián yīxià biǎogé.",
+        "ko": "네, 새 번호로 하시면 대략 15분 만에 발급됩니다. 먼저 번호표 뽑으시고 여기서 신청서 작성해 주세요."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "补办",
+        "pinyin": "bǔbàn",
+        "meaning": "재발급하다, 추가 신청하다",
+        "tip": "bǔ(반3성)를 낮게 깔았다가 bàn(4성)으로 힘 있게 떨어뜨리세요."
+      },
+      {
+        "hanzi": "弄丢",
+        "pinyin": "nòngdiū",
+        "meaning": "잃어버리다",
+        "tip": "diū는 입을 모았다 벌리며 '디요우(diōu)'처럼 1성으로 길게 소리 내세요."
+      },
+      {
+        "hanzi": "挂失",
+        "pinyin": "guàshī",
+        "meaning": "분실 신고하다",
+        "tip": "guà(4성)를 강하게 내린 뒤 권설음 shī(1성)를 높고 평탄하게 유지하세요."
+      },
+      {
+        "hanzi": "放心",
+        "pinyin": "fàngxīn",
+        "meaning": "안심하다",
+        "tip": "fàng(4성)의 맑은 f 발음과 ng 비음을 살린 뒤 xīn(1성)을 높게 이으세요."
+      }
+    ]
+  },
+  {
+    "id": "travel_duty_free",
+    "category": "여행",
+    "title_ko": "면세점에서 선물 고르기",
+    "title_zh": "在免税店买礼物",
+    "title_pinyin": "Zài miǎnshuìdiàn mǎi lǐwù",
+    "dialogue": [
+      {
+        "speaker": "점원",
+        "zh": "您好，欢迎光临！请问您想买点儿什么送人吗？",
+        "pinyin": "Nín hǎo, huānyíng guānglín! Qǐngwèn nín xiǎng mǎi diǎnr shénme sòngrén ma?",
+        "ko": "안녕하세요, 어서 오세요! 선물할 물건을 좀 찾으시나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "是的，我想给妈妈和同事买些礼物，您有什么推荐吗？",
+        "pinyin": "Shì de, wǒ xiǎng gěi māma hé tóngshì mǎi xiē lǐwù, nín yǒu shénme tuījiàn ma?",
+        "ko": "네, 어머니와 회사 동료들에게 줄 선물을 좀 사고 싶은데 추천해 주실 게 있나요?"
+      },
+      {
+        "speaker": "점원",
+        "zh": "给妈妈可以看看这款护肤套装，最近卖得非常好，而且免税店比外面便宜不少。",
+        "pinyin": "Gěi māma kěyǐ kànkan zhè kuǎn hùfū tàozhuāng, zuìjìn mài de fēicháng hǎo, érqiě miǎnshuìdiàn bǐ wàimiàn piányi bùshǎo.",
+        "ko": "어머니께는 이 스킨케어 세트를 보셔도 좋아요. 요즘 정말 잘 팔리고 시중보다 훨씬 저렴해요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "包装看起来很精致，这套多少钱？有满减活动吗？",
+        "pinyin": "Bāozhuāng kàn qǐlái hěn jīngzhì, zhè tào duōshao qián? Yǒu mǎnjiǎn huódòng ma?",
+        "ko": "포장이 아주 고급스러워 보이네요. 이 세트 얼마예요? 금액별 할인 행사도 있나요?"
+      },
+      {
+        "speaker": "점원",
+        "zh": "一套五百二十块。今天满八百减八十，您可以再挑几盒茶叶或者巧克力送同事。",
+        "pinyin": "Yī tào wǔbǎi èrshí kuài. Jīntiān mǎn bābǎi jiǎn bāshí, nín kěyǐ zài tiāo jǐ hé cháyè huòzhě qiǎokèlì sòng tóngshì.",
+        "ko": "한 세트에 520위안이에요. 오늘 800위안 이상 구매 시 80위안 할인되니 동료분들께 드릴 찻잎이나 초콜릿을 몇 상자 더 고르셔도 좋아요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "好主意！那我拿一套护肤品，再拿三盒龙井茶。请问要看登机牌吗？",
+        "pinyin": "Hǎo zhǔyi! Nà wǒ ná yī tào hùfūpǐn, zài ná sān hé Lóngjǐngchá. Qǐngwèn yào kàn dēngjīpái ma?",
+        "ko": "좋은 생각이네요! 그럼 스킨케어 한 세트랑 룽징차 세 상자 주세요. 탑승권 보여 드려야 하나요?"
+      },
+      {
+        "speaker": "점원",
+        "zh": "对，请把护照和登机牌给我。另外，需要帮您把礼物单独包装一下吗？",
+        "pinyin": "Duì, qǐng bǎ hùzhào hé dēngjīpái gěi wǒ. Lìngwài, xūyào bāng nín bǎ lǐwù dāndú bāozhuāng yīxià ma?",
+        "ko": "네, 여권과 탑승권을 주세요. 그리고 선물은 따로 포장해 드릴까요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "太需要了，麻烦帮我多放两个小袋子，谢谢！",
+        "pinyin": "Tài xūyào le, máfan bāng wǒ duō fàng liǎng gè xiǎo dàizi, xièxie!",
+        "ko": "꼭 부탁드려요, 작은 쇼핑백도 두 개 더 넣어 주세요. 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "免税店",
+        "pinyin": "miǎnshuìdiàn",
+        "meaning": "면세점",
+        "tip": "miǎn(반3성) 뒤에 shuì와 diàn이 연속 4성으로 이어집니다. shuì는 혀를 말아 권설음으로 읽으세요."
+      },
+      {
+        "hanzi": "推荐",
+        "pinyin": "tuījiàn",
+        "meaning": "추천하다",
+        "tip": "tuī(1성)는 높고 길게 유지하고 jiàn(4성)을 깔끔하게 내려 찍어 주세요."
+      },
+      {
+        "hanzi": "便宜不少",
+        "pinyin": "piányi bùshǎo",
+        "meaning": "훨씬 싸다, 꽤 저렴하다",
+        "tip": "便宜는 biànyí가 아니라 반드시 piányi(2성+경성)로 읽어야 '가격이 싸다'는 뜻이 됩니다."
+      },
+      {
+        "hanzi": "登机牌",
+        "pinyin": "dēngjīpái",
+        "meaning": "탑승권, 보딩패스",
+        "tip": "dēng(1성)과 jī(1성)를 높은 음으로 나란히 유지한 뒤 pái(2성, 유기음)를 올려 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_parcel_pickup",
+    "category": "일상",
+    "title_ko": "택배 도착 확인하고 받기",
+    "title_zh": "取快递包裹",
+    "title_pinyin": "Qǔ kuàidì bāoguǒ",
+    "dialogue": [
+      {
+        "speaker": "손님",
+        "zh": "你好，我刚才收到短信，说我的快递已经到驿站了，来取一下。",
+        "pinyin": "Nǐhǎo, wǒ gāngcái shōudào duǎnxìn, shuō wǒ de kuàidì yǐjīng dào yìzhàn le, lái qǔ yīxià.",
+        "ko": "안녕하세요, 방금 제 택배가 보관소에 도착했다고 문자를 받아서 찾으러 왔어요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "好的，请告诉我您的取件码，或者报一下手机尾号。",
+        "pinyin": "Hǎo de, qǐng gàosu wǒ nín de qǔjiànmǎ, huòzhě bào yīxià shǒujī wěihào.",
+        "ko": "네, 수령 번호를 알려주시거나 휴대폰 뒷자리를 말씀해 주세요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "取件码是3-2-108，手机尾号是6529。好像一共有两个包裹。",
+        "pinyin": "Qǔjiànmǎ shì sān èr yāo líng bā, shǒujī wěihào shì liù wǔ èr jiǔ. Hǎoxiàng yīgòng yǒu liǎng gè bāoguǒ.",
+        "ko": "수령 번호는 3-2-108이고, 휴대폰 뒷자리는 6529예요. 소포가 모두 두 개인 것 같아요."
+      },
+      {
+        "speaker": "직원",
+        "zh": "您稍等，我帮您查一下。找到了，一个是大纸箱，还有一个小袋子。",
+        "pinyin": "Nín shāoděng, wǒ bāng nín chá yīxià. Zhǎodào le, yī gè shì dà zhǐxiāng, hái yǒu yī gè xiǎo dàizi.",
+        "ko": "잠시만요, 찾아 드릴게요. 찾았네요, 큰 종이 상자 하나랑 작은 봉투 하나예요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "太好了，这个大箱子里面是易碎品，外面的包装没有破吧？",
+        "pinyin": "Tài hǎo le, zhège dà xiāngzi lǐmiàn shì yìsuìpǐn, wàimiàn de bāozhuāng méiyǒu pò ba?",
+        "ko": "다행이네요, 이 큰 상자 안에 깨지기 쉬운 물건이 들었는데 겉 포장은 안 터졌죠?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "没有破，包装完好。您要是担心，可以在旁边拆开检查一下。",
+        "pinyin": "Méiyǒu pò, bāozhuāng wánhǎo. Nín yàoshi dānxīn, kěyǐ zài pángbiān chāikāi jiǎnchá yīxià.",
+        "ko": "안 터지고 포장 멀쩡해요. 걱정되시면 옆에서 뜯어서 확인해 보셔도 돼요."
+      },
+      {
+        "speaker": "손님",
+        "zh": "没事，看起来很结实。还需要签字吗？",
+        "pinyin": "Méishì, kàn qǐlái hěn jiēshi. Hái xūyào qiānzì ma?",
+        "ko": "괜찮아요, 아주 튼튼해 보이네요. 따로 서명해야 하나요?"
+      },
+      {
+        "speaker": "직원",
+        "zh": "不用签字，在机器上扫一下条形码出库就可以了。慢走！",
+        "pinyin": "Bù yòng qiānzì, zài jīqì shàng sǎo yīxià tiáoxíngmǎ chūkù jiù kěyǐ le. Màn zǒu!",
+        "ko": "서명은 안 하셔도 되고 기계에 바코드만 스캔하고 가져가시면 돼요. 안녕히 가세요!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "快递",
+        "pinyin": "kuàidì",
+        "meaning": "택배",
+        "tip": "4성+4성으로 kuài와 dì를 모두 또렷하고 힘 있게 내려 읽으세요."
+      },
+      {
+        "hanzi": "包裹",
+        "pinyin": "bāoguǒ",
+        "meaning": "소포, 택배 상자",
+        "tip": "bāo(1성)를 평탄하게 낸 뒤 guǒ(3성)를 낮게 꺾어 마무리합니다."
+      },
+      {
+        "hanzi": "检查",
+        "pinyin": "jiǎnchá",
+        "meaning": "검사하다, 확인하다",
+        "tip": "jiǎn(반3성) 뒤에 권설음 chá(2성)를 혀를 말아 올려 발음하세요."
+      },
+      {
+        "hanzi": "结实",
+        "pinyin": "jiēshi",
+        "meaning": "튼튼하다, 견고하다",
+        "tip": "앞 글자 结는 여기서 1성(jiē), 뒤의 实(shi)는 경성으로 읽어야 '튼튼하다' 뜻이 됩니다."
+      }
+    ]
+  },
+  {
+    "id": "travel_hotel_room_issue",
+    "category": "여행",
+    "title_ko": "호텔 방 에어컨 점검 요청",
+    "title_zh": "酒店房间报修",
+    "title_pinyin": "Jiǔdiàn fángjiān bàoxiū",
+    "dialogue": [
+      {
+        "speaker": "프런트 직원",
+        "zh": "您好，这里是前台，请问有什么可以帮您？",
+        "pinyin": "Nín hǎo, zhèlǐ shì qiántái, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+        "ko": "안녕하세요, 프런트입니다. 무엇을 도와드릴까요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "你好，我是八零六号房的客人。我房间的空调好像坏了。",
+        "pinyin": "Nǐ hǎo, wǒ shì bā-líng-liù hào fáng de kèrén. Wǒ fángjiān de kōngtiáo hǎoxiàng huài le.",
+        "ko": "안녕하세요, 806호 투숙객인데요. 제 방 에어컨이 고장 난 것 같아요."
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "非常抱歉！请问空调是什么情况？打不开还是不制冷？",
+        "pinyin": "Fēicháng bàoqiàn! Qǐngwèn kōngtiáo shì shénme qíngkuàng? Dǎ bù kāi háishi bù zhìlěng?",
+        "ko": "정말 죄송합니다! 에어컨이 어떤 상태인가요? 안 켜지나요, 아니면 시원한 바람이 안 나오나요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "能打开，但是我把温度调到二十度了，吹出来的还是热风，而且声音很大。",
+        "pinyin": "Néng dǎkāi, dànshì wǒ bǎ wēndù tiáodào èrshí dù le, chuī chūlái de háishi rèfēng, érqiě shēngyīn hěn dà.",
+        "ko": "켜지긴 하는데 온도를 20도로 맞춰 놔도 계속 뜨거운 바람만 나오고 소리도 너무 커요."
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "实在对不起，给您带来不便了。我马上让维修师傅上去帮您检查一下，您现在在房间吗？",
+        "pinyin": "Shízài duìbuqǐ, gěi nín dàilái bùbiàn le. Wǒ mǎshàng ràng wéixiū shīfu shàngqù bāng nín jiǎnchá yīxià, nín xiànzài zài fángjiān ma?",
+        "ko": "정말 죄송합니다, 불편을 드렸네요. 바로 수리 기사님을 올려 보내 점검해 드리겠습니다. 지금 방에 계신가요?"
+      },
+      {
+        "speaker": "손님",
+        "zh": "我在房间里。如果一时修不好的话，可以帮我换一间房吗？",
+        "pinyin": "Wǒ zài fángjiān lǐ. Rúguǒ yīshí xiū bù hǎo dehuà, kěyǐ bāng wǒ huàn yī jiān fáng ma?",
+        "ko": "네, 방에 있어요. 만약 금방 수리가 안 되면 다른 방으로 바꿔 주실 수 있을까요?"
+      },
+      {
+        "speaker": "프런트 직원",
+        "zh": "当然没问题，如果修不好，我们立刻为您免费换到同楼层的安静房间。",
+        "pinyin": "Dāngrán méi wèntí, rúguǒ xiū bù hǎo, wǒmen lìkè wèi nín miǎnfèi huàndào tóng lóucéng de ānjìng fángjiān.",
+        "ko": "물론 문제없습니다. 수리가 어려우면 바로 같은 층의 조용한 방으로 무료 변경해 드리겠습니다."
+      },
+      {
+        "speaker": "손님",
+        "zh": "好的，麻烦快一点儿，房间里越来越热了。谢谢！",
+        "pinyin": "Hǎo de, máfan kuài yīdiǎnr, fángjiān lǐ yuèláiyuè rè le. Xièxie!",
+        "ko": "알겠어요, 좀 빨리 부탁드릴게요. 방이 점점 더워지네요. 감사합니다!"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "空调",
+        "pinyin": "kōngtiáo",
+        "meaning": "에어컨",
+        "tip": "여기서 调는 diào가 아니라 '조절하다' 뜻의 tiáo(2성)로 읽고, kōng은 숨을 강하게 내쉬며 1성으로 읽으세요."
+      },
+      {
+        "hanzi": "不制冷",
+        "pinyin": "bù zhìlěng",
+        "meaning": "냉방이 되지 않다",
+        "tip": "不(bù) 뒤에 4성 zhì가 오므로 실제 발음은 2성(bú zhìlěng)으로 올려 읽으세요."
+      },
+      {
+        "hanzi": "维修师傅",
+        "pinyin": "wéixiū shīfu",
+        "meaning": "수리 기사님",
+        "tip": "师傅의 傅는 4성이 아니라 경성으로 가볍게 떨어뜨려 'shīfu'라고 읽는 것이 자연스럽습니다."
+      },
+      {
+        "hanzi": "越来越热",
+        "pinyin": "yuèláiyuè rè",
+        "meaning": "점점 더워지다",
+        "tip": "yuè(ü 발음 4성) 두 번 사이에 lái(2성)가 들어가며, 마지막 rè는 혀를 말아 4성으로 강하게 읽으세요."
+      }
+    ]
+  },
+  {
+    "id": "daily_birthday_gift",
+    "category": "일상",
+    "title_ko": "친구 생일 선물 고르기",
+    "title_zh": "挑选生日礼物",
+    "title_pinyin": "Tiāoxuǎn shēngrì lǐwù",
+    "dialogue": [
+      {
+        "speaker": "나",
+        "zh": "下周六就是小美的生日了，我还没想好送她什么礼物，你帮我出出主意吧。",
+        "pinyin": "Xià zhōuliù jiùshì Xiǎoměi de shēngrì le, wǒ hái méi xiǎnghǎo sòng tā shénme lǐwù, nǐ bāng wǒ chūchu zhǔyi ba.",
+        "ko": "다음 주 토요일이 바로 샤오메이 생일인데 아직 무슨 선물을 줄지 못 정했어, 아이디어 좀 내 줘."
+      },
+      {
+        "speaker": "친구",
+        "zh": "小美平时挺喜欢喝茶和看书的，要不送她一套漂亮的茶杯怎么样？",
+        "pinyin": "Xiǎoměi píngshí tǐng xǐhuan hēchá hé kànshū de, yàobu sòng tā yī tào piàoliang de chábēi zěnmeyàng?",
+        "ko": "샤오메이 평소에 차 마시고 책 읽는 거 꽤 좋아하잖아, 예쁜 찻잔 세트 선물하는 건 어때?"
+      },
+      {
+        "speaker": "나",
+        "zh": "这个想法不错，不过我记得她家里已经有很多杯子了。",
+        "pinyin": "Zhège xiǎngfǎ bùcuò, bùguò wǒ jìde tā jiālǐ yǐjīng yǒu hěn duō bēizi le.",
+        "ko": "좋은 생각인데, 내 기억에 집에 컵이 이미 엄청 많았던 것 같아."
+      },
+      {
+        "speaker": "친구",
+        "zh": "那送一条围巾或者一瓶香水呢？现在天气越来越冷，围巾很实用。",
+        "pinyin": "Nà sòng yī tiáo wéijīn huòzhě yī píng xiāngshuǐ ne? Xiànzài tiānqì yuèláiyuè lěng, wéijīn hěn shíyòng.",
+        "ko": "그럼 목도리 하나나 향수 한 병은 어때? 요즘 날씨도 점점 추워지는데 목도리가 실용적이잖아."
+      },
+      {
+        "speaker": "나",
+        "zh": "对呀，围巾又好看又实用！你觉得她喜欢什么颜色？",
+        "pinyin": "Duì ya, wéijīn yòu hǎokàn yòu shíyòng! Nǐ juéde tā xǐhuan shénme yánsè?",
+        "ko": "맞아, 목도리는 예쁘기도 하고 실용적이네! 걔가 무슨 색 좋아할 것 같아?"
+      },
+      {
+        "speaker": "친구",
+        "zh": "她平时穿浅色的衣服比较多，选米白色或者淡粉色的应该会很合适。",
+        "pinyin": "Tā píngshí chuān qiǎnsè de yīfu bǐjiào duō, xuǎn mǐbáisè huòzhě dànfěnsè de yīnggāi huì hěn héshì.",
+        "ko": "평소에 밝은 색 옷을 많이 입으니까 아이보리나 연핑크 색으로 고르면 잘 어울릴 거야."
+      },
+      {
+        "speaker": "나",
+        "zh": "太好了，就选米白色的！我再买一张生日贺卡，写几句祝福的话。",
+        "pinyin": "Tài hǎo le, jiù xuǎn mǐbáisè de! Wǒ zài mǎi yī zhāng shēngrì hèkǎ, xiě jǐ jù zhùfú de huà.",
+        "ko": "너무 좋다, 아이보리 색으로 해야겠다! 생일 카드도 한 장 사서 축하하는 말 몇 마디 적을게."
+      },
+      {
+        "speaker": "친구",
+        "zh": "她收到一定会特别开心！周末我们一起去商场挑吧。",
+        "pinyin": "Tā shōudào yīdìng huì tèbié kāixīn! Zhōumò wǒmen yīqǐ qù shāngchǎng tiāo ba.",
+        "ko": "받으면 분명 엄청 기뻐할 거야! 주말에 같이 백화점 가서 고르자."
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "挑选",
+        "pinyin": "tiāoxuǎn",
+        "meaning": "고르다, 선별하다",
+        "tip": "tiāo(1성)를 길게 낸 뒤 xuǎn(3성)을 낮게 꺾어 읽되, x 뒤의 u는 입술을 모아 ü 소리를 내세요."
+      },
+      {
+        "hanzi": "越来越",
+        "pinyin": "yuèláiyuè",
+        "meaning": "점점 더 ~하다",
+        "tip": "yuè(4성)-lái(2성)-yuè(4성)의 높낮이 물결을 살려 빠르게 한 덩어리로 말하세요."
+      },
+      {
+        "hanzi": "又……又……",
+        "pinyin": "yòu ... yòu ...",
+        "meaning": "~하기도 하고 ~하기도 하다",
+        "tip": "두 개의 yòu(4성)를 리듬감 있게 강조하면 두 가지 장점이 또렷하게 들립니다."
+      },
+      {
+        "hanzi": "合适",
+        "pinyin": "héshì",
+        "meaning": "어울리다, 적합하다",
+        "tip": "hé(2성)를 올려 읽은 뒤 권설음 shì(4성)를 혀를 말아 강하게 내려 마무리하세요."
+      }
+    ]
+  }
+]
