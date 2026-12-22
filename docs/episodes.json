@@ -7,89 +7,271 @@
     "title_ko": "공항 입국 심사",
     "title_zh": "机场入境检查",
     "title_pinyin": "Jīchǎng rùjìng jiǎnchá",
-    "dialogue": [
-      {
-        "speaker": "심사관",
-        "zh": "你好，护照和入境卡给我一下。",
-        "pinyin": "Nǐ hǎo, hùzhào hé rùjìngkǎ gěi wǒ yīxià.",
-        "ko": "안녕하세요, 여권이랑 입국카드 좀 주세요.",
-        "audio": "audio/ep-01/turn-1.mp3"
+    "levels": {
+      "beginner": {
+        "label": "초급",
+        "badge": "HSK 3급",
+        "dialogue": [
+          {
+            "speaker": "심사관",
+            "zh": "你好，护照和入境卡给我一下。",
+            "pinyin": "Nǐ hǎo, hùzhào hé rùjìngkǎ gěi wǒ yīxià.",
+            "ko": "안녕하세요, 여권이랑 입국카드 좀 주세요.",
+            "audio": "audio/ep-01/beginner/turn-1.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "好，给你。入境卡都填好了。",
+            "pinyin": "Hǎo, gěi nǐ. Rùjìngkǎ dōu tiánhǎo le.",
+            "ko": "네, 여기요. 입국카드는 다 적었어요.",
+            "audio": "audio/ep-01/beginner/turn-2.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "这次来玩儿还是出差？",
+            "pinyin": "Zhè cì lái wánr háishi chūchāi?",
+            "ko": "이번에 여행 오셨어요, 출장이세요?",
+            "audio": "audio/ep-01/beginner/turn-3.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "来玩儿的，大概待五天。",
+            "pinyin": "Lái wánr de, dàgài dāi wǔ tiān.",
+            "ko": "여행 왔어요. 닷새쯤 있을 거예요.",
+            "audio": "audio/ep-01/beginner/turn-4.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "住哪儿？酒店订单有吗？",
+            "pinyin": "Zhù nǎr? Jiǔdiàn dìngdān yǒu ma?",
+            "ko": "어디 묵으세요? 호텔 예약 내역 있으신가요?",
+            "audio": "audio/ep-01/beginner/turn-5.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "住市中心那边，订单和返程机票都在这儿。",
+            "pinyin": "Zhù shìzhōngxīn nàbiān, dìngdān hé fǎnchéng jīpiào dōu zài zhèr.",
+            "ko": "시내 중심 쪽에 묵어요. 예약 내역이랑 돌아가는 비행기 표 다 여기 있어요.",
+            "audio": "audio/ep-01/beginner/turn-6.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "行，看下镜头，右手食指按一下。",
+            "pinyin": "Xíng, kàn xià jìngtóu, yòushǒu shízhǐ àn yīxià.",
+            "ko": "네, 카메라 한 번 보시고 오른손 검지 대주세요.",
+            "audio": "audio/ep-01/beginner/turn-7.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "好了，谢谢！",
+            "pinyin": "Hǎo le, xièxie!",
+            "ko": "네, 됐어요. 감사합니다!",
+            "audio": "audio/ep-01/beginner/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "来玩儿还是出差",
+            "pinyin": "lái wánr háishi chūchāi",
+            "meaning": "여행 왔어요, 출장이에요?",
+            "audio": "audio/ep-01/beginner/expr-1.mp3"
+          },
+          {
+            "hanzi": "待五天",
+            "pinyin": "dāi wǔ tiān",
+            "meaning": "닷새 머무르다",
+            "audio": "audio/ep-01/beginner/expr-2.mp3"
+          },
+          {
+            "hanzi": "酒店订单",
+            "pinyin": "jiǔdiàn dìngdān",
+            "meaning": "호텔 예약 내역",
+            "audio": "audio/ep-01/beginner/expr-3.mp3"
+          },
+          {
+            "hanzi": "看下镜头",
+            "pinyin": "kàn xià jìngtóu",
+            "meaning": "카메라를 잠깐 보다",
+            "audio": "audio/ep-01/beginner/expr-4.mp3"
+          }
+        ]
       },
-      {
-        "speaker": "여행객",
-        "zh": "好，给你。入境卡都填好了。",
-        "pinyin": "Hǎo, gěi nǐ. Rùjìngkǎ dōu tiánhǎo le.",
-        "ko": "네, 여기요. 입국카드는 다 적었어요.",
-        "audio": "audio/ep-01/turn-2.mp3"
+      "intermediate": {
+        "label": "중급",
+        "badge": "HSK 4~5급",
+        "dialogue": [
+          {
+            "speaker": "심사관",
+            "zh": "您好，请把护照和入境卡递给我，顺便摘一下口罩。",
+            "pinyin": "Nínhǎo, qǐng bǎ hùzhào hé rùjìngkǎ dì gěi wǒ, shùnbiàn zhāi yīxià kǒuzhào.",
+            "ko": "안녕하세요, 여권이랑 입국카드 좀 건네주시고 겸사겸사 마스크도 잠깐 벗어 주세요.",
+            "audio": "audio/ep-01/intermediate/turn-1.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "好的，给您。入境卡在飞机上就提前填好了，您看看有没有漏填的。",
+            "pinyin": "Hǎo de, gěi nín. Rùjìngkǎ zài fēijī shàng jiù tíqián tiánhǎo le, nín kànkan yǒu méiyǒu lòutián de.",
+            "ko": "네, 여기 있습니다. 입국카드는 비행기에서 미리 작성해 뒀는데 빠진 항목이 없는지 봐 주세요.",
+            "audio": "audio/ep-01/intermediate/turn-2.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "信息都挺全的。您这次过来是旅游还是商务出差？打算停留几天？",
+            "pinyin": "Xìnxī dōu tǐng quán de. Nín zhè cì guòlái shì lǚyóu háishi shāngwù chūchāi? Dǎsuàn tíngliú jǐ tiān?",
+            "ko": "정보는 다 잘 적으셨네요. 이번에 여행으로 오신 건가요, 아니면 비즈니스 출장이신가요? 며칠 머무르실 계획이에요?",
+            "audio": "audio/ep-01/intermediate/turn-3.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "纯粹来旅游的，刚好赶上年假，打算先在北京待三天，再去上海转两天。",
+            "pinyin": "Chúncuì lái lǚyóu de, gānghǎo gǎnshàng niánjià, dǎsuàn xiān zài Běijīng dāi sān tiān, zài qù Shànghǎi zhuàn liǎng tiān.",
+            "ko": "순수 여행이에요. 마침 연차 기간이라 먼저 베이징에서 사흘 지내고 상하이도 이틀쯤 둘러볼 생각이에요.",
+            "audio": "audio/ep-01/intermediate/turn-4.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "行程安排得挺紧凑啊。麻烦出示一下酒店预订单和返程机票的电子凭证。",
+            "pinyin": "Xíngchéng ānpái de tǐng jǐncòu a. Máfan chūshì yīxià jiǔdiàn yùdìngdān hé fǎnchéng jīpiào de diànzǐ píngzhèng.",
+            "ko": "일정이 꽤 알차네요. 번거로우시겠지만 호텔 예약 확인서랑 귀국 항공권 전자 바우처 좀 보여 주세요.",
+            "audio": "audio/ep-01/intermediate/turn-5.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "没问题，我都提前截图存手机里了，省得现场没网打不开，您看。",
+            "pinyin": "Méi wèntí, wǒ dōu tíqián jiétú cún shǒujī lǐ le, shěngde xiànchǎng méi wǎng dǎ bù kāi, nín kàn.",
+            "ko": "네, 여기 인터넷이 안 터져서 못 열까 봐 미리 다 캡처해서 휴대폰에 저장해 뒀어요. 확인해 보세요.",
+            "audio": "audio/ep-01/intermediate/turn-6.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "很清楚，另外您行李里没带水果或者肉制品之类的违禁品吧？",
+            "pinyin": "Hěn qīngchu, lìngwài nín xíngli lǐ méi dài shuǐguǒ huòzhě ròuzhìpǐn zhīlèi de wéijìnpǐn ba?",
+            "ko": "잘 보이네요. 혹시 짐 안에 과일이나 육가공품 같은 반입 금지 물품은 안 챙기셨죠?",
+            "audio": "audio/ep-01/intermediate/turn-7.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "没有，都是些换洗衣服和日用品。指纹录完了，谢谢您！",
+            "pinyin": "Méiyǒu, dōu shì xiē huànxǐ yīfu hé rìyòngpǐn. Zhǐwén lùwán le, xièxie nín!",
+            "ko": "네, 갈아입을 옷이랑 생필품뿐이에요. 지문도 다 찍었네요. 감사합니다!",
+            "audio": "audio/ep-01/intermediate/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "提前填好",
+            "pinyin": "tíqián tiánhǎo",
+            "meaning": "미리 작성해 두다",
+            "audio": "audio/ep-01/intermediate/expr-1.mp3"
+          },
+          {
+            "hanzi": "停留",
+            "pinyin": "tíngliú",
+            "meaning": "체류하다, 머무르다",
+            "audio": "audio/ep-01/intermediate/expr-2.mp3"
+          },
+          {
+            "hanzi": "出示",
+            "pinyin": "chūshì",
+            "meaning": "(증명서·서류 등을) 제시하다",
+            "audio": "audio/ep-01/intermediate/expr-3.mp3"
+          },
+          {
+            "hanzi": "省得",
+            "pinyin": "shěngde",
+            "meaning": "~하지 않도록, ~하는 수고를 덜기 위해",
+            "audio": "audio/ep-01/intermediate/expr-4.mp3"
+          }
+        ]
       },
-      {
-        "speaker": "심사관",
-        "zh": "这次来玩儿还是出差？",
-        "pinyin": "Zhè cì lái wánr háishi chūchāi?",
-        "ko": "이번에 여행 오셨어요, 출장이세요?",
-        "audio": "audio/ep-01/turn-3.mp3"
-      },
-      {
-        "speaker": "여행객",
-        "zh": "来玩儿的，大概待五天。",
-        "pinyin": "Lái wánr de, dàgài dāi wǔ tiān.",
-        "ko": "여행 왔어요. 닷새쯤 있을 거예요.",
-        "audio": "audio/ep-01/turn-4.mp3"
-      },
-      {
-        "speaker": "심사관",
-        "zh": "住哪儿？酒店订单有吗？",
-        "pinyin": "Zhù nǎr? Jiǔdiàn dìngdān yǒu ma?",
-        "ko": "어디 묵으세요? 호텔 예약 내역 있으신가요?",
-        "audio": "audio/ep-01/turn-5.mp3"
-      },
-      {
-        "speaker": "여행객",
-        "zh": "住市中心那边，订单和返程机票都在这儿。",
-        "pinyin": "Zhù shìzhōngxīn nàbiān, dìngdān hé fǎnchéng jīpiào dōu zài zhèr.",
-        "ko": "시내 중심 쪽에 묵어요. 예약 내역이랑 돌아가는 비행기 표 다 여기 있어요.",
-        "audio": "audio/ep-01/turn-6.mp3"
-      },
-      {
-        "speaker": "심사관",
-        "zh": "行，看下镜头，右手食指按一下。",
-        "pinyin": "Xíng, kàn xià jìngtóu, yòushǒu shízhǐ àn yīxià.",
-        "ko": "네, 카메라 한 번 보시고 오른손 검지 대주세요.",
-        "audio": "audio/ep-01/turn-7.mp3"
-      },
-      {
-        "speaker": "여행객",
-        "zh": "好了，谢谢！",
-        "pinyin": "Hǎo le, xièxie!",
-        "ko": "네, 됐어요. 감사합니다!",
-        "audio": "audio/ep-01/turn-8.mp3"
+      "advanced": {
+        "label": "고급",
+        "badge": "HSK 6급",
+        "dialogue": [
+          {
+            "speaker": "심사관",
+            "zh": "您好，请出示护照和入境登记卡，麻烦稍微配合一下，把眼镜也摘下来核对人像。",
+            "pinyin": "Nínhǎo, qǐng chūshì hùzhào hé rùjìng dēngjìkǎ, máfan shāowēi pèihé yīxià, bǎ yǎnjìng yě zhāi xiàlái héduì rénxiàng.",
+            "ko": "안녕하세요, 여권과 입국신고서 제시해 주시고요. 얼굴 대조를 위해 잠깐 안경도 벗어 주시면 감사하겠습니다.",
+            "audio": "audio/ep-01/advanced/turn-1.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "好的，没问题。上次过来还是两年前，现在自助通关和人工通道分流得更顺畅了。",
+            "pinyin": "Hǎo de, méi wèntí. Shàngcì guòlái háishi liǎng nián qián, xiànzài zìzhù tōngguān hé réngōng tōngdào fēnliú de gèng shùnchàng le.",
+            "ko": "네, 알겠습니다. 마지막으로 온 게 2년 전인데, 이제 자동출입국심사랑 대면 심사 줄이 훨씬 원활하게 분산되네요.",
+            "audio": "audio/ep-01/advanced/turn-2.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "对，最近出入境客流量大了不少，分流一下确实省时省力。您这次入境的主要事由是？",
+            "pinyin": "Duì, zuìjìn chūrùjìng kèliúliàng dà le bù shǎo, fēnliú yīxià quèshí shěngshí shěnglì. Nín zhè cì rùjìng de zhǔyào shìyóu shì?",
+            "ko": "맞아요, 요즘 출입국 승객이 부쩍 늘어서 분산 운영하니까 확실히 시간도 힘도 덜 들더라고요. 이번에 입국하신 주된 목적은 무엇인가요?",
+            "audio": "audio/ep-01/advanced/turn-3.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "一半是休假散心，顺道拜访几位老朋友。正好赶上免签政策，说走就走特别方便。",
+            "pinyin": "Yībàn shì xiūjià sànxīn, shùndào bàifǎng jǐ wèi lǎo péngyou. Zhènghǎo gǎnshàng miǎnqiān zhèngcè, shuō zǒu jiù zǒu tèbié fāngbiàn.",
+            "ko": "반쯤은 휴가 겸 기분 전환이고, 오는 길에 오랜 친구들도 좀 만나려고요. 마침 무비자 정책이 시행돼서 마음먹은 대로 훌쩍 떠나오기 정말 편해졌어요.",
+            "audio": "audio/ep-01/advanced/turn-4.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "确实，现在往来便利多了。那您在境内的落脚点已经定好了吗？烦请提供下住宿和离境行程单。",
+            "pinyin": "Quèshí, xiànzài wǎnglái biànlì duō le. Nà nín zài jìngnèi de luòjiǎodiǎn yǐjīng dìnghǎo le ma? Fánqǐng tígōng xià zhùsù hé líjìng xíngchéngdān.",
+            "ko": "그렇죠, 요즘 오가기가 훨씬 수월해졌어요. 그럼 국내에서 묵으실 곳은 정해지셨나요? 숙소랑 출국 일정표 좀 보여 주시겠어요?",
+            "audio": "audio/ep-01/advanced/turn-5.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "早备齐了，纸质的和电子版各留了一份，有备无患嘛。计划下周二从浦东机场离境。",
+            "pinyin": "Zǎo bèiqí le, zhǐzhì de hé diànzǐbǎn gè liú le yī fèn, yǒubèi wúhuàn ma. Jìhuà xià zhōu'èr cóng Pǔdōng Jīchǎng líjìng.",
+            "ko": "미리 다 챙겨 뒀어요. 만약을 대비해 종이 출력본이랑 전자 파일 둘 다 준비했죠. 다음 주 화요일에 푸둥공항으로 출국할 예정입니다.",
+            "audio": "audio/ep-01/advanced/turn-6.mp3"
+          },
+          {
+            "speaker": "심사관",
+            "zh": "核实无误，章已经给您盖好了。请收好证件，后面提取行李时记得留意海关申报通道。",
+            "pinyin": "Héshí wúwù, zhāng yǐjīng gěi nín gàihǎo le. Qǐng shōuhǎo zhèngjiàn, hòumiàn tíqǔ xíngli shí jìde liúyì hǎiguān shēnbào tōngdào.",
+            "ko": "이상 없이 확인됐고 도장 찍어 드렸습니다. 서류 잘 챙기시고, 뒤에서 수하물 찾으실 때 세관 신고 통로 안내도 참고하세요.",
+            "audio": "audio/ep-01/advanced/turn-7.mp3"
+          },
+          {
+            "speaker": "여행객",
+            "zh": "明白，辛苦您了！祝您工作顺利。",
+            "pinyin": "Míngbai, xīnkǔ nín le! Zhù nín gōngzuò shùnlì.",
+            "ko": "알겠습니다, 수고 많으셨어요! 좋은 하루 보내세요.",
+            "audio": "audio/ep-01/advanced/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "省时省力",
+            "pinyin": "shěngshí shěnglì",
+            "meaning": "시간과 수고를 덜다",
+            "audio": "audio/ep-01/advanced/expr-1.mp3"
+          },
+          {
+            "hanzi": "说走就走",
+            "pinyin": "shuō zǒu jiù zǒu",
+            "meaning": "마음먹으면 바로 떠나다",
+            "audio": "audio/ep-01/advanced/expr-2.mp3"
+          },
+          {
+            "hanzi": "有备无患",
+            "pinyin": "yǒubèi wúhuàn",
+            "meaning": "유비무환, 미리 대비하면 걱정이 없다",
+            "audio": "audio/ep-01/advanced/expr-3.mp3"
+          },
+          {
+            "hanzi": "核实无误",
+            "pinyin": "héshí wúwù",
+            "meaning": "확인 결과 이상 없다",
+            "audio": "audio/ep-01/advanced/expr-4.mp3"
+          }
+        ]
       }
-    ],
-    "expressions": [
-      {
-        "hanzi": "来玩儿还是出差",
-        "pinyin": "lái wánr háishi chūchāi",
-        "meaning": "여행 왔어요, 출장이에요?",
-        "audio": "audio/ep-01/expr-1.mp3"
-      },
-      {
-        "hanzi": "待五天",
-        "pinyin": "dāi wǔ tiān",
-        "meaning": "닷새 머무르다",
-        "audio": "audio/ep-01/expr-2.mp3"
-      },
-      {
-        "hanzi": "酒店订单",
-        "pinyin": "jiǔdiàn dìngdān",
-        "meaning": "호텔 예약 내역",
-        "audio": "audio/ep-01/expr-3.mp3"
-      },
-      {
-        "hanzi": "看下镜头",
-        "pinyin": "kàn xià jìngtóu",
-        "meaning": "카메라를 잠깐 보다",
-        "audio": "audio/ep-01/expr-4.mp3"
-      }
-    ]
+    }
   }
 ]

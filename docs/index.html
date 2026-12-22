@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>HSK 3급 1분 중국어 회화</title>
+  <title>HSK 1분 중국어 회화 (초급 · 중급 · 고급)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+SC:wght@500;700;900&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -37,40 +37,130 @@
     .app {
       max-width: 680px;
       margin: 0 auto;
-      padding: 16px 14px 24px 14px;
+      padding: 14px 14px 24px 14px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 15px;
     }
 
-    /* Top Archive Bar */
+    /* Top Bar: 좌측 상단 난이도 선택 버튼 + 우측 회차 선택 */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
+      position: relative;
+      z-index: 30;
     }
 
-    .brand {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--ink-soft);
-      letter-spacing: -0.01em;
+    .level-picker {
+      position: relative;
+      flex-shrink: 0;
     }
+
+    .level-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--ink);
+      color: var(--white);
+      border: 1.5px solid var(--ink);
+      border-radius: 11px;
+      padding: 8px 11px;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      letter-spacing: -0.01em;
+      box-shadow: 0 2px 6px rgba(29, 41, 57, 0.14);
+      transition: transform 0.12s ease, background-color 0.15s ease;
+    }
+
+    .level-trigger:active { transform: scale(0.98); }
+
+    .lvl-chip {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      line-height: 1.25;
+    }
+    .lvl-beginner { background: #34D399; color: #064E3B; }
+    .lvl-intermediate { background: #FBBF24; color: #78350F; }
+    .lvl-advanced { background: #F87171; color: #7F1D1D; }
+
+    .chevron {
+      width: 13px;
+      height: 13px;
+      transition: transform 0.18s ease;
+      opacity: 0.9;
+    }
+    .level-picker.open .chevron { transform: rotate(180deg); }
+
+    .level-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      width: 268px;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 15px;
+      padding: 7px;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+      z-index: 40;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .level-picker.open .level-menu { display: flex; }
+
+    .level-opt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      border: 1.5px solid transparent;
+      background: transparent;
+      border-radius: 11px;
+      padding: 10px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
+    }
+    .level-opt:hover { background: #F8FAFC; }
+    .level-opt.selected {
+      background: #F4F7FA;
+      border-color: var(--ink);
+    }
+
+    .opt-main { display: flex; flex-direction: column; gap: 2px; }
+    .opt-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .opt-desc { font-size: 12px; font-weight: 500; color: var(--muted); }
+    .opt-check { font-size: 15px; font-weight: 800; color: var(--ink); opacity: 0; }
+    .level-opt.selected .opt-check { opacity: 1; }
 
     .ep-select {
       appearance: none;
       background: var(--white);
       border: 1.5px solid var(--border);
-      border-radius: 10px;
-      padding: 7px 30px 7px 12px;
-      font-size: 14px;
+      border-radius: 11px;
+      padding: 8px 28px 8px 10px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--ink);
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%231D2939' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
-      background-position: right 10px center;
-      max-width: 64%;
+      background-position: right 9px center;
+      min-width: 0;
+      flex: 1;
+      max-width: 52%;
       text-overflow: ellipsis;
     }
 
@@ -92,12 +182,12 @@
       gap: 8px;
     }
 
-    .pills { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .pills { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 
     .cat-pill {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 800;
-      padding: 4px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
       color: #FFFFFF;
     }
@@ -105,16 +195,23 @@
     .cat-daily { background: #2D8A85; }
 
     .ep-pill {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 800;
-      padding: 4px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
       background: rgba(248, 212, 130, 0.18);
       border: 1px solid rgba(248, 212, 130, 0.5);
       color: #F8D482;
     }
 
-    .date-tag { font-size: 12.5px; color: #CBD5E1; font-weight: 600; }
+    .hero-lvl-pill {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .date-tag { font-size: 12.5px; color: #CBD5E1; font-weight: 600; flex-shrink: 0; }
 
     .title-ko {
       font-size: calc(25px * var(--scale));
@@ -218,11 +315,7 @@
     .turn.left { align-self: flex-start; align-items: flex-start; }
     .turn.right { align-self: flex-end; align-items: flex-end; }
 
-    .turn-head {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .turn-head { display: flex; align-items: center; gap: 6px; }
 
     .sp-badge {
       font-size: 13px;
@@ -440,7 +533,39 @@
 <body>
   <div class="app">
     <div class="topbar">
-      <div class="brand">🇨🇳 HSK 3급 1분 중국어</div>
+      <!-- 좌측 상단 난이도 선택 버튼 (HSK 3급 1분 중국어 -> 초급/중급/고급) -->
+      <div class="level-picker" id="level-picker">
+        <button id="level-btn" class="level-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <span>🇨🇳</span>
+          <span id="level-btn-text">HSK 3급 1분 중국어</span>
+          <span id="level-btn-chip" class="lvl-chip lvl-beginner">초급</span>
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div id="level-menu" class="level-menu" role="listbox">
+          <button class="level-opt" data-level="beginner" type="button" role="option">
+            <div class="opt-main">
+              <div class="opt-title"><span class="lvl-chip lvl-beginner">초급</span> HSK 3급 1분 중국어</div>
+              <div class="opt-desc">짧고 쉬운 실전 핵심 구어체</div>
+            </div>
+            <span class="opt-check">✓</span>
+          </button>
+          <button class="level-opt" data-level="intermediate" type="button" role="option">
+            <div class="opt-main">
+              <div class="opt-title"><span class="lvl-chip lvl-intermediate">중급</span> HSK 4~5급 1분 중국어</div>
+              <div class="opt-desc">자연스러운 일상·업무 연결 회화</div>
+            </div>
+            <span class="opt-check">✓</span>
+          </button>
+          <button class="level-opt" data-level="advanced" type="button" role="option">
+            <div class="opt-main">
+              <div class="opt-title"><span class="lvl-chip lvl-advanced">고급</span> HSK 6급 1분 중국어</div>
+              <div class="opt-desc">원어민 뉘앙스·관용 표현 회화</div>
+            </div>
+            <span class="opt-check">✓</span>
+          </button>
+        </div>
+      </div>
+
       <select id="ep-select" class="ep-select" aria-label="회차 선택"></select>
     </div>
 
@@ -463,9 +588,18 @@
     const PLAY_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>`;
     const STOP_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>`;
 
+    const LEVEL_UI = {
+      beginner: { label: "초급", badge: "HSK 3급", btnText: "HSK 3급 1분 중국어", chipCls: "lvl-beginner" },
+      intermediate: { label: "중급", badge: "HSK 4~5급", btnText: "HSK 4~5급 1분 중국어", chipCls: "lvl-intermediate" },
+      advanced: { label: "고급", badge: "HSK 6급", btnText: "HSK 6급 1분 중국어", chipCls: "lvl-advanced" },
+    };
+
     const SPEEDS = [1.0, 0.8, 1.2];
     let speedIdx = 0;
     let fontScale = 1.0;
+    let currentLevel = localStorage.getItem("hsk_level") || "beginner";
+    if (!LEVEL_UI[currentLevel]) currentLevel = "beginner";
+
     let episodes = [];
     let currentEp = null;
     let currentAudio = null;
@@ -474,6 +608,18 @@
 
     function esc(str) {
       return String(str).replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+    }
+
+    function syncLevelButton() {
+      const meta = LEVEL_UI[currentLevel];
+      document.getElementById("level-btn-text").textContent = meta.btnText;
+      const chip = document.getElementById("level-btn-chip");
+      chip.textContent = meta.label;
+      chip.className = "lvl-chip " + meta.chipCls;
+
+      document.querySelectorAll(".level-opt").forEach(btn => {
+        btn.classList.toggle("selected", btn.dataset.level === currentLevel);
+      });
     }
 
     function stopPlayback() {
@@ -527,14 +673,8 @@
           audio.playbackRate = SPEEDS[speedIdx];
           currentAudio = audio;
           audio.onended = () => { currentAudio = null; finish(); };
-          audio.onerror = () => {
-            currentAudio = null;
-            speakFallback(fallbackText, finish);
-          };
-          audio.play().catch(() => {
-            currentAudio = null;
-            speakFallback(fallbackText, finish);
-          });
+          audio.onerror = () => { currentAudio = null; speakFallback(fallbackText, finish); };
+          audio.play().catch(() => { currentAudio = null; speakFallback(fallbackText, finish); });
         } else {
           speakFallback(fallbackText, finish);
         }
@@ -552,10 +692,7 @@
     }
 
     async function playAllDialogue() {
-      if (isPlayingAll) {
-        stopPlayback();
-        return;
-      }
+      if (isPlayingAll) { stopPlayback(); return; }
       stopPlayback();
       isPlayingAll = true;
       const btn = document.getElementById("play-all-btn");
@@ -575,14 +712,24 @@
       if (isPlayingAll) stopPlayback();
     }
 
+    function getLevelBlock(ep) {
+      if (ep.levels && ep.levels[currentLevel]) return ep.levels[currentLevel];
+      if (ep.levels && ep.levels.beginner) return ep.levels.beginner;
+      return { label: "초급", badge: "HSK 3급", dialogue: ep.dialogue || [], expressions: ep.expressions || [] };
+    }
+
     function renderEpisode(ep) {
       stopPlayback();
       currentEp = ep;
+      syncLevelButton();
+
+      const meta = LEVEL_UI[currentLevel];
+      const blk = getLevelBlock(ep);
       const catCls = ep.category === "여행" ? "cat-travel" : "cat-daily";
       const speakers = [];
-      ep.dialogue.forEach(t => { if (!speakers.includes(t.speaker)) speakers.push(t.speaker); });
+      blk.dialogue.forEach(t => { if (!speakers.includes(t.speaker)) speakers.push(t.speaker); });
 
-      const turnsHtml = ep.dialogue.map((t, idx) => {
+      const turnsHtml = blk.dialogue.map((t, idx) => {
         const isRight = speakers.length > 1 && t.speaker === speakers[1];
         const side = isRight ? "right" : "left";
         const spCls = isRight ? "sp-b" : "sp-a";
@@ -602,7 +749,7 @@
         `;
       }).join("");
 
-      const exprHtml = ep.expressions.map((e, idx) => {
+      const exprHtml = blk.expressions.map((e) => {
         const audio = e.audio || "";
         return `
           <div class="expr-card" data-audio="${esc(audio)}" data-zh="${esc(e.hanzi)}">
@@ -622,6 +769,7 @@
             <div class="pills">
               <span class="cat-pill ${catCls}">${esc(ep.category)}</span>
               <span class="ep-pill">EP.${String(ep.episode).padStart(2, "0")}</span>
+              <span class="hero-lvl-pill ${meta.chipCls}">${esc(meta.label)} · ${esc(meta.badge)}</span>
             </div>
             <span class="date-tag">${esc(ep.date || "")}</span>
           </div>
@@ -645,7 +793,7 @@
 
         <section class="section">
           <div class="sec-head">
-            <h2 class="sec-title"><span class="sec-bar bar-conv"></span>실전 회화</h2>
+            <h2 class="sec-title"><span class="sec-bar bar-conv"></span>실전 회화 (${esc(meta.label)})</h2>
             <span class="sec-hint">문장을 누르면 바로 읽어 줘요</span>
           </div>
           <div class="dialogue-list">${turnsHtml}</div>
@@ -660,20 +808,13 @@
         </section>
       `;
 
-      // Bind toggles
       const pyBtn = document.getElementById("toggle-py");
       const koBtn = document.getElementById("toggle-ko");
       pyBtn.classList.toggle("active", !document.body.classList.contains("hide-pinyin"));
       koBtn.classList.toggle("active", !document.body.classList.contains("hide-ko"));
 
-      pyBtn.onclick = () => {
-        document.body.classList.toggle("hide-pinyin");
-        pyBtn.classList.toggle("active");
-      };
-      koBtn.onclick = () => {
-        document.body.classList.toggle("hide-ko");
-        koBtn.classList.toggle("active");
-      };
+      pyBtn.onclick = () => { document.body.classList.toggle("hide-pinyin"); pyBtn.classList.toggle("active"); };
+      koBtn.onclick = () => { document.body.classList.toggle("hide-ko"); koBtn.classList.toggle("active"); };
       document.getElementById("font-dec").onclick = () => {
         fontScale = Math.max(0.85, +(fontScale - 0.1).toFixed(2));
         document.documentElement.style.setProperty("--scale", fontScale);
@@ -683,19 +824,44 @@
         document.documentElement.style.setProperty("--scale", fontScale);
       };
 
-      // Bind per-bubble & per-expression click-to-play
       document.querySelectorAll(".bubble, .expr-card").forEach(el => {
         el.onclick = () => {
           const wasSame = activeEl === el;
           stopPlayback();
-          if (!wasSame) {
-            playClip(el.dataset.audio, el.dataset.zh, el);
-          }
+          if (!wasSame) playClip(el.dataset.audio, el.dataset.zh, el);
         };
       });
     }
 
+    // Top-left level dropdown interaction
+    const picker = document.getElementById("level-picker");
+    const levelBtn = document.getElementById("level-btn");
+    levelBtn.onclick = (e) => {
+      e.stopPropagation();
+      const willOpen = !picker.classList.contains("open");
+      picker.classList.toggle("open", willOpen);
+      levelBtn.setAttribute("aria-expanded", String(willOpen));
+    };
+
+    document.querySelectorAll(".level-opt").forEach(btn => {
+      btn.onclick = () => {
+        currentLevel = btn.dataset.level;
+        localStorage.setItem("hsk_level", currentLevel);
+        picker.classList.remove("open");
+        levelBtn.setAttribute("aria-expanded", "false");
+        if (currentEp) renderEpisode(currentEp);
+      };
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!picker.contains(e.target)) {
+        picker.classList.remove("open");
+        levelBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
     async function init() {
+      syncLevelButton();
       const res = await fetch("episodes.json?t=" + Date.now());
       episodes = await res.json();
       if (!episodes.length) {
@@ -703,7 +869,6 @@
         return;
       }
 
-      // Latest first in dropdown
       const sorted = [...episodes].sort((a, b) => b.episode - a.episode);
       const sel = document.getElementById("ep-select");
       sel.innerHTML = sorted.map(ep =>
@@ -711,6 +876,11 @@
       ).join("");
 
       const params = new URLSearchParams(window.location.search);
+      const reqLvl = params.get("level");
+      if (reqLvl && LEVEL_UI[reqLvl]) {
+        currentLevel = reqLvl;
+        localStorage.setItem("hsk_level", currentLevel);
+      }
       const reqEp = Number(params.get("ep"));
       const initial = sorted.find(e => e.episode === reqEp) || sorted[0];
       sel.value = String(initial.episode);

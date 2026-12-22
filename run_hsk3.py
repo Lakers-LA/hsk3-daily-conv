@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-HSK 3급 1분 상황별 중국어 회화 웹페이지 자동 업데이트기
+1분 상황별 중국어 회화(초급/중급/고급) 웹페이지 자동 업데이트기
 - 매주 월·수·금 오전 9:00 (KST) 실행
-- edge-tts로 남/여 2인 원어민 중국어 음성 MP3 생성 (장애 시 gTTS 자동 폴백)
+- 같은 실전 상황을 초급(HSK 3급) · 중급(HSK 4~5급) · 고급(HSK 6급) 3단계로 발행
+- edge-tts로 남/여 2인 원어민 중국어 음성 MP3 병렬 생성 (장애 시 gTTS 자동 폴백)
 - docs/episodes.json 및 history.json 업데이트 -> GitHub Pages 자동 반영
 """
 
@@ -24,6 +25,12 @@ KST = timezone(timedelta(hours=9))
 
 VOICE_SPEAKER_A = "zh-CN-YunxiNeural"     # 또렷한 원어민 남성
 VOICE_SPEAKER_B = "zh-CN-XiaoxiaoNeural"  # 또렷한 원어민 여성
+LEVEL_KEYS = ("beginner", "intermediate", "advanced")
+LEVEL_RATES = {
+    "beginner": ("-10%", "-12%"),
+    "intermediate": ("-5%", "-8%"),
+    "advanced": ("+0%", "-4%"),
+}
 
 
 def save_gtts(text: str, out_mp3: Path) -> None:
@@ -33,15 +40,7 @@ def save_gtts(text: str, out_mp3: Path) -> None:
     tts.save(str(out_mp3))
 
 
-async def generate_audio_files(episode: int, item: dict) -> tuple[list[str], list[str]]:
-    ep_dir = AUDIO_DIR / f"ep-{episode:02d}"
-    ep_dir.mkdir(parents=True, exist_ok=True)
-
-    speakers: list[str] = []
-    for t in item["dialogue"]:
-        if t["speaker"] not in speakers:
-            speakers.append(t["speaker"])
-
+async def generate_all_level_audio(episode: int, item: dict) -> dict[str, tuple[list[str], list[str]]]:
     use_edge = True
     try:
         import edge_tts
@@ -49,33 +48,55 @@ async def generate_audio_files(episode: int, item: dict) -> tuple[list[str], lis
         edge_tts = None
         use_edge = False
 
+    sem = asyncio.Semaphore(4)
+
     async def synth_one(text: str, voice: str, rate: str, out_mp3: Path) -> None:
         nonlocal use_edge
-        if use_edge and edge_tts is not None:
-            try:
-                comm = edge_tts.Communicate(text, voice=voice, rate=rate)
-                await comm.save(str(out_mp3))
-                if out_mp3.exists() and out_mp3.stat().st_size > 200:
-                    return
-            except Exception as exc:
-                print(f"[TTS] edge-tts unavailable ({exc}); switching to gTTS fallback.")
-                use_edge = False
-        save_gtts(text, out_mp3)
+        async with sem:
+            if use_edge and edge_tts is not None:
+                try:
+                    comm = edge_tts.Communicate(text, voice=voice, rate=rate)
+                    await comm.save(str(out_mp3))
+                    if out_mp3.exists() and out_mp3.stat().st_size > 200:
+                        return
+                except Exception as exc:
+                    print(f"[TTS] edge-tts unavailable ({exc}); switching to gTTS fallback.")
+                    use_edge = False
+            await asyncio.to_thread(save_gtts, text, out_mp3)
 
-    turn_paths: list[str] = []
-    for idx, turn in enumerate(item["dialogue"], start=1):
-        voice = VOICE_SPEAKER_B if (len(speakers) > 1 and turn["speaker"] == speakers[1]) else VOICE_SPEAKER_A
-        out_mp3 = ep_dir / f"turn-{idx}.mp3"
-        await synth_one(turn["zh"], voice, "-8%", out_mp3)
-        turn_paths.append(f"audio/ep-{episode:02d}/turn-{idx}.mp3")
+    results: dict[str, tuple[list[str], list[str]]] = {}
+    tasks = []
 
-    expr_paths: list[str] = []
-    for idx, exp in enumerate(item["expressions"], start=1):
-        out_mp3 = ep_dir / f"expr-{idx}.mp3"
-        await synth_one(exp["hanzi"], VOICE_SPEAKER_B, "-10%", out_mp3)
-        expr_paths.append(f"audio/ep-{episode:02d}/expr-{idx}.mp3")
+    for lvl in LEVEL_KEYS:
+        blk = item["levels"][lvl]
+        lvl_dir = AUDIO_DIR / f"ep-{episode:02d}" / lvl
+        lvl_dir.mkdir(parents=True, exist_ok=True)
+        turn_rate, expr_rate = LEVEL_RATES[lvl]
 
-    return turn_paths, expr_paths
+        speakers: list[str] = []
+        for t in blk["dialogue"]:
+            if t["speaker"] not in speakers:
+                speakers.append(t["speaker"])
+
+        turn_paths: list[str] = []
+        for idx, turn in enumerate(blk["dialogue"], start=1):
+            voice = VOICE_SPEAKER_B if (len(speakers) > 1 and turn["speaker"] == speakers[1]) else VOICE_SPEAKER_A
+            out_mp3 = lvl_dir / f"turn-{idx}.mp3"
+            rel = f"audio/ep-{episode:02d}/{lvl}/turn-{idx}.mp3"
+            turn_paths.append(rel)
+            tasks.append(synth_one(turn["zh"], voice, turn_rate, out_mp3))
+
+        expr_paths: list[str] = []
+        for idx, exp in enumerate(blk["expressions"], start=1):
+            out_mp3 = lvl_dir / f"expr-{idx}.mp3"
+            rel = f"audio/ep-{episode:02d}/{lvl}/expr-{idx}.mp3"
+            expr_paths.append(rel)
+            tasks.append(synth_one(exp["hanzi"], VOICE_SPEAKER_B, expr_rate, out_mp3))
+
+        results[lvl] = (turn_paths, expr_paths)
+
+    await asyncio.gather(*tasks)
+    return results
 
 
 def load_history() -> dict:
@@ -105,7 +126,40 @@ def save_episodes(items: list[dict]) -> None:
     EPISODES_PATH.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def build_episode_payload(episode: int, date_str: str, item: dict, turn_audio: list[str], expr_audio: list[str]) -> dict:
+def build_episode_payload(
+    episode: int,
+    date_str: str,
+    item: dict,
+    audio_by_level: dict[str, tuple[list[str], list[str]]],
+) -> dict:
+    levels_payload = {}
+    for lvl in LEVEL_KEYS:
+        blk = item["levels"][lvl]
+        turn_audio, expr_audio = audio_by_level[lvl]
+        levels_payload[lvl] = {
+            "label": blk["label"],
+            "badge": blk["badge"],
+            "dialogue": [
+                {
+                    "speaker": t["speaker"],
+                    "zh": t["zh"],
+                    "pinyin": t["pinyin"],
+                    "ko": t["ko"],
+                    "audio": turn_audio[i],
+                }
+                for i, t in enumerate(blk["dialogue"])
+            ],
+            "expressions": [
+                {
+                    "hanzi": e["hanzi"],
+                    "pinyin": e["pinyin"],
+                    "meaning": e["meaning"],
+                    "audio": expr_audio[i],
+                }
+                for i, e in enumerate(blk["expressions"])
+            ],
+        }
+
     return {
         "episode": episode,
         "date": date_str,
@@ -114,30 +168,12 @@ def build_episode_payload(episode: int, date_str: str, item: dict, turn_audio: l
         "title_ko": item["title_ko"],
         "title_zh": item["title_zh"],
         "title_pinyin": item["title_pinyin"],
-        "dialogue": [
-            {
-                "speaker": t["speaker"],
-                "zh": t["zh"],
-                "pinyin": t["pinyin"],
-                "ko": t["ko"],
-                "audio": turn_audio[i],
-            }
-            for i, t in enumerate(item["dialogue"])
-        ],
-        "expressions": [
-            {
-                "hanzi": e["hanzi"],
-                "pinyin": e["pinyin"],
-                "meaning": e["meaning"],
-                "audio": expr_audio[i],
-            }
-            for i, e in enumerate(item["expressions"])
-        ],
+        "levels": levels_payload,
     }
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="HSK 3급 1분 중국어 웹페이지 자동 업데이트")
+    parser = argparse.ArgumentParser(description="1분 중국어(초급/중급/고급) 웹페이지 자동 업데이트")
     parser.add_argument("--topic-id", type=str, default=None, help="특정 주제 ID 강제 지정")
     parser.add_argument("--preview", action="store_true", help="history.json을 변경하지 않고 EP.01 미리보기 빌드")
     parser.add_argument("--force", action="store_true", help="오늘 이미 발행했더라도 강제 실행")
@@ -164,14 +200,15 @@ def main() -> None:
             return
 
     next_ep = 1 if args.preview else int(history.get("episode", 0)) + 1
-    turn_audio, expr_audio = asyncio.run(generate_audio_files(next_ep, selected))
-    ep_payload = build_episode_payload(next_ep, today_kst, selected, turn_audio, expr_audio)
+    audio_by_level = asyncio.run(generate_all_level_audio(next_ep, selected))
+    ep_payload = build_episode_payload(next_ep, today_kst, selected, audio_by_level)
 
     episodes = [e for e in load_episodes() if e.get("episode") != next_ep]
     episodes.append(ep_payload)
     episodes.sort(key=lambda e: e["episode"])
     save_episodes(episodes)
-    print(f"BUILT WEB EP.{next_ep:02d}: {selected['title_ko']} ({len(turn_audio)} turns + {len(expr_audio)} expr MP3s)")
+    total_mp3 = sum(len(t) + len(e) for t, e in audio_by_level.values())
+    print(f"BUILT WEB EP.{next_ep:02d}: {selected['title_ko']} (3 levels, {total_mp3} MP3s)")
 
     if args.preview:
         return
