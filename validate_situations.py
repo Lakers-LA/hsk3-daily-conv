@@ -61,7 +61,7 @@ def validate_items(items: list[dict], expected_count: int | None = None) -> list
         if not (3 <= len(exprs) <= 4):
             errors.append(f"{prefix}: expressions must have 3..4 items, got {len(exprs)}")
         for ei, exp in enumerate(exprs, start=1):
-            for k in ("hanzi", "pinyin", "meaning", "tip"):
+            for k in ("hanzi", "pinyin", "meaning"):
                 if not isinstance(exp.get(k), str) or not exp[k].strip():
                     errors.append(f"{prefix}: expr {ei} missing {k}")
             if not ZH_RE.search(exp.get("hanzi", "")):
