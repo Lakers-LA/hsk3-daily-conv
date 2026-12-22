@@ -1,4 +1,4 @@
-name: HSK 3급 1분 중국어 회화 자동 발송
+name: HSK 3급 1분 중국어 웹페이지 자동 업데이트 & 알림
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       topic_id:
-        description: '특정 주제 ID 수동 발송 (비워두면 다음 미발송 주제 자동 선정)'
+        description: '특정 주제 ID 수동 발행 (비워두면 다음 미발행 주제 자동 선정)'
         required: false
         default: ''
 
@@ -15,47 +15,52 @@ permissions:
   contents: write
 
 jobs:
-  hsk3-conv:
+  publish-hsk3:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Install CJK & Pinyin diacritic fonts
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk fonts-noto-core
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Install Playwright & Chromium
-        run: |
-          pip install -r requirements.txt
-          playwright install chromium
-          playwright install-deps chromium
+      - name: Install edge-tts
+        run: pip install -r requirements.txt
 
-      - name: Generate conversation card & send to Telegram
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      - name: Build next episode audio & web data
         run: |
           if [ -n "${{ github.event.inputs.topic_id }}" ]; then
-            python3 run_hsk3.py --topic-id "${{ github.event.inputs.topic_id }}" --force
+            python3 run_hsk3.py --topic-id "${{ github.event.inputs.topic_id }}" --build-only --force
           else
-            python3 run_hsk3.py
+            python3 run_hsk3.py --build-only
           fi
 
-      - name: Commit updated history
+      - name: Commit & push updated website (GitHub Pages)
+        id: push_site
         run: |
           git config user.name "hsk3-conv-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add history.json
+          git add docs/ history.json
           if ! git diff --cached --quiet; then
             EP=$(python3 -c "import json; print(json.load(open('history.json'))['episode'])")
-            git commit -m "chore: record EP.${EP} HSK3 delivery"
+            git commit -m "feat: publish HSK3 EP.${EP} web & audio"
+            git push
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Notify Telegram with interactive web button
+        if: steps.push_site.outputs.published == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 run_hsk3.py --notify-only --wait-pages
+          git add history.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: record Telegram delivery status"
             git push
           fi

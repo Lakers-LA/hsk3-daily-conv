@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HSK 3급 1분 중국어 회화</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+SC:wght@500;700;900&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F4EE;
+      --ink: #1D2939;
+      --ink-soft: #475467;
+      --muted: #667085;
+      --white: #FFFFFF;
+      --border: #DCE2E8;
+      --red: #C64734;
+      --red-bg: #FDF1EE;
+      --teal: #1F6F6B;
+      --teal-bg: #EAF5F3;
+      --gold-bg: #FFF9EB;
+      --gold-border: #F2D794;
+      --scale: 1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      padding-bottom: 104px;
+    }
+
+    .app {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px 14px 24px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Top Archive Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink-soft);
+      letter-spacing: -0.01em;
+    }
+
+    .ep-select {
+      appearance: none;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 30px 7px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%231D2939' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+      max-width: 64%;
+      text-overflow: ellipsis;
+    }
+
+    /* Hero Header */
+    .hero {
+      background: var(--ink);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 20px 20px 18px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+
+    .pills { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+
+    .cat-pill {
+      font-size: 13px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      color: #FFFFFF;
+    }
+    .cat-travel { background: #E3644B; }
+    .cat-daily { background: #2D8A85; }
+
+    .ep-pill {
+      font-size: 13px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(248, 212, 130, 0.18);
+      border: 1px solid rgba(248, 212, 130, 0.5);
+      color: #F8D482;
+    }
+
+    .date-tag { font-size: 12.5px; color: #CBD5E1; font-weight: 600; }
+
+    .title-ko {
+      font-size: calc(25px * var(--scale));
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .title-zh {
+      font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+      font-size: calc(21px * var(--scale));
+      font-weight: 700;
+      color: #F8D482;
+      margin-right: 8px;
+    }
+
+    .title-py {
+      font-family: "Noto Sans", sans-serif;
+      font-size: calc(15px * var(--scale));
+      color: #D0D9E4;
+    }
+
+    /* Study Controls Bar */
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+    }
+
+    .ctrl-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    .toggle-btn {
+      border: 1.4px solid var(--border);
+      background: #F8FAFC;
+      color: var(--ink-soft);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .toggle-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--white);
+    }
+
+    /* Section Card */
+    .section {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 16px;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 11px;
+      margin-bottom: 14px;
+      border-bottom: 1.5px solid #EEF1F4;
+    }
+
+    .sec-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .sec-bar { width: 8px; height: 20px; border-radius: 4px; display: inline-block; }
+    .bar-conv { background: var(--red); }
+    .bar-expr { background: #D99B26; }
+
+    .sec-hint { font-size: 13px; color: var(--muted); font-weight: 600; }
+
+    /* Dialogue Bubbles */
+    .dialogue-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .turn {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      width: 100%;
+    }
+    .turn.left { align-self: flex-start; align-items: flex-start; }
+    .turn.right { align-self: flex-end; align-items: flex-end; }
+
+    .turn-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sp-badge {
+      font-size: 13px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 7px;
+    }
+    .sp-a { background: var(--red-bg); color: var(--red); }
+    .sp-b { background: var(--teal-bg); color: var(--teal); }
+
+    .bubble {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      max-width: 96%;
+      padding: 13px 15px;
+      border-radius: 15px;
+      border: 1.5px solid #E3E8EE;
+      background: #FCFBF8;
+      cursor: pointer;
+      transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
+    }
+
+    .turn.left .bubble { border-top-left-radius: 4px; }
+    .turn.right .bubble {
+      background: #F1F8F7;
+      border-color: #C9E1DD;
+      border-top-right-radius: 4px;
+    }
+
+    .bubble.playing {
+      border-color: var(--red) !important;
+      background: #FFF7F5 !important;
+      box-shadow: 0 0 0 3px rgba(198, 71, 52, 0.14);
+    }
+
+    .play-mini {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: none;
+      background: var(--ink);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      cursor: pointer;
+    }
+
+    .bubble.playing .play-mini { background: var(--red); }
+
+    .bubble-body { flex: 1; min-width: 0; }
+
+    .zh {
+      font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+      font-size: calc(22px * var(--scale));
+      font-weight: 700;
+      line-height: 1.42;
+      color: var(--ink);
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+
+    .py {
+      font-family: "Noto Sans", sans-serif;
+      font-size: calc(15.5px * var(--scale));
+      font-weight: 500;
+      line-height: 1.42;
+      color: #475467;
+      margin-top: 4px;
+    }
+
+    .ko {
+      font-size: calc(15.5px * var(--scale));
+      font-weight: 600;
+      line-height: 1.45;
+      color: #1F6F6B;
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed #D8E0E6;
+      word-break: keep-all;
+    }
+
+    body.hide-pinyin .py { display: none; }
+    body.hide-ko .ko { display: none; }
+
+    /* Key Expressions (발음팁 없음) */
+    .expr-section {
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+    .expr-section .sec-head { border-bottom-color: #EFE0B8; }
+
+    .expr-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 11px;
+    }
+
+    @media (max-width: 440px) {
+      .expr-grid { grid-template-columns: 1fr; }
+    }
+
+    .expr-card {
+      background: var(--white);
+      border: 1.4px solid #EBD8A7;
+      border-radius: 14px;
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .expr-card.playing {
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(198, 71, 52, 0.14);
+    }
+
+    .expr-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .expr-zh {
+      font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+      font-size: calc(24px * var(--scale));
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .expr-py {
+      font-family: "Noto Sans", sans-serif;
+      font-size: calc(16px * var(--scale));
+      font-weight: 600;
+      color: var(--red);
+    }
+
+    .expr-meaning {
+      font-size: calc(16px * var(--scale));
+      font-weight: 700;
+      color: var(--ink-soft);
+      padding-top: 6px;
+      border-top: 1px dashed #E5D9BA;
+      word-break: keep-all;
+    }
+
+    /* Sticky Bottom Full-Dialogue Audio Player */
+    .player-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(29, 41, 57, 0.96);
+      backdrop-filter: blur(10px);
+      color: var(--white);
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom)) 16px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.14);
+      z-index: 50;
+    }
+
+    .player-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .play-all-btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: #E3644B;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 13px;
+      padding: 13px 16px;
+      font-size: 16.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .play-all-btn.is-playing { background: #2D8A85; }
+
+    .speed-btn {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+      font-weight: 800;
+      min-width: 68px;
+      cursor: pointer;
+    }
+
+    .empty-msg {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+      font-size: 16px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="topbar">
+      <div class="brand">🇨🇳 HSK 3급 1분 중국어</div>
+      <select id="ep-select" class="ep-select" aria-label="회차 선택"></select>
+    </div>
+
+    <div id="content">
+      <div class="empty-msg">오늘의 회화를 불러오는 중입니다...</div>
+    </div>
+  </div>
+
+  <div class="player-dock">
+    <div class="player-inner">
+      <button id="play-all-btn" class="play-all-btn" type="button">
+        <span id="play-all-icon">▶</span>
+        <span id="play-all-label">전체 대화 듣기</span>
+      </button>
+      <button id="speed-btn" class="speed-btn" type="button">1.0x</button>
+    </div>
+  </div>
+
+  <script>
+    const PLAY_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>`;
+    const STOP_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>`;
+
+    const SPEEDS = [1.0, 0.8, 1.2];
+    let speedIdx = 0;
+    let fontScale = 1.0;
+    let episodes = [];
+    let currentEp = null;
+    let currentAudio = null;
+    let isPlayingAll = false;
+    let activeEl = null;
+
+    function esc(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+    }
+
+    function stopPlayback() {
+      isPlayingAll = false;
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        currentAudio = null;
+      }
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      if (activeEl) {
+        activeEl.classList.remove("playing");
+        const mini = activeEl.querySelector(".play-mini");
+        if (mini) mini.innerHTML = PLAY_SVG;
+        activeEl = null;
+      }
+      const btn = document.getElementById("play-all-btn");
+      btn.classList.remove("is-playing");
+      document.getElementById("play-all-icon").textContent = "▶";
+      document.getElementById("play-all-label").textContent = "전체 대화 듣기";
+    }
+
+    function playClip(audioUrl, fallbackText, el) {
+      return new Promise((resolve) => {
+        if (activeEl && activeEl !== el) {
+          activeEl.classList.remove("playing");
+          const prevMini = activeEl.querySelector(".play-mini");
+          if (prevMini) prevMini.innerHTML = PLAY_SVG;
+        }
+        activeEl = el;
+        if (el) {
+          el.classList.add("playing");
+          const mini = el.querySelector(".play-mini");
+          if (mini) mini.innerHTML = STOP_SVG;
+        }
+
+        const finish = () => {
+          if (activeEl === el) {
+            el.classList.remove("playing");
+            const mini = el.querySelector(".play-mini");
+            if (mini) mini.innerHTML = PLAY_SVG;
+            activeEl = null;
+          }
+          resolve();
+        };
+
+        if (audioUrl) {
+          const audio = new Audio(audioUrl);
+          audio.playbackRate = SPEEDS[speedIdx];
+          currentAudio = audio;
+          audio.onended = () => { currentAudio = null; finish(); };
+          audio.onerror = () => {
+            currentAudio = null;
+            speakFallback(fallbackText, finish);
+          };
+          audio.play().catch(() => {
+            currentAudio = null;
+            speakFallback(fallbackText, finish);
+          });
+        } else {
+          speakFallback(fallbackText, finish);
+        }
+      });
+    }
+
+    function speakFallback(text, onDone) {
+      if (!("speechSynthesis" in window)) { onDone(); return; }
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "zh-CN";
+      u.rate = SPEEDS[speedIdx];
+      u.onend = onDone;
+      u.onerror = onDone;
+      window.speechSynthesis.speak(u);
+    }
+
+    async function playAllDialogue() {
+      if (isPlayingAll) {
+        stopPlayback();
+        return;
+      }
+      stopPlayback();
+      isPlayingAll = true;
+      const btn = document.getElementById("play-all-btn");
+      btn.classList.add("is-playing");
+      document.getElementById("play-all-icon").textContent = "■";
+      document.getElementById("play-all-label").textContent = "재생 중... (누르면 정지)";
+
+      const bubbles = Array.from(document.querySelectorAll(".bubble"));
+      for (let i = 0; i < bubbles.length; i++) {
+        if (!isPlayingAll) break;
+        const b = bubbles[i];
+        b.scrollIntoView({ behavior: "smooth", block: "center" });
+        await playClip(b.dataset.audio, b.dataset.zh, b);
+        if (!isPlayingAll) break;
+        await new Promise(r => setTimeout(r, 420));
+      }
+      if (isPlayingAll) stopPlayback();
+    }
+
+    function renderEpisode(ep) {
+      stopPlayback();
+      currentEp = ep;
+      const catCls = ep.category === "여행" ? "cat-travel" : "cat-daily";
+      const speakers = [];
+      ep.dialogue.forEach(t => { if (!speakers.includes(t.speaker)) speakers.push(t.speaker); });
+
+      const turnsHtml = ep.dialogue.map((t, idx) => {
+        const isRight = speakers.length > 1 && t.speaker === speakers[1];
+        const side = isRight ? "right" : "left";
+        const spCls = isRight ? "sp-b" : "sp-a";
+        const audio = t.audio || "";
+        return `
+          <div class="turn ${side}">
+            <div class="turn-head"><span class="sp-badge ${spCls}">${esc(t.speaker)}</span></div>
+            <div class="bubble" data-audio="${esc(audio)}" data-zh="${esc(t.zh)}" data-idx="${idx}">
+              <button class="play-mini" type="button" aria-label="문장 듣기">${PLAY_SVG}</button>
+              <div class="bubble-body">
+                <div class="zh">${esc(t.zh)}</div>
+                <div class="py">${esc(t.pinyin)}</div>
+                <div class="ko">${esc(t.ko)}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const exprHtml = ep.expressions.map((e, idx) => {
+        const audio = e.audio || "";
+        return `
+          <div class="expr-card" data-audio="${esc(audio)}" data-zh="${esc(e.hanzi)}">
+            <div class="expr-top">
+              <span class="expr-zh">${esc(e.hanzi)}</span>
+              <button class="play-mini" type="button" aria-label="단어 듣기">${PLAY_SVG}</button>
+            </div>
+            <div class="expr-py">${esc(e.pinyin)}</div>
+            <div class="expr-meaning">${esc(e.meaning)}</div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("content").innerHTML = `
+        <header class="hero">
+          <div class="hero-top">
+            <div class="pills">
+              <span class="cat-pill ${catCls}">${esc(ep.category)}</span>
+              <span class="ep-pill">EP.${String(ep.episode).padStart(2, "0")}</span>
+            </div>
+            <span class="date-tag">${esc(ep.date || "")}</span>
+          </div>
+          <h1 class="title-ko">${esc(ep.title_ko)}</h1>
+          <div>
+            <span class="title-zh">${esc(ep.title_zh)}</span>
+            <span class="title-py">${esc(ep.title_pinyin)}</span>
+          </div>
+        </header>
+
+        <div class="controls">
+          <div class="ctrl-group">
+            <button id="toggle-py" class="toggle-btn active" type="button">병음</button>
+            <button id="toggle-ko" class="toggle-btn active" type="button">해석</button>
+          </div>
+          <div class="ctrl-group">
+            <button id="font-dec" class="toggle-btn" type="button">글자 -</button>
+            <button id="font-inc" class="toggle-btn" type="button">글자 +</button>
+          </div>
+        </div>
+
+        <section class="section">
+          <div class="sec-head">
+            <h2 class="sec-title"><span class="sec-bar bar-conv"></span>실전 회화</h2>
+            <span class="sec-hint">문장을 누르면 바로 읽어 줘요</span>
+          </div>
+          <div class="dialogue-list">${turnsHtml}</div>
+        </section>
+
+        <section class="section expr-section">
+          <div class="sec-head">
+            <h2 class="sec-title"><span class="sec-bar bar-expr"></span>핵심 표현</h2>
+            <span class="sec-hint">누르면 원어민 발음 재생</span>
+          </div>
+          <div class="expr-grid">${exprHtml}</div>
+        </section>
+      `;
+
+      // Bind toggles
+      const pyBtn = document.getElementById("toggle-py");
+      const koBtn = document.getElementById("toggle-ko");
+      pyBtn.classList.toggle("active", !document.body.classList.contains("hide-pinyin"));
+      koBtn.classList.toggle("active", !document.body.classList.contains("hide-ko"));
+
+      pyBtn.onclick = () => {
+        document.body.classList.toggle("hide-pinyin");
+        pyBtn.classList.toggle("active");
+      };
+      koBtn.onclick = () => {
+        document.body.classList.toggle("hide-ko");
+        koBtn.classList.toggle("active");
+      };
+      document.getElementById("font-dec").onclick = () => {
+        fontScale = Math.max(0.85, +(fontScale - 0.1).toFixed(2));
+        document.documentElement.style.setProperty("--scale", fontScale);
+      };
+      document.getElementById("font-inc").onclick = () => {
+        fontScale = Math.min(1.35, +(fontScale + 0.1).toFixed(2));
+        document.documentElement.style.setProperty("--scale", fontScale);
+      };
+
+      // Bind per-bubble & per-expression click-to-play
+      document.querySelectorAll(".bubble, .expr-card").forEach(el => {
+        el.onclick = () => {
+          const wasSame = activeEl === el;
+          stopPlayback();
+          if (!wasSame) {
+            playClip(el.dataset.audio, el.dataset.zh, el);
+          }
+        };
+      });
+    }
+
+    async function init() {
+      const res = await fetch("episodes.json?t=" + Date.now());
+      episodes = await res.json();
+      if (!episodes.length) {
+        document.getElementById("content").innerHTML = `<div class="empty-msg">아직 공개된 회화가 없습니다.</div>`;
+        return;
+      }
+
+      // Latest first in dropdown
+      const sorted = [...episodes].sort((a, b) => b.episode - a.episode);
+      const sel = document.getElementById("ep-select");
+      sel.innerHTML = sorted.map(ep =>
+        `<option value="${ep.episode}">EP.${String(ep.episode).padStart(2,"0")} · ${esc(ep.title_ko)}</option>`
+      ).join("");
+
+      const params = new URLSearchParams(window.location.search);
+      const reqEp = Number(params.get("ep"));
+      const initial = sorted.find(e => e.episode === reqEp) || sorted[0];
+      sel.value = String(initial.episode);
+      renderEpisode(initial);
+
+      sel.onchange = () => {
+        const found = sorted.find(e => e.episode === Number(sel.value));
+        if (found) renderEpisode(found);
+      };
+    }
+
+    document.getElementById("play-all-btn").onclick = playAllDialogue;
+    document.getElementById("speed-btn").onclick = () => {
+      speedIdx = (speedIdx + 1) % SPEEDS.length;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById("speed-btn").textContent = spd.toFixed(1) + "x";
+      if (currentAudio) currentAudio.playbackRate = spd;
+    };
+
+    init().catch(err => {
+      document.getElementById("content").innerHTML = `<div class="empty-msg">불러오기 오류: ${esc(err.message)}</div>`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+[
+  {
+    "episode": 1,
+    "date": "2026-12-22",
+    "id": "travel_immigration",
+    "category": "여행",
+    "title_ko": "공항 입국 심사",
+    "title_zh": "机场入境检查",
+    "title_pinyin": "Jīchǎng rùjìng jiǎnchá",
+    "dialogue": [
+      {
+        "speaker": "심사관",
+        "zh": "您好，请把您的护照和入境卡给我看一下。",
+        "pinyin": "Nín hǎo, qǐng bǎ nín de hùzhào hé rùjìngkǎ gěi wǒ kàn yīxià.",
+        "ko": "안녕하세요, 여권과 입국신고서를 좀 보여 주세요.",
+        "audio": "audio/ep-01/turn-1.mp3"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "好的，给您。入境卡我已经填好了。",
+        "pinyin": "Hǎo de, gěi nín. Rùjìngkǎ wǒ yǐjīng tiánhǎo le.",
+        "ko": "네, 여기 있습니다. 입국신고서는 이미 다 작성했어요.",
+        "audio": "audio/ep-01/turn-2.mp3"
+      },
+      {
+        "speaker": "심사관",
+        "zh": "请问您这次来中国是旅游还是工作？",
+        "pinyin": "Qǐngwèn nín zhè cì lái Zhōngguó shì lǚyóu háishi gōngzuò?",
+        "ko": "이번에 중국에는 여행으로 오셨나요, 아니면 일하러 오셨나요?",
+        "audio": "audio/ep-01/turn-3.mp3"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "我是来旅游的，这是我第二次来中国。",
+        "pinyin": "Wǒ shì lái lǚyóu de, zhè shì wǒ dì-èr cì lái Zhōngguó.",
+        "ko": "여행하러 왔어요. 이번이 중국에 두 번째 방문입니다.",
+        "audio": "audio/ep-01/turn-4.mp3"
+      },
+      {
+        "speaker": "심사관",
+        "zh": "您打算在这里待几天？住在哪家酒店？",
+        "pinyin": "Nín dǎsuàn zài zhèlǐ dāi jǐ tiān? Zhù zài nǎ jiā jiǔdiàn?",
+        "ko": "여기서 며칠 머무를 예정이신가요? 어느 호텔에 묵으시나요?",
+        "audio": "audio/ep-01/turn-5.mp3"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "我打算待五天，住在市中心的和平酒店。这是我的回程机票。",
+        "pinyin": "Wǒ dǎsuàn dāi wǔ tiān, zhù zài shìzhōngxīn de Hépíng Jiǔdiàn. Zhè shì wǒ de huíchéng jīpiào.",
+        "ko": "닷새 머무를 예정이고, 시내 중심에 있는 허핑 호텔에 묵어요. 여기 귀국 항공권입니다.",
+        "audio": "audio/ep-01/turn-6.mp3"
+      },
+      {
+        "speaker": "심사관",
+        "zh": "没问题，请看摄像头，再按一下右手食指。",
+        "pinyin": "Méi wèntí, qǐng kàn shèxiàngtóu, zài àn yīxià yòushǒu shízhǐ.",
+        "ko": "문제없습니다. 카메라를 보시고 오른손 검지를 살짝 눌러 주세요.",
+        "audio": "audio/ep-01/turn-7.mp3"
+      },
+      {
+        "speaker": "여행객",
+        "zh": "好的，按好了。谢谢您！",
+        "pinyin": "Hǎo de, ànhǎo le. Xièxie nín!",
+        "ko": "네, 눌렀습니다. 감사합니다!",
+        "audio": "audio/ep-01/turn-8.mp3"
+      }
+    ],
+    "expressions": [
+      {
+        "hanzi": "护照",
+        "pinyin": "hùzhào",
+        "meaning": "여권",
+        "audio": "audio/ep-01/expr-1.mp3"
+      },
+      {
+        "hanzi": "旅游",
+        "pinyin": "lǚyóu",
+        "meaning": "여행, 여행하다",
+        "audio": "audio/ep-01/expr-2.mp3"
+      },
+      {
+        "hanzi": "打算",
+        "pinyin": "dǎsuàn",
+        "meaning": "~할 계획이다, 예정하다",
+        "audio": "audio/ep-01/expr-3.mp3"
+      },
+      {
+        "hanzi": "回程机票",
+        "pinyin": "huíchéng jīpiào",
+        "meaning": "귀국 항공권, 돌아가는 비행기 표",
+        "audio": "audio/ep-01/expr-4.mp3"
+      }
+    ]
+  }
+]
