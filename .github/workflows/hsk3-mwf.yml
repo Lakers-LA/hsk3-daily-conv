@@ -2,8 +2,10 @@ name: HSK 3급 1분 중국어 웹페이지 자동 업데이트
 
 on:
   schedule:
-    # 매주 월·수·금 오전 9:00 KST (UTC 00:00 Mon, Wed, Fri)
-    - cron: '0 0 * * 1,3,5'
+    # 1차: 매주 월·수·금 오전 8:53 KST (UTC 일·화·목 23:53, 정각 혼잡 회피)
+    - cron: '53 23 * * 0,2,4'
+    # 2차 백업: 매주 월·수·금 오전 9:23 KST (UTC 월·수·금 00:23, 1차 성공 시 자동 스킵)
+    - cron: '23 0 * * 1,3,5'
   workflow_dispatch:
     inputs:
       topic_id:
@@ -13,6 +15,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: hsk3-daily-conv-publish
+  cancel-in-progress: false
 
 jobs:
   publish-hsk3:
