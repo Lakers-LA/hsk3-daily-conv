@@ -273,5 +273,266 @@
         ]
       }
     }
+  },
+  {
+    "episode": 2,
+    "date": "2026-12-25",
+    "id": "daily_cafe_order",
+    "category": "일상",
+    "title_ko": "카페에서 음료 주문하기",
+    "title_zh": "在咖啡店点单",
+    "title_pinyin": "Zài kāfēidiàn diǎndān",
+    "levels": {
+      "beginner": {
+        "label": "초급",
+        "badge": "HSK 3급",
+        "dialogue": [
+          {
+            "speaker": "직원",
+            "zh": "你好，喝点儿什么？",
+            "pinyin": "Nǐhǎo, hē diǎnr shénme?",
+            "ko": "안녕하세요, 뭐 드시겠어요?",
+            "audio": "audio/ep-02/beginner/turn-1.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "一杯冰美式，中杯就行。",
+            "pinyin": "Yī bēi bīng měishì, zhōngbēi jiù xíng.",
+            "ko": "아이스 아메리카노 한 잔이요, 미디엄이면 돼요.",
+            "audio": "audio/ep-02/beginner/turn-2.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "少冰还是正常冰？要加糖吗？",
+            "pinyin": "Shǎobīng háishi zhèngcháng bīng? Yào jiātáng ma?",
+            "ko": "얼음 적게 드릴까요, 기본으로 드릴까요? 시럽 넣으시나요?",
+            "audio": "audio/ep-02/beginner/turn-3.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "少冰，不加糖。对了，再拿一个牛角包。",
+            "pinyin": "Shǎobīng, bù jiātáng. Duìle, zài ná yī gè niújiǎobāo.",
+            "ko": "얼음 적게, 시럽은 빼 주세요. 참, 크루아상도 하나 주세요.",
+            "audio": "audio/ep-02/beginner/turn-4.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "好的，牛角包需要加热吗？在这儿喝还是带走？",
+            "pinyin": "Hǎo de, niújiǎobāo xūyào jiārè ma? Zài zhèr hē háishi dàizǒu?",
+            "ko": "네, 크루아상 데워 드릴까요? 드시고 가세요, 가져가세요?",
+            "audio": "audio/ep-02/beginner/turn-5.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "加热一下吧，带走。扫微信可以吧？",
+            "pinyin": "Jiārè yīxià ba, dàizǒu. Sǎo Wēixìn kěyǐ ba?",
+            "ko": "데워 주세요, 가져갈게요. 위챗페이 되죠?",
+            "audio": "audio/ep-02/beginner/turn-6.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "行，一共三十四块，扫这儿就行。旁边稍等一下。",
+            "pinyin": "Xíng, yīgòng sānshísì kuài, sǎo zhèr jiù xíng. Pángbiān shāoděng yīxià.",
+            "ko": "네, 모두 34위안이에요. 여기 찍으시면 되고, 옆에서 잠깐만 기다려 주세요.",
+            "audio": "audio/ep-02/beginner/turn-7.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "就行",
+            "pinyin": "jiù xíng",
+            "meaning": "~이면 된다, ~로 충분하다",
+            "audio": "audio/ep-02/beginner/expr-1.mp3"
+          },
+          {
+            "hanzi": "少冰",
+            "pinyin": "shǎobīng",
+            "meaning": "얼음 적게",
+            "audio": "audio/ep-02/beginner/expr-2.mp3"
+          },
+          {
+            "hanzi": "带走",
+            "pinyin": "dàizǒu",
+            "meaning": "테이크아웃하다, 가져가다",
+            "audio": "audio/ep-02/beginner/expr-3.mp3"
+          },
+          {
+            "hanzi": "稍等",
+            "pinyin": "shāoděng",
+            "meaning": "잠시 기다리다",
+            "audio": "audio/ep-02/beginner/expr-4.mp3"
+          }
+        ]
+      },
+      "intermediate": {
+        "label": "중급",
+        "badge": "HSK 4~5급",
+        "dialogue": [
+          {
+            "speaker": "직원",
+            "zh": "您好，欢迎光临！请问今天想喝点儿什么？我们刚上了秋季限定的桂花拿铁。",
+            "pinyin": "Nínhǎo, huānyíng guānglín! Qǐngwèn jīntiān xiǎng hē diǎnr shénme? Wǒmen gāng shàng le qiūjì xiàndìng de guìhuā nátiě.",
+            "ko": "안녕하세요, 어서 오세요! 오늘 어떤 음료 드시겠어요? 가을 한정 오스만투스 라떼가 방금 나왔어요.",
+            "audio": "audio/ep-02/intermediate/turn-1.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "听起来挺不错的，不过我平时不太爱喝甜的，桂花拿铁会不会太腻啊？",
+            "pinyin": "Tīng qǐlái tǐng bùcuò de, bùguò wǒ píngshí bù tài ài hē tián de, guìhuā nátiě huì bù huì tài nì a?",
+            "ko": "괜찮아 보이긴 하는데 제가 평소 단 음료를 별로 안 좋아하거든요. 오스만투스 라떼가 너무 달고 느끼하진 않을까요?",
+            "audio": "audio/ep-02/intermediate/turn-2.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "可以给您做成少糖或者微糖的，咖啡味比较重，喝起来清爽不腻。",
+            "pinyin": "Kěyǐ gěi nín zuòchéng shǎotáng huòzhě wēitáng de, kāfēiwèi bǐjiào zhòng, hē qǐlái qīngshuǎng bù nì.",
+            "ko": "덜 달게 하거나 당도를 최소로 조절해 드릴 수 있어요. 커피 풍미가 진해서 마시면 깔끔하고 느끼하지 않아요.",
+            "audio": "audio/ep-02/intermediate/turn-3.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "行，那来一杯大杯冰桂花拿铁，少冰微糖，另外麻烦帮我换成燕麦奶。",
+            "pinyin": "Xíng, nà lái yī bēi dàbēi bīng guìhuā nátiě, shǎobīng wēitáng, lìngwài máfan bāng wǒ huànchéng yànmàinǎi.",
+            "ko": "좋아요, 그럼 아이스 오스만투스 라떼 라지 사이즈로 얼음 적게, 당도 최소로 주시고요. 우유는 오트밀크로 바꿔 주세요.",
+            "audio": "audio/ep-02/intermediate/turn-4.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "好的，换燕麦奶要加四块钱。柜台里现烤的羊角包刚出炉，顺便带一个当早饭吗？",
+            "pinyin": "Hǎo de, huàn yànmàinǎi yào jiā sì kuài qián. Guìtái lǐ xiànkǎo de yángjiǎobāo gāng chūlú, shùnbiàn dài yī gè dāng zǎofàn ma?",
+            "ko": "네, 오트밀크 변경은 4위안 추가됩니다. 쇼케이스에 갓 구운 크루아상이 방금 나왔는데 아침 대용으로 하나 같이 하실래요?",
+            "audio": "audio/ep-02/intermediate/turn-5.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "刚好我早上还没来得及吃，那来一个吧，帮我稍微复烤一下，外带。我有会员券能直接抵扣吗？",
+            "pinyin": "Gānghǎo wǒ zǎoshang hái méi láidejí chī, nà lái yī gè ba, bāng wǒ shāowēi fùkǎo yīxià, wàidài. Wǒ yǒu huìyuánquàn néng zhíjiē dǐkòu ma?",
+            "ko": "마침 아침을 못 챙겨 먹었거든요. 하나 주세요, 살짝 다시 구워 주시고 포장할게요. 멤버십 쿠폰 있는데 바로 할인 적용되나요?",
+            "audio": "audio/ep-02/intermediate/turn-6.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "当然可以，您在小程序里点开核销就行。折后一共三十八块，前面取餐口叫号拿哦。",
+            "pinyin": "Dāngrán kěyǐ, nín zài xiǎochéngxù lǐ diǎnkāi héxiāo jiù xíng. Zhéhòu yīgòng sānshíbā kuài, qiánmiàn qǔcānkǒu jiàohào ná o.",
+            "ko": "그럼요, 미니프로그램에서 쿠폰 열어서 사용 처리하시면 돼요. 할인 후 총 38위안이고, 앞쪽 픽업대에서 번호 부르면 받아 가시면 됩니다.",
+            "audio": "audio/ep-02/intermediate/turn-7.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "清爽不腻",
+            "pinyin": "qīngshuǎng bù nì",
+            "meaning": "산뜻하고 느끼하지 않다",
+            "audio": "audio/ep-02/intermediate/expr-1.mp3"
+          },
+          {
+            "hanzi": "换成",
+            "pinyin": "huànchéng",
+            "meaning": "~로 바꾸다, 변경하다",
+            "audio": "audio/ep-02/intermediate/expr-2.mp3"
+          },
+          {
+            "hanzi": "没来得及",
+            "pinyin": "méi láidejí",
+            "meaning": "미처 ~하지 못하다",
+            "audio": "audio/ep-02/intermediate/expr-3.mp3"
+          },
+          {
+            "hanzi": "直接抵扣",
+            "pinyin": "zhíjiē dǐkòu",
+            "meaning": "바로 차감·할인 적용하다",
+            "audio": "audio/ep-02/intermediate/expr-4.mp3"
+          }
+        ]
+      },
+      "advanced": {
+        "label": "고급",
+        "badge": "HSK 6급",
+        "dialogue": [
+          {
+            "speaker": "직원",
+            "zh": "早上好！今天想来点儿什么提神？我们新换了一批埃塞俄比亚的SOE豆子，风味偏花果香。",
+            "pinyin": "Zǎoshang hǎo! Jīntiān xiǎng lái diǎnr shénme tíshén? Wǒmen xīn huàn le yī pī Āisài'ébǐyà de SOE dòuzi, fēngwèi piān huāguǒxiāng.",
+            "ko": "좋은 아침이에요! 오늘 잠 깨울 만한 거 뭐로 드실래요? 에티오피아 싱글 오리진 원두가 새로 들어왔는데 꽃향이랑 과일 향이 돌아요.",
+            "audio": "audio/ep-02/advanced/turn-1.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "怪不得一进门就闻着味儿特别香！那给我做杯冰手冲吧，或者用这支豆子做澳白也行，您推荐哪个？",
+            "pinyin": "Guàibude yī jìnmén jiù wénzhe wèir tèbié xiāng! Nà gěi wǒ zuò bēi bīng shǒuchōng ba, huòzhě yòng zhè zhī dòuzi zuò àobái yě xíng, nín tuījiàn nǎge?",
+            "ko": "어쩐지 문 열고 들어오자마자 향이 유난히 좋더라고요! 그럼 아이스 핸드드립으로 할까, 아니면 이 원두로 플랫화이트를 마실까 싶은데 뭐가 더 나을까요?",
+            "audio": "audio/ep-02/advanced/turn-2.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "这支豆子浅烘的，酸度比较明亮，做冰手冲更能喝出层次感；要是想顺口一点儿，加冰博克做澳白也很出彩。",
+            "pinyin": "Zhè zhī dòuzi qiǎnhōng de, suāndù bǐjiào míngliàng, zuò bīng shǒuchōng gèng néng hēchū céngcìgǎn; yàoshi xiǎng shùnkǒu yīdiǎnr, jiā bīngbókè zuò àobái yě hěn chūcǎi.",
+            "ko": "약배전 원두라 산미가 화사해서 아이스 핸드드립으로 마시면 향미의 층위가 확 살아나요. 부드럽게 드시고 싶으면 농축 우유 넣은 플랫화이트도 꽤 매력적이고요.",
+            "audio": "audio/ep-02/advanced/turn-3.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "那还是来杯冰手冲，就图它那股子清爽劲儿。冰块别放太多，免得化了以后冲淡口感。",
+            "pinyin": "Nà háishi lái bēi bīng shǒuchōng, jiù tú tā nà gǔzi qīngshuǎngjìnr. Bīngkuài bié fàng tài duō, miǎnde huà le yǐhòu chōngdàn kǒugǎn.",
+            "ko": "그럼 역시 아이스 핸드드립으로 할게요. 그 깔끔하고 산뜻한 맛을 느끼고 싶어서요. 얼음은 녹아서 맛이 연해지지 않게 너무 많이는 넣지 말아 주세요.",
+            "audio": "audio/ep-02/advanced/turn-4.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "懂您的意思，我们会把冰水比例控得恰到好处。对了，甜品柜里的巴斯克蛋糕刚切好，要不要配一块？",
+            "pinyin": "Dǒng nín de yìsi, wǒmen huì bǎ bīngshuǐ bǐlì kòng de qiàdàohǎochù. Duìle, tiánpǐnguì lǐ de Bāsīkè dàngāo gāng qiēhǎo, yào bù yào pèi yī kuài?",
+            "ko": "딱 알겠습니다. 얼음이랑 물 비율을 알맞게 맞춰 드릴게요. 참, 디저트 쇼케이스에 바스크 치즈케이크 방금 잘라 뒀는데 한 조각 곁들이실래요?",
+            "audio": "audio/ep-02/advanced/turn-5.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "今天就不吃甜食了，最近在控糖，给我来个全麦贝果垫垫肚子就行，切开烘脆点儿，外带。",
+            "pinyin": "Jīntiān jiù bù chī tiánshí le, zuìjìn zài kòngtáng, gěi wǒ lái gè quánmài bèiguǒ diàndian dùzi jiù xíng, qiēkāi hōngcuì diǎnr, wàidài.",
+            "ko": "오늘은 단 건 패스할게요, 요즘 당 조절 중이라서요. 속만 좀 달래게 통밀 베이글 하나만 반 갈라 바삭하게 구워서 포장해 주세요.",
+            "audio": "audio/ep-02/advanced/turn-6.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "没问题，奶酪酱帮您单独装一个小盒，吃的时候抹上不会把面包泡软。我们店自带杯可以减五块，您今天带杯子了吗？",
+            "pinyin": "Méi wèntí, nǎilàojiàng bāng nín dāndú zhuāng yī gè xiǎohé, chī de shíhou mǒshàng bù huì bǎ miànbāo pàoruǎn. Wǒmen diàn zìdàibēi kěyǐ jiǎn wǔ kuài, nín jīntiān dài bēizi le ma?",
+            "ko": "네, 크림치즈는 빵이 눅눅해지지 않게 작은 용기에 따로 담아 드릴게요. 저희 매장 텀블러 가져오시면 5위안 할인되는데 오늘 챙겨 오셨나요?",
+            "audio": "audio/ep-02/advanced/turn-7.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "哎呀，今天走得急忘带了，下次一定带上，既环保又省钱，一举两得。扫微信了啊！",
+            "pinyin": "Āiya, jīntiān zǒu de jí wàng dài le, xiàcì yīdìng dàishàng, jì huánbǎo yòu shěngqián, yījǔ liǎngdé. Sǎo Wēixìn le a!",
+            "ko": "아이고, 오늘 급하게 나오느라 깜빡했네요. 다음엔 꼭 챙겨 올게요. 환경도 지키고 돈도 아끼고 일석이조네요. 위챗페이 찍을게요!",
+            "audio": "audio/ep-02/advanced/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "层次感",
+            "pinyin": "céngcìgǎn",
+            "meaning": "풍미·구성의 입체감, 다채로운 깊이",
+            "audio": "audio/ep-02/advanced/expr-1.mp3"
+          },
+          {
+            "hanzi": "恰到好处",
+            "pinyin": "qiàdàohǎochù",
+            "meaning": "더도 덜도 없이 딱 알맞다",
+            "audio": "audio/ep-02/advanced/expr-2.mp3"
+          },
+          {
+            "hanzi": "垫垫肚子",
+            "pinyin": "diàndian dùzi",
+            "meaning": "간단히 요기하다, 속을 달래다",
+            "audio": "audio/ep-02/advanced/expr-3.mp3"
+          },
+          {
+            "hanzi": "一举两得",
+            "pinyin": "yījǔ liǎngdé",
+            "meaning": "일석이조, 한 번에 두 가지 이득을 얻다",
+            "audio": "audio/ep-02/advanced/expr-4.mp3"
+          }
+        ]
+      }
+    }
   }
 ]
