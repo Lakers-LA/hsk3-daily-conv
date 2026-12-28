@@ -534,5 +534,280 @@
         ]
       }
     }
+  },
+  {
+    "episode": 3,
+    "date": "2026-12-28",
+    "id": "travel_hotel_checkin",
+    "category": "여행",
+    "title_ko": "호텔 체크인",
+    "title_zh": "办理酒店入住",
+    "title_pinyin": "Bànlǐ jiǔdiàn rùzhù",
+    "levels": {
+      "beginner": {
+        "label": "초급",
+        "badge": "HSK 3급",
+        "dialogue": [
+          {
+            "speaker": "손님",
+            "zh": "你好，我办一下入住，在网上订的。",
+            "pinyin": "Nǐ hǎo, wǒ bàn yīxià rùzhù, zài wǎngshang dìng de.",
+            "ko": "안녕하세요, 체크인하려고요. 인터넷으로 예약했어요.",
+            "audio": "audio/ep-03/beginner/turn-1.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "你好，报一下名字就行，护照给我看下。",
+            "pinyin": "Nǐ hǎo, bào yīxià míngzi jiù xíng, hùzhào gěi wǒ kàn xià.",
+            "ko": "안녕하세요, 성함만 말씀해 주시고 여권 좀 보여 주세요.",
+            "audio": "audio/ep-03/beginner/turn-2.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "金智勋。大床房，住三晚。现在能提前入住吗？",
+            "pinyin": "Jīn Zhìxūn. Dàchuángfáng, zhù sān wǎn. Xiànzài néng tíqián rùzhù ma?",
+            "ko": "김지훈이요. 더블룸 3박이에요. 지금 얼리 체크인 될까요?",
+            "audio": "audio/ep-03/beginner/turn-3.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "查到了，现在正好有空房，可以入住。要高一点儿的楼层吗？",
+            "pinyin": "Chádào le, xiànzài zhènghǎo yǒu kòngfáng, kěyǐ rùzhù. Yào gāo yīdiǎnr de lóucéng ma?",
+            "ko": "확인됐어요. 마침 지금 빈 방이 있어서 바로 들어가실 수 있어요. 좀 높은 층으로 드릴까요?",
+            "audio": "audio/ep-03/beginner/turn-4.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "好啊，安静一点儿的就行。对了，这个含早吗？",
+            "pinyin": "Hǎo a, ānjìng yīdiǎnr de jiù xíng. Duì le, zhège hánzǎo ma?",
+            "ko": "네, 조용한 방이면 돼요. 참, 이거 조식 포함인가요?",
+            "audio": "audio/ep-03/beginner/turn-5.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "含早的，早上七点到十点在二楼吃。房卡给您，一二零八。",
+            "pinyin": "Hánzǎo de, zǎoshang qī diǎn dào shí diǎn zài èr lóu chī. Fángkǎ gěi nín, yāo-èr-líng-bā.",
+            "ko": "네, 포함이에요. 아침 7시부터 10시까지 2층에서 드시면 돼요. 여기 카드키요, 1208호입니다.",
+            "audio": "audio/ep-03/beginner/turn-6.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "行，电梯在那边对吧？",
+            "pinyin": "Xíng, diàntī zài nàbiān duì ba?",
+            "ko": "네, 엘리베이터는 저쪽 맞죠?",
+            "audio": "audio/ep-03/beginner/turn-7.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "对，直走右拐就是。有事随时找前台。",
+            "pinyin": "Duì, zhízǒu yòuguǎi jiù shì. Yǒushì suíshí zhǎo qiántái.",
+            "ko": "네, 쭉 가셔서 오른쪽으로 돌면 바로예요. 필요하신 거 있으면 언제든 프런트에 말씀하세요.",
+            "audio": "audio/ep-03/beginner/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "报一下名字",
+            "pinyin": "bào yīxià míngzi",
+            "meaning": "이름을 말하다",
+            "audio": "audio/ep-03/beginner/expr-1.mp3"
+          },
+          {
+            "hanzi": "提前入住",
+            "pinyin": "tíqián rùzhù",
+            "meaning": "얼리 체크인하다",
+            "audio": "audio/ep-03/beginner/expr-2.mp3"
+          },
+          {
+            "hanzi": "含早吗",
+            "pinyin": "hánzǎo ma",
+            "meaning": "조식 포함인가요?",
+            "audio": "audio/ep-03/beginner/expr-3.mp3"
+          },
+          {
+            "hanzi": "直走右拐",
+            "pinyin": "zhízǒu yòuguǎi",
+            "meaning": "직진해서 우회전하다",
+            "audio": "audio/ep-03/beginner/expr-4.mp3"
+          }
+        ]
+      },
+      "intermediate": {
+        "label": "중급",
+        "badge": "HSK 4~5급",
+        "dialogue": [
+          {
+            "speaker": "손님",
+            "zh": "您好，我提前在携程上订了三晚大床房，麻烦帮我办一下入住。",
+            "pinyin": "Nínhǎo, wǒ tíqián zài Xiéchéng shàng dìng le sān wǎn dàchuángfáng, máfan bāng wǒ bàn yīxià rùzhù.",
+            "ko": "안녕하세요, 트립닷컴(씨트립)으로 더블룸 3박 미리 예약했는데 체크인 부탁드려요.",
+            "audio": "audio/ep-03/intermediate/turn-1.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "您好，请出示一下护照。查到了，金智勋先生是吧？您订单备注了尽量安排安静一点儿的高楼层。",
+            "pinyin": "Nínhǎo, qǐng chūshì yīxià hùzhào. Chádào le, Jīn Zhìxūn xiānsheng shì ba? Nín dìngdān bèizhù le jǐnliàng ānpái ānjìng yīdiǎnr de gāolóucéng.",
+            "ko": "안녕하세요, 여권 좀 보여 주세요. 확인됐습니다, 김지훈 고객님 맞으시죠? 요청 사항에 가급적 조용한 고층으로 배정해 달라고 적어 주셨네요.",
+            "audio": "audio/ep-03/intermediate/turn-2.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "对，我睡觉比较轻，尽量别靠着电梯或者马路那边就行。对了，现在刚中午，房间打扫出来了吗？",
+            "pinyin": "Duì, wǒ shuìjiào bǐjiào qīng, jǐnliàng bié kàozhe diàntī huòzhě mǎlù nàbiān jiù xíng. Duìle, xiànzài gāng zhōngwǔ, fángjiān dǎsǎo chūlái le ma?",
+            "ko": "네, 제가 잠귀가 밝은 편이라 엘리베이터나 큰길 쪽만 아니면 돼요. 참, 지금 막 정오인데 객실 청소는 끝났을까요?",
+            "audio": "audio/ep-03/intermediate/turn-3.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "刚好十五楼有一间朝小区里面的无烟房刚退完整理好，又安静采光又好，现在就能直接入住。",
+            "pinyin": "Gānghǎo shíwǔ lóu yǒu yī jiān cháo xiǎoqū lǐmiàn de wúyānfáng gāng tuìwán zhěnglǐ hǎo, yòu ānjìng cǎiguāng yòu hǎo, xiànzài jiù néng zhíjiē rùzhù.",
+            "ko": "마침 15층에 단지 안쪽을 바라보는 금연 객실 하나가 방금 체크아웃 후 정비가 끝났어요. 조용하고 채광도 좋아서 지금 바로 들어가실 수 있습니다.",
+            "audio": "audio/ep-03/intermediate/turn-4.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "那太好了！另外我想确认一下，这笔订单需要交押金吗？还有早餐是在几楼吃？",
+            "pinyin": "Nà tài hǎo le! Lìngwài wǒ xiǎng quèrèn yīxià, zhè bǐ dìngdān xūyào jiāo yājīn ma? Háiyǒu zǎocān shì zài jǐ lóu chī?",
+            "ko": "정말 잘됐네요! 그리고 하나만 확인할게요. 이 예약 건에 보증금을 따로 내야 하나요? 조식은 몇 층에서 먹나요?",
+            "audio": "audio/ep-03/intermediate/turn-5.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "房费您线上已经全额付过了，而且免押金。早餐包含两份，每天六点半到十点在二楼自助餐厅，刷房卡就能进。",
+            "pinyin": "Fángfèi nín xiànshàng yǐjīng quán'é fùguò le, érqiě miǎn yājīn. Zǎocān bāohán liǎng fèn, měitiān liù diǎn bàn dào shí diǎn zài èr lóu zìzhù cāntīng, shuā fángkǎ jiù néng jìn.",
+            "ko": "객실 요금은 온라인으로 전액 결제하셨고 보증금도 면제예요. 조식은 2인 포함이고, 매일 아침 6시 반부터 10시까지 2층 뷔페 레스토랑에서 카드키 찍고 이용하시면 돼요.",
+            "audio": "audio/ep-03/intermediate/turn-6.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "明白。如果最后一天我航班比较晚，能申请延迟退房吗？",
+            "pinyin": "Míngbai. Rúguǒ zuìhòu yī tiān wǒ hángbān bǐjiào wǎn, néng shēnqǐng yánchí tuìfáng ma?",
+            "ko": "알겠습니다. 마지막 날 비행기가 좀 늦은 편인데 레이트 체크아웃 신청할 수 있을까요?",
+            "audio": "audio/ep-03/intermediate/turn-7.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "没问题，普通退房是十二点，看您是会员，到时候可以免费帮您延到下午两点，行李也能免费寄存。",
+            "pinyin": "Méi wèntí, pǔtōng tuìfáng shì shí'èr diǎn, kàn nín shì huìyuán, dàoshíhou kěyǐ miǎnfèi bāng nín yán dào xiàwǔ liǎng diǎn, xíngli yě néng miǎnfèi jìcún.",
+            "ko": "물론이죠. 기본 체크아웃은 12시인데 회원이시니 그때 무료로 오후 2시까지 연장해 드릴게요. 짐 보관도 무료로 가능합니다.",
+            "audio": "audio/ep-03/intermediate/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "尽量",
+            "pinyin": "jǐnliàng",
+            "meaning": "가급적, 되도록",
+            "audio": "audio/ep-03/intermediate/expr-1.mp3"
+          },
+          {
+            "hanzi": "采光",
+            "pinyin": "cǎiguāng",
+            "meaning": "채광",
+            "audio": "audio/ep-03/intermediate/expr-2.mp3"
+          },
+          {
+            "hanzi": "免押金",
+            "pinyin": "miǎn yājīn",
+            "meaning": "보증금 면제",
+            "audio": "audio/ep-03/intermediate/expr-3.mp3"
+          },
+          {
+            "hanzi": "延迟退房",
+            "pinyin": "yánchí tuìfáng",
+            "meaning": "레이트 체크아웃, 퇴실 연장",
+            "audio": "audio/ep-03/intermediate/expr-4.mp3"
+          }
+        ]
+      },
+      "advanced": {
+        "label": "고급",
+        "badge": "HSK 6급",
+        "dialogue": [
+          {
+            "speaker": "손님",
+            "zh": "您好，帮我办理一下入住，之前通过平台预订的三晚行政大床房，姓金。",
+            "pinyin": "Nínhǎo, bāng wǒ bànlǐ yīxià rùzhù, zhīqián tōngguò píngtái yùdìng de sān wǎn xíngzhèng dàchuángfáng, xìng Jīn.",
+            "ko": "안녕하세요, 체크인 부탁드립니다. 미리 플랫폼으로 예약한 이그제큐티브 더블룸 3박이고 성은 김입니다.",
+            "audio": "audio/ep-03/advanced/turn-1.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "金先生您好，欢迎下榻本酒店。系统里看到您是我们的常客了，今天房态比较宽裕，帮您免费升级到高层的江景套房，您看可以吗？",
+            "pinyin": "Jīn xiānsheng nínhǎo, huānyíng xiàtà běn jiǔdiàn. Xìtǒng lǐ kàndào nín shì wǒmen de chángkè le, jīntiān fángtài bǐjiào kuānyù, bāng nín miǎnfèi shēngjí dào gāocéng de jiāngjǐng tàofáng, nín kàn kěyǐ ma?",
+            "ko": "김 고객님 안녕하세요, 저희 호텔을 찾아 주셔서 감사합니다. 단골 고객님으로 확인되시고 오늘 객실 여유도 있어서 고층 리버뷰 스위트룸으로 무료 업그레이드해 드리려는데 괜찮으실까요?",
+            "audio": "audio/ep-03/advanced/turn-2.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "哎呀，那真是喜出望外了！不过我唯一在意的就是隔音，高层江景房晚上会不会风声或者车流声有点儿吵？",
+            "pinyin": "Āiya, nà zhēn shì xǐchūwàngwài le! Bùguò wǒ wéiyī zàiyì de jiù shì géyīn, gāocéng jiāngjǐngfáng wǎnshang huì bù huì fēngshēng huòzhě chēliúshēng yǒudiǎnr chǎo?",
+            "ko": "어머, 뜻밖의 행운이네요! 다만 제가 유일하게 신경 쓰는 게 방음인데, 고층 리버뷰 객실은 밤에 바람 소리나 차 소리가 좀 시끄럽진 않을까요?",
+            "audio": "audio/ep-03/advanced/turn-3.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "您尽管放心，我们整栋楼前年刚翻新过，用的都是双层中空隔音玻璃，关上窗几乎听不见外面的动静。",
+            "pinyin": "Nín jǐnguǎn fàngxīn, wǒmen zhěng dòng lóu qiánnián gāng fānxīn guò, yòng de dōu shì shuāngcéng zhōngkōng géyīn bōli, guānshàng chuāng jīhū tīng bù jiàn wàimiàn de dòngjing.",
+            "ko": "전혀 걱정 안 하셔도 됩니다. 건물 전체를 재작년에 리모델링하면서 이중 복층 방음 유리를 시공해서 창문만 닫으면 바깥 소음이 거의 안 들려요.",
+            "audio": "audio/ep-03/advanced/turn-4.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "那我就踏实了。顺便问一下，行政礼遇里的欢乐时光和洗衣额度，具体怎么使用？",
+            "pinyin": "Nà wǒ jiù tāshi le. Shùnbiàn wèn yīxià, xíngzhèng lǐyù lǐ de huānlè shíguāng hé xǐyī édù, jùtǐ zěnme shǐyòng?",
+            "ko": "그럼 안심이네요. 겸사겸사 여쭤볼게요. 이그제큐티브 혜택에 포함된 해피아워랑 세탁 크레딧은 구체적으로 어떻게 이용하면 되나요?",
+            "audio": "audio/ep-03/advanced/turn-5.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "行政酒廊在二十八楼，傍晚五点半到八点提供简餐和酒水；每天两件免费熨烫或者普通干洗，您直接把衣服放进衣柜的洗衣袋，拨内线让客房部来收就行。",
+            "pinyin": "Xíngzhèng jiǔláng zài èrshíbā lóu, bàngwǎn wǔ diǎn bàn dào bā diǎn tígōng jiǎncān hé jiǔshuǐ; měitiān liǎng jiàn miǎnfèi yùntàng huòzhě pǔtōng gānxǐ, nín zhíjiē bǎ yīfu fàngjìn yīguì de xǐyīdài, bō nèixiàn ràng kèfángbù lái shōu jiù xíng.",
+            "ko": "이그제큐티브 라운지는 28층이고, 오후 5시 반부터 8시까지 간단한 식사와 주류가 제공됩니다. 세탁은 매일 두 벌까지 무료 다림질이나 일반 드라이가 가능하니 옷장 안 세탁백에 넣고 내선으로 하우스키핑에 수거 요청하시면 돼요.",
+            "audio": "audio/ep-03/advanced/turn-6.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "服务考虑得真周到。待会儿我叫个外卖，机器人能直接送到门口吗？",
+            "pinyin": "Fúwù kǎolǜ de zhēn zhōudào. Dāihuìr wǒ jiào gè wàimài, jīqìrén néng zhíjiē sòngdào ménkǒu ma?",
+            "ko": "서비스가 참 세심하네요. 이따가 배달 음식을 시킬까 하는데 로봇이 문 앞까지 바로 배달해 주나요?",
+            "audio": "audio/ep-03/advanced/turn-7.mp3"
+          },
+          {
+            "speaker": "프런트 직원",
+            "zh": "可以的，您下单时填好房号就行，外卖一到就会由机器人无接触送达。两张房卡您收好，祝您入住愉快！",
+            "pinyin": "Kěyǐ de, nín xiàdān shí tiánhǎo fánghào jiù xíng, wàimài yī dào jiù huì yóu jīqìrén wújiēchù sòngdá. Liǎng zhāng fángkǎ nín shōuhǎo, zhù nín rùzhù yúkuài!",
+            "ko": "네, 주문하실 때 호수만 정확히 적어 주시면 음식이 도착하는 대로 로봇이 비대면으로 올려다 드립니다. 카드키 두 장 챙기시고 편안한 투숙 되세요!",
+            "audio": "audio/ep-03/advanced/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "喜出望外",
+            "pinyin": "xǐchūwàngwài",
+            "meaning": "뜻밖의 일로 매우 기쁘다",
+            "audio": "audio/ep-03/advanced/expr-1.mp3"
+          },
+          {
+            "hanzi": "尽管放心",
+            "pinyin": "jǐnguǎn fàngxīn",
+            "meaning": "마음 놓으셔도 됩니다, 전혀 걱정 마세요",
+            "audio": "audio/ep-03/advanced/expr-2.mp3"
+          },
+          {
+            "hanzi": "踏实",
+            "pinyin": "tāshi",
+            "meaning": "마음이 놓이다, 든든하다",
+            "audio": "audio/ep-03/advanced/expr-3.mp3"
+          },
+          {
+            "hanzi": "周到",
+            "pinyin": "zhōudào",
+            "meaning": "세심하다, 빈틈없다",
+            "audio": "audio/ep-03/advanced/expr-4.mp3"
+          }
+        ]
+      }
+    }
   }
 ]
