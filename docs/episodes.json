@@ -809,5 +809,280 @@
         ]
       }
     }
+  },
+  {
+    "episode": 4,
+    "date": "2026-12-30",
+    "id": "daily_hospital_cold",
+    "category": "일상",
+    "title_ko": "병원에서 감기 진료받기",
+    "title_zh": "去医院看感冒",
+    "title_pinyin": "Qù yīyuàn kàn gǎnmào",
+    "levels": {
+      "beginner": {
+        "label": "초급",
+        "badge": "HSK 3급",
+        "dialogue": [
+          {
+            "speaker": "의사",
+            "zh": "坐吧，哪儿不舒服？",
+            "pinyin": "Zuò ba, nǎr bù shūfu?",
+            "ko": "앉으세요. 어디가 불편하세요?",
+            "audio": "audio/ep-04/beginner/turn-1.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "医生，前天开始嗓子疼，一直咳嗽，还有点儿头疼。",
+            "pinyin": "Yīshēng, qiántiān kāishǐ sǎngzi téng, yīzhí késou, hái yǒudiǎnr tóuténg.",
+            "ko": "선생님, 그저께부터 목이 아프고 계속 기침이 나요. 머리도 좀 아프고요.",
+            "audio": "audio/ep-04/beginner/turn-2.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "量体温了吗？发烧不发烧？",
+            "pinyin": "Liáng tǐwēn le ma? Fāshāo bù fāshāo?",
+            "ko": "체온은 재 보셨어요? 열은 나나요?",
+            "audio": "audio/ep-04/beginner/turn-3.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "早上量了一下，三十七度八，晚上也没睡好。",
+            "pinyin": "Zǎoshang liáng le yīxià, sānshíqī dù bā, wǎnshang yě méi shuìhǎo.",
+            "ko": "아침에 재 보니까 37.8도였어요. 밤에도 잠을 잘 못 잤고요.",
+            "audio": "audio/ep-04/beginner/turn-4.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "来，张嘴我看看。嗯，嗓子有点儿红，是普通感冒。",
+            "pinyin": "Lái, zhāngzuǐ wǒ kànkan. Èn, sǎngzi yǒudiǎnr hóng, shì pǔtōng gǎnmào.",
+            "ko": "자, 입 벌려 보세요. 음, 목이 좀 부었네요. 일반 감기예요.",
+            "audio": "audio/ep-04/beginner/turn-5.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "严重吗？用打针吗？我明天还得上班呢。",
+            "pinyin": "Yánzhòng ma? Yòng dǎzhēn ma? Wǒ míngtiān hái děi shàngbān ne.",
+            "ko": "심한가요? 주사 맞아야 하나요? 내일도 출근해야 해서요.",
+            "audio": "audio/ep-04/beginner/turn-6.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "不严重，不用打针。给你开点儿药，一天三次，饭后吃。",
+            "pinyin": "Bù yánzhòng, bù yòng dǎzhēn. Gěi nǐ kāi diǎnr yào, yī tiān sāncì, fànhòu chī.",
+            "ko": "안 심해요, 주사는 안 맞아도 돼요. 약 좀 처방해 드릴 테니까 하루 세 번, 식후에 드세요.",
+            "audio": "audio/ep-04/beginner/turn-7.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "行，谢谢医生，那我先去拿药了。",
+            "pinyin": "Xíng, xièxie yīshēng, nà wǒ xiān qù náyào le.",
+            "ko": "네, 감사합니다 선생님. 그럼 약 받으러 갈게요.",
+            "audio": "audio/ep-04/beginner/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "不舒服",
+            "pinyin": "bù shūfu",
+            "meaning": "몸이 안 좋다, 불편하다",
+            "audio": "audio/ep-04/beginner/expr-1.mp3"
+          },
+          {
+            "hanzi": "咳嗽",
+            "pinyin": "késou",
+            "meaning": "기침하다",
+            "audio": "audio/ep-04/beginner/expr-2.mp3"
+          },
+          {
+            "hanzi": "发烧",
+            "pinyin": "fāshāo",
+            "meaning": "열이 나다",
+            "audio": "audio/ep-04/beginner/expr-3.mp3"
+          },
+          {
+            "hanzi": "打针",
+            "pinyin": "dǎzhēn",
+            "meaning": "주사를 맞다",
+            "audio": "audio/ep-04/beginner/expr-4.mp3"
+          }
+        ]
+      },
+      "intermediate": {
+        "label": "중급",
+        "badge": "HSK 4~5급",
+        "dialogue": [
+          {
+            "speaker": "의사",
+            "zh": "请坐，说说哪儿不舒服，持续几天了？",
+            "pinyin": "Qǐng zuò, shuōshuo nǎr bù shūfu, chíxù jǐ tiān le?",
+            "ko": "앉으세요. 어디가 어떻게 불편하신지, 며칠이나 됐는지 말씀해 보세요.",
+            "audio": "audio/ep-04/intermediate/turn-1.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "医生，前天晚上吹了点儿冷风，昨天就开始嗓子发干、咽口水都疼，夜里还断断续续地咳，浑身没劲儿。",
+            "pinyin": "Yīshēng, qiántiān wǎnshang chuī le diǎnr lěngfēng, zuótiān jiù kāishǐ sǎngzi fāgān, yàn kǒushuǐ dōu téng, yèlǐ hái duànduànxùxù de ké, húnshēn méijìnr.",
+            "ko": "선생님, 그저께 밤에 찬 바람을 좀 쐬었더니 어제부터 목이 건조하고 침 삼킬 때도 따가워요. 밤에도 자꾸 끊기듯 기침이 나오고 온몸에 기운이 없어요.",
+            "audio": "audio/ep-04/intermediate/turn-2.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "有没有发烧、流鼻涕或者肌肉酸痛？自己在家吃过什么药吗？",
+            "pinyin": "Yǒu méiyǒu fāshāo, liú bítì huòzhě jīròu suāntòng? Zìjǐ zài jiā chīguò shénme yào ma?",
+            "ko": "열이나 콧물, 근육통은 없나요? 집에서 따로 드신 약이 있으신가요?",
+            "audio": "audio/ep-04/intermediate/turn-3.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "今早量了体温三十八度一，流清鼻涕，就随便喝了两包冲剂，感觉退烧效果不太明显。",
+            "pinyin": "Jīnzǎo liáng le tǐwēn sānshíbā dù yī, liú qīng bítì, jiù suíbiàn hē le liǎng bāo chōngjì, gǎnjué tuìshāo xiàoguǒ bù tài míngxiǎn.",
+            "ko": "오늘 아침에 체온 재 보니 38.1도였고 맑은 콧물이 나요. 그냥 집에 있던 감기 가루약 두 포 타 마셨는데 해열 효과가 별로 없는 것 같아요.",
+            "audio": "audio/ep-04/intermediate/turn-4.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "张嘴发“啊”的音我看看。扁桃体有点儿肿，先去抽个血常规再做个甲流抗原吧，排查一下是普通感冒还是流感。",
+            "pinyin": "Zhāngzuǐ fā “ā” de yīn wǒ kànkan. Biǎntáotǐ yǒudiǎnr zhǒng, xiān qù chōu gè xuèchángguī zài zuò gè jiǎliú kàngyuán ba, páichá yīxià shì pǔtōng gǎnmào háishi liúgǎn.",
+            "ko": "입 벌리고 '아' 해 보세요. 편도가 좀 부었네요. 일단 기본 혈액검사랑 A형 독감 항원 검사부터 해서 일반 감기인지 독감인지 확인해 봅시다.",
+            "audio": "audio/ep-04/intermediate/turn-5.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "好的，结果大概多久能出来？我怕耽误下午开会。",
+            "pinyin": "Hǎo de, jiéguǒ dàgài duōjiǔ néng chūlái? Wǒ pà dānwu xiàwǔ kāihuì.",
+            "ko": "네, 결과는 대충 얼마나 걸릴까요? 오후 회의에 늦을까 봐서요.",
+            "audio": "audio/ep-04/intermediate/turn-6.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "二十分钟左右就能出报告，拿到直接回诊室找我，不用重新排号。另外对青霉素或者头孢类的药过敏吗？",
+            "pinyin": "Èrshí fēnzhōng zuǒyòu jiù néng chū bàogào, nádào zhíjiē huí zhěnshì zhǎo wǒ, bù yòng chóngxīn páihào. Lìngwài duì qīngméisù huòzhě tóubāolèi de yào guòmǐn ma?",
+            "ko": "20분쯤 있으면 결과지가 나오니까 받으시면 새로 접수하지 마시고 바로 진료실로 들어오세요. 참, 페니실린이나 세팔로스포린 계열 약 알레르기 있으신가요?",
+            "audio": "audio/ep-04/intermediate/turn-7.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "不过敏。那我现在就去一楼化验，一会儿把单子拿回来给您看，谢谢医生！",
+            "pinyin": "Bù guòmǐn. Nà wǒ xiànzài jiù qù yīlóu huàyàn, yīhuìr bǎ dānzi ná huílái gěi nín kàn, xièxie yīshēng!",
+            "ko": "아니요, 없어요. 그럼 지금 바로 1층 가서 검사받고 이따 결과지 들고 다시 올게요. 감사합니다 선생님!",
+            "audio": "audio/ep-04/intermediate/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "浑身没劲儿",
+            "pinyin": "húnshēn méijìnr",
+            "meaning": "온몸에 기운이 없다",
+            "audio": "audio/ep-04/intermediate/expr-1.mp3"
+          },
+          {
+            "hanzi": "排查",
+            "pinyin": "páichá",
+            "meaning": "하나씩 점검하여 감별·배제하다",
+            "audio": "audio/ep-04/intermediate/expr-2.mp3"
+          },
+          {
+            "hanzi": "耽误",
+            "pinyin": "dānwu",
+            "meaning": "지체하다, 차질을 주다",
+            "audio": "audio/ep-04/intermediate/expr-3.mp3"
+          },
+          {
+            "hanzi": "过敏",
+            "pinyin": "guòmǐn",
+            "meaning": "알레르기가 있다",
+            "audio": "audio/ep-04/intermediate/expr-4.mp3"
+          }
+        ]
+      },
+      "advanced": {
+        "label": "고급",
+        "badge": "HSK 6급",
+        "dialogue": [
+          {
+            "speaker": "의사",
+            "zh": "化验单我看了，白细胞指标基本正常，甲乙流抗原也都是阴性，属于典型的病毒性上呼吸道感染，倒不用太紧张。",
+            "pinyin": "Huàyàndān wǒ kàn le, báixìbāo zhǐbiāo jīběn zhèngcháng, jiǎ-yǐliú kàngyuán yě dōu shì yīnxìng, shǔyú diǎnxíng de bìngdúxìng shànghūxīdào gǎnrǎn, dào bù yòng tài jǐnzhāng.",
+            "ko": "검사지 확인해 봤는데 백혈구 수치는 정상 범위고 A·B형 독감 항원도 다 음성이에요. 전형적인 바이러스성 상기도 감염이라 너무 긴장하실 필요는 없습니다.",
+            "audio": "audio/ep-04/advanced/turn-1.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "听到不是流感我就松了口气！不过这两天烧虽然压下去了，咳嗽却越发厉害，尤其是半夜躺下就咳个不停，简直睡不踏实。",
+            "pinyin": "Tīngdào bù shì liúgǎn wǒ jiù sōng le kǒu qì! Bùguò zhè liǎng tiān shāo suīrán yā xiàqù le, késou què yuèfā lìhai, yóuqí shì bànyè tǎngxià jiù ké gè bù tíng, jiǎnzhí shuì bù tāshi.",
+            "ko": "독감이 아니라니 한시름 놓이네요! 그런데 요 이틀 열은 잡혔는데 기침이 갈수록 심해져요. 특히 밤에 눕기만 하면 기침이 멎질 않아서 통 잠을 못 자겠어요.",
+            "audio": "audio/ep-04/advanced/turn-2.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "病毒感染后期气道比较敏感，平躺时鼻涕倒流刺激咽喉，确实容易干咳。你咳的时候有痰吗？痰是什么颜色？",
+            "pinyin": "Bìngdú gǎnrǎn hòuqī qìdào bǐjiào mǐngǎn, píngtǎng shí bítì dàoliú cìjī yānhóu, quèshí róngyì gānké. Nǐ ké de shíhou yǒu tán ma? Tán shì shénme yánsè?",
+            "ko": "바이러스 감염 후반에는 기도가 예민해지고, 똑바로 누우면 콧물이 목 뒤로 넘어가 인후를 자극해서 마른기침이 잦아져요. 기침할 때 가래가 나오나요? 색깔은 어때요?",
+            "audio": "audio/ep-04/advanced/turn-3.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "基本上是干咳，偶尔早上起来有一点儿白痰。网上好多人说吃点儿消炎药好得快，我需不需要配点儿抗生素？",
+            "pinyin": "Jīběnshàng shì gānké, ǒu'ěr zǎoshang qǐlái yǒu yīdiǎnr báitán. Wǎngshàng hǎoduō rén shuō chī diǎnr xiāoyányào hǎo de kuài, wǒ xū bù xūyào pèi diǎnr kàngshēngsù?",
+            "ko": "대체로 마른기침이고 가끔 아침에 일어날 때 하얀 가래가 조금 나와요. 인터넷에 보니까 항생제 먹으면 빨리 낫는다던데 저도 처방받아야 할까요?",
+            "audio": "audio/ep-04/advanced/turn-4.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "千万别盲目用抗生素！抗生素只对细菌感染管用，对病毒压根儿没效，乱吃反而容易产生耐药性。咱们得对症下药。",
+            "pinyin": "Qiānwàn bié mángmù yòng kàngshēngsù! Kàngshēngsù zhǐ duì xìjūn gǎnrǎn guǎnyòng, duì bìngdú yāgēnr méi xiào, luàn chī fǎn'ér róngyì chǎnshēng nàiyàoxìng. Zánmen děi duìzhèng xiàyào.",
+            "ko": "절대 무작정 항생제 드시면 안 돼요! 항생제는 세균 감염에만 듣고 바이러스에는 아예 소용이 없어서, 함부로 먹으면 내성만 생깁니다. 증상에 딱 맞는 약을 써야 해요.",
+            "audio": "audio/ep-04/advanced/turn-5.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "怪不得之前吃过一次也没见好转，差点儿走弯路了。那医生您帮我开点儿对症缓解的药吧，最好别太让人犯困，白天还得处理工作。",
+            "pinyin": "Guàibude zhīqián chīguò yī cì yě méi jiàn hǎozhuǎn, chàdiǎnr zǒu wānlù le. Nà yīshēng nín bāng wǒ kāi diǎnr duìzhèng huǎnjiě de yào ba, zuìhǎo bié tài ràng rén fànkùn, báitiān hái děi chǔlǐ gōngzuò.",
+            "ko": "어쩐지 예전에 한 번 먹었을 때도 별 차도가 없더라니, 하마터면 헛수고할 뻔했네요. 그럼 증상 완화되는 약으로 처방해 주시되, 낮에 일해야 하니 덜 졸린 걸로 부탁드려요.",
+            "audio": "audio/ep-04/advanced/turn-6.mp3"
+          },
+          {
+            "speaker": "의사",
+            "zh": "行，我给你开一款不含嗜睡成分的止咳糖浆和清咽含片，再备一盒布洛芬应急，体温超过三十八度五再吃。记住多喝温水，少熬夜，别硬扛。",
+            "pinyin": "Xíng, wǒ gěi nǐ kāi yī kuǎn bù hán shìshuì chéngfèn de zhǐké tángjiāng hé qīngyān hánpiàn, zài bèi yī hé bùluòfēn yìngjí, tǐwēn chāoguò sānshíbā dù wǔ zài chī. Jìzhù duō hē wēnshuǐ, shǎo áoyè, bié yìngkáng.",
+            "ko": "네, 졸음 유발 성분이 없는 기침 시럽이랑 목 캔디형 트로키 처방해 드릴게요. 비상용 이부프로펜도 한 통 넣어 드리니 38.5도 넘을 때만 드세요. 따뜻한 물 자주 마시고 밤새우지 마시고요, 무리해서 버티지 마세요.",
+            "audio": "audio/ep-04/advanced/turn-7.mp3"
+          },
+          {
+            "speaker": "환자",
+            "zh": "特别感谢医生，讲得太透彻了！要是过个三五天还没完全消停，我再来复诊。",
+            "pinyin": "Tèbié gǎnxiè yīshēng, jiǎng de tài tòuchè le! Yàoshi guò gè sānwǔ tiān hái méi wánquán xiāoting, wǒ zài lái fùzhěn.",
+            "ko": "정말 감사합니다 선생님, 속 시원하게 잘 설명해 주셨어요! 한 서너 날 지나도 완전히 안 가라앉으면 다시 재진 받으러 올게요.",
+            "audio": "audio/ep-04/advanced/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "松了口气",
+            "pinyin": "sōng le kǒu qì",
+            "meaning": "안도의 한숨을 쉬다, 한시름 놓다",
+            "audio": "audio/ep-04/advanced/expr-1.mp3"
+          },
+          {
+            "hanzi": "对症下药",
+            "pinyin": "duìzhèng xiàyào",
+            "meaning": "증상에 맞는 처방을 하다, 원인에 맞춰 해결하다",
+            "audio": "audio/ep-04/advanced/expr-2.mp3"
+          },
+          {
+            "hanzi": "走弯路",
+            "pinyin": "zǒu wānlù",
+            "meaning": "돌아가다, 시행착오를 겪다",
+            "audio": "audio/ep-04/advanced/expr-3.mp3"
+          },
+          {
+            "hanzi": "硬扛",
+            "pinyin": "yìngkáng",
+            "meaning": "억지로 버티다, 무리해서 참다",
+            "audio": "audio/ep-04/advanced/expr-4.mp3"
+          }
+        ]
+      }
+    }
   }
 ]

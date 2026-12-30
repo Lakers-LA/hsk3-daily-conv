@@ -1,12 +1,13 @@
 {
-  "episode": 3,
+  "episode": 4,
   "sent_topic_ids": [
     "travel_immigration",
     "daily_cafe_order",
-    "travel_hotel_checkin"
+    "travel_hotel_checkin",
+    "daily_hospital_cold"
   ],
-  "last_published_date": "2026-12-28",
-  "updated_at": "2026-12-28T12:25:28.688503+09:00",
+  "last_published_date": "2026-12-30",
+  "updated_at": "2026-12-30T12:46:39.908796+09:00",
   "records": [
     {
       "episode": 1,
@@ -31,6 +32,14 @@
       "category": "여행",
       "title_ko": "호텔 체크인",
       "title_zh": "办理酒店入住"
+    },
+    {
+      "episode": 4,
+      "date": "2026-12-30",
+      "topic_id": "daily_hospital_cold",
+      "category": "일상",
+      "title_ko": "병원에서 감기 진료받기",
+      "title_zh": "去医院看感冒"
     }
   ]
 }
