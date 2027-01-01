@@ -1084,5 +1084,280 @@
         ]
       }
     }
+  },
+  {
+    "episode": 5,
+    "date": "2027-01-01",
+    "id": "travel_restaurant_order",
+    "category": "여행",
+    "title_ko": "식당에서 음식 주문하기",
+    "title_zh": "在餐厅点菜",
+    "title_pinyin": "Zài cāntīng diǎncài",
+    "levels": {
+      "beginner": {
+        "label": "초급",
+        "badge": "HSK 3급",
+        "dialogue": [
+          {
+            "speaker": "직원",
+            "zh": "欢迎光临，几位呀？",
+            "pinyin": "Huānyíng guānglín, jǐ wèi ya?",
+            "ko": "어서 오세요, 몇 분이세요?",
+            "audio": "audio/ep-05/beginner/turn-1.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "两位，坐靠窗那边行吗？",
+            "pinyin": "Liǎng wèi, zuò kàochuāng nàbiān xíng ma?",
+            "ko": "두 명이요. 저기 창가 자리 앉아도 될까요?",
+            "audio": "audio/ep-05/beginner/turn-2.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "可以，这边坐。扫桌上的码点单就行。",
+            "pinyin": "Kěyǐ, zhèbiān zuò. Sǎo zhuōshang de mǎ diǎndān jiù xíng.",
+            "ko": "네, 이쪽으로 앉으세요. 테이블 위 QR코드 찍어서 주문하시면 돼요.",
+            "audio": "audio/ep-05/beginner/turn-3.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "你好，你们这儿什么菜比较推荐？",
+            "pinyin": "Nǐ hǎo, nǐmen zhèr shénme cài bǐjiào tuījiàn?",
+            "ko": "저기요, 여기 어떤 메뉴가 제일 괜찮아요?",
+            "audio": "audio/ep-05/beginner/turn-4.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "宫保鸡丁和麻婆豆腐点的人最多。你们能吃辣吗？",
+            "pinyin": "Gōngbǎo Jīdīng hé Mápó Dòufu diǎn de rén zuì duō. Nǐmen néng chī là ma?",
+            "ko": "궁바오지딩이랑 마파두부를 제일 많이 시키세요. 매운 거 잘 드세요?",
+            "audio": "audio/ep-05/beginner/turn-5.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "微辣就行，不要香菜。麻烦再加点儿水吧。",
+            "pinyin": "Wēilà jiù xíng, bù yào xiāngcài. Máfan zài jiā diǎnr shuǐ ba.",
+            "ko": "조금만 맵게 해 주시고 고수는 빼 주세요. 물도 좀 더 부탁드릴게요.",
+            "audio": "audio/ep-05/beginner/turn-6.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "行，微辣、不要香菜。主食要米饭吗？",
+            "pinyin": "Xíng, wēilà, bù yào xiāngcài. Zhǔshí yào mǐfàn ma?",
+            "ko": "네, 덜 맵게, 고수 빼고요. 밥도 드릴까요?",
+            "audio": "audio/ep-05/beginner/turn-7.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "要，来两碗米饭，先这些吧，谢谢！",
+            "pinyin": "Yào, lái liǎng wǎn mǐfàn, xiān zhèxiē ba, xièxie!",
+            "ko": "네, 공깃밥 두 개 주세요. 일단 이것만 시킬게요, 감사합니다!",
+            "audio": "audio/ep-05/beginner/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "扫码点单",
+            "pinyin": "sǎomǎ diǎndān",
+            "meaning": "QR코드로 주문하다",
+            "audio": "audio/ep-05/beginner/expr-1.mp3"
+          },
+          {
+            "hanzi": "微辣就行",
+            "pinyin": "wēilà jiù xíng",
+            "meaning": "약간만 맵게 해 주세요",
+            "audio": "audio/ep-05/beginner/expr-2.mp3"
+          },
+          {
+            "hanzi": "不要香菜",
+            "pinyin": "bù yào xiāngcài",
+            "meaning": "고수는 빼 주세요",
+            "audio": "audio/ep-05/beginner/expr-3.mp3"
+          },
+          {
+            "hanzi": "先这些",
+            "pinyin": "xiān zhèxiē",
+            "meaning": "일단 이것만 시킬게요",
+            "audio": "audio/ep-05/beginner/expr-4.mp3"
+          }
+        ]
+      },
+      "intermediate": {
+        "label": "중급",
+        "badge": "HSK 4~5급",
+        "dialogue": [
+          {
+            "speaker": "직원",
+            "zh": "您好，请问有提前预约或者取号吗？两位的话，里面刚好空出来一张卡座。",
+            "pinyin": "Nínhǎo, qǐngwèn yǒu tíqián yùyuē huòzhě qǔhào ma? Liǎng wèi dehuà, lǐmiàn gānghǎo kōng chūlái yī zhāng kǎzuò.",
+            "ko": "안녕하세요, 미리 예약하셨거나 대기 번호표 뽑으셨나요? 두 분이시면 마침 안쪽에 부스석 하나가 막 비었어요.",
+            "audio": "audio/ep-05/intermediate/turn-1.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "运气真好，我们本来还以为周末晚上得排长队呢！卡座挺宽敞的，就坐那儿吧。",
+            "pinyin": "Yùnqi zhēn hǎo, wǒmen běnlái hái yǐwéi zhōumò wǎnshang děi pái chángduì ne! Kǎzuò tǐng kuānchang de, jiù zuò nàr ba.",
+            "ko": "운이 정말 좋네요, 주말 저녁이라 한참 줄 서야 할 줄 알았거든요! 부스석이 넓어서 좋네요, 거기로 앉을게요.",
+            "audio": "audio/ep-05/intermediate/turn-2.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "这边请。现在扫码点餐，新会员还能领一张免费饮品券，有不明白的随时叫我。",
+            "pinyin": "Zhèbiān qǐng. Xiànzài sǎomǎ diǎncān, xīn huìyuán hái néng lǐng yī zhāng miǎnfèi yǐnpǐnquàn, yǒu bù míngbai de suíshí jiào wǒ.",
+            "ko": "이쪽으로 오세요. QR 찍고 주문하시면 되고, 신규 회원 가입하시면 무료 음료 쿠폰도 받으실 수 있어요. 궁금한 점 있으면 언제든 불러 주세요.",
+            "audio": "audio/ep-05/intermediate/turn-3.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "麻烦问一下，你们的招牌毛血旺分量大不大？我们两个人再配两个家常菜够吃吗？",
+            "pinyin": "Máfan wèn yīxià, nǐmen de zhāopái máoxuèwàng fènliàng dà bù dà? Wǒmen liǎng gè rén zài pèi liǎng gè jiāchángcài gòu chī ma?",
+            "ko": "하나만 여쭤볼게요, 여기 시그니처 마오쉐왕 양이 많은 편인가요? 둘이서 여기에 가정식 요리 두 개 더 시키면 적당할까요?",
+            "audio": "audio/ep-05/intermediate/turn-4.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "毛血旺分量挺足的，两个人点一份那个，再加一个清炒时蔬和一份凉菜就差不多了，点多了怕你们吃不完浪费。",
+            "pinyin": "Máoxuèwàng fènliàng tǐng zú de, liǎng gè rén diǎn yī fèn nàge, zài jiā yī gè qīngchǎo shíshū hé yī fèn liángcài jiù chàbuduō le, diǎn duō le pà nǐmen chī bù wán làngfèi.",
+            "ko": "마오쉐왕 양이 꽤 푸짐해요. 두 분이시면 그거 하나에 제철 채소 볶음이랑 냉채 하나 정도 추가하시면 딱 맞을 거예요. 더 시키시면 남기실까 봐요.",
+            "audio": "audio/ep-05/intermediate/turn-5.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "说得对，那就按您推荐的点！不过我朋友不太能吃辣，毛血旺可以做成微辣少油吗？另外千万别放香菜和葱花。",
+            "pinyin": "Shuō de duì, nà jiù àn nín tuījiàn de diǎn! Bùguò wǒ péngyou bù tài néng chī là, máoxuèwàng kěyǐ zuòchéng wēilà shǎoyóu ma? Lìngwài qiānwàn bié fàng xiāngcài hé cōnghuā.",
+            "ko": "말씀이 맞네요, 그럼 추천해 주신 대로 시킬게요! 다만 제 친구가 매운 걸 잘 못 먹어서 마오쉐왕은 덜 맵고 기름 적게 해 주실 수 있나요? 고수랑 쪽파도 꼭 빼 주세요.",
+            "audio": "audio/ep-05/intermediate/turn-6.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "没问题，您在下单页面的备注栏里勾选一下，我也口头跟后厨交代一声。需要现在就上两杯柠檬水解辣吗？",
+            "pinyin": "Méi wèntí, nín zài xiàdān yèmiàn de bèizhùlán lǐ gōuxuǎn yīxià, wǒ yě kǒutóu gēn hòuchú jiāodài yī shēng. Xūyào xiànzài jiù shàng liǎng bēi níngméngshuǐ jiělà ma?",
+            "ko": "물론이죠, 주문 화면 요청사항에 체크해 주시면 저도 주방에 말로 한 번 더 전해 둘게요. 매운맛 가시게 레몬수 두 잔 지금 바로 갖다드릴까요?",
+            "audio": "audio/ep-05/intermediate/turn-7.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "太贴心了，先上水吧，菜品等齐了或者做好一道上一道都行，辛苦了！",
+            "pinyin": "Tài tiēxīn le, xiān shàng shuǐ ba, càipǐn děng qí le huòzhě zuòhǎo yī dào shàng yī dào dōu xíng, xīnkǔ le!",
+            "ko": "정말 세심하시네요, 물 먼저 주시고요. 음식은 되는 대로 바로바로 내어 주셔도 상관없어요. 감사합니다!",
+            "audio": "audio/ep-05/intermediate/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "卡座",
+            "pinyin": "kǎzuò",
+            "meaning": "부스석, 소파 좌석",
+            "audio": "audio/ep-05/intermediate/expr-1.mp3"
+          },
+          {
+            "hanzi": "分量挺足",
+            "pinyin": "fènliàng tǐng zú",
+            "meaning": "양이 꽤 푸짐하다",
+            "audio": "audio/ep-05/intermediate/expr-2.mp3"
+          },
+          {
+            "hanzi": "交代一声",
+            "pinyin": "jiāodài yī shēng",
+            "meaning": "한마디 전해 두다, 당부하다",
+            "audio": "audio/ep-05/intermediate/expr-3.mp3"
+          },
+          {
+            "hanzi": "贴心",
+            "pinyin": "tiēxīn",
+            "meaning": "세심하다, 배려 깊다",
+            "audio": "audio/ep-05/intermediate/expr-4.mp3"
+          }
+        ]
+      },
+      "advanced": {
+        "label": "고급",
+        "badge": "HSK 6급",
+        "dialogue": [
+          {
+            "speaker": "직원",
+            "zh": "两位里面请！今晚包间满客了，大堂靠窗这桌视野最好，灯光也不刺眼，您看合不合心意？",
+            "pinyin": "Liǎng wèi lǐmiàn qǐng! Jīnwǎn bāojiān mǎnkè le, dàtáng kàochuāng zhè zhuō shìyě zuì hǎo, dēngguāng yě bù cìyǎn, nín kàn hé bù hé xīnyì?",
+            "ko": "두 분 안쪽으로 모실게요! 오늘 저녁 룸은 만석인데 홀 창가 쪽 이 테이블이 전망도 가장 좋고 조명도 은은해서 편하실 거예요. 마음에 드시나요?",
+            "audio": "audio/ep-05/advanced/turn-1.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "很雅致，就这儿吧。久仰你们家本帮菜的大名，网上口碑一直居高不下，今天专门慕名而来，总算排上号了。",
+            "pinyin": "Hěn yǎzhì, jiù zhèr ba. Jiǔyǎng nǐmen jiā Běnbāngcài de dàmíng, wǎngshàng kǒubēi yīzhí jūgāo bù xià, jīntiān zhuānmén mùmíng ér lái, zǒngsuàn páishàng hào le.",
+            "ko": "분위기가 아주 단정하네요, 여기로 할게요. 이 집 상하이 본방 요리가 유명하다고 익히 들었어요. 온라인 평도 워낙 좋아서 일부러 찾아왔는데 드디어 자리 잡았네요.",
+            "audio": "audio/ep-05/advanced/turn-2.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "谢谢您赏光！那您可得尝尝咱们的招牌响油鳝丝和红烧肉，都是老师傅现炒现焖的，讲究的就是那口锅气和浓油赤酱。",
+            "pinyin": "Xièxie nín shǎngguāng! Nà nín kě děi chángchang zánmen de zhāopái xiǎngyóu shànsī hé hóngshāoròu, dōu shì lǎoshīfu xiànchǎo xiànmèn de, jiǎngjiu de jiù shì nà kǒu guōqì hé nóngyóu chìjiàng.",
+            "ko": "찾아 주셔서 감사합니다! 그럼 저희 대표 메뉴인 장어볶음이랑 동파육 스타일 홍샤오러우는 꼭 드셔 보셔야죠. 베테랑 셰프가 바로 볶고 졸여 내서 불향이랑 진한 감칠맛이 일품입니다.",
+            "audio": "audio/ep-05/advanced/turn-3.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "听着就让人垂涎欲滴了！不过这两道菜口味都偏厚重，能不能帮我们搭一道清爽解腻的汤或者应季素菜，平衡一下口感？",
+            "pinyin": "Tīngzhe jiù ràng rén chuíxián yùdī le! Bùguò zhè liǎng dào cài kǒuwèi dōu piān hòuzhòng, néng bù néng bāng wǒmen dā yī dào qīngshuǎng jiěnì de tāng huòzhě yìngjì sùcài, pínghéng yīxià kǒugǎn?",
+            "ko": "듣기만 해도 군침이 도네요! 다만 두 요리 다 맛이 꽤 진한 편이니, 느끼함을 잡아 줄 담백한 국물이나 제철 나물 요리 하나 추천해서 균형을 맞춰 주실 수 있을까요?",
+            "audio": "audio/ep-05/advanced/turn-4.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "您真懂行！现在正好是春笋上市的季节，配一盅腌笃鲜再合适不过了，汤鲜味美还不油腻；素菜的话，清炒马兰头也特别受老食客欢迎。",
+            "pinyin": "Nín zhēn dǒngháng! Xiànzài zhènghǎo shì chūnsǔn shàngshì de jìjié, pèi yī zhōng yāndǔxiān zài héshì bùguò le, tāng xiān wèi měi hái bù yóunì; sùcài dehuà, qīngchǎo mǎlántóu yě tèbié shòu lǎoshíkè huānyíng.",
+            "ko": "역시 미식가시네요! 마침 봄 죽순이 제철이라 옌두셴(죽순 돼지고기 맑은 탕) 한 그릇 곁들이시면 더할 나위 없어요. 국물이 진하면서도 깔끔하거든요. 채소 요리는 마란터우 볶음이 단골분들께 특히 인기예요.",
+            "audio": "audio/ep-05/advanced/turn-5.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "妥了，就按您这套搭配来！顺便提醒一下，我同行朋友对花生轻微过敏，炒菜和蘸料里一定帮我们避开。",
+            "pinyin": "Tuǒ le, jiù àn nín zhè tào dāpèi lái! Shùnbiàn tíxǐng yīxià, wǒ tóngxíng péngyou duì huāshēng qīngwēi guòmǐn, chǎocài hé zhànliào lǐ yīdìng bāng wǒmen bìkāi.",
+            "ko": "좋습니다, 말씀하신 구성 그대로 주문할게요! 한 가지 미리 말씀드리면 같이 온 친구가 땅콩 알레르기가 약간 있어서 조리할 때나 소스에서 꼭 빼 주셔야 해요.",
+            "audio": "audio/ep-05/advanced/turn-6.mp3"
+          },
+          {
+            "speaker": "직원",
+            "zh": "收到，我马上在点单系统里标红加急备注，亲自去灶台叮嘱厨师单锅清理后再炒，绝不含糊。",
+            "pinyin": "Shōudào, wǒ mǎshàng zài diǎndān xìtǒng lǐ biāohóng jiājí bèizhù, qīnzì qù zàotái dīngzhǔ chúshī dānguō qīnglǐ hòu zài chǎo, jué bù hánhu.",
+            "ko": "알겠습니다. 바로 주문 시스템에 빨간색 강조 메모 남겨 두고, 제가 직접 주방에 가서 팬 새로 닦고 조리해 달라고 신신당부할게요. 절대 대충 넘기지 않겠습니다.",
+            "audio": "audio/ep-05/advanced/turn-7.mp3"
+          },
+          {
+            "speaker": "손님",
+            "zh": "你们这儿细节做得太到位了，怪不得食客都赞不绝口。先上一壶龙井茶润润嗓子吧，麻烦您了！",
+            "pinyin": "Nǐmen zhèr xìjié zuò de tài dàowèi le, guàibude shíkè dōu zànbùjuékǒu. Xiān shàng yī hú Lóngjǐngchá rùnrun sǎngzi ba, máfan nín le!",
+            "ko": "디테일 하나하나 정말 완벽하네요. 어쩐지 손님마다 극찬을 아끼지 않더라니! 목 좀 축이게 용정차 한 주전자 먼저 부탁드릴게요.",
+            "audio": "audio/ep-05/advanced/turn-8.mp3"
+          }
+        ],
+        "expressions": [
+          {
+            "hanzi": "慕名而来",
+            "pinyin": "mùmíng ér lái",
+            "meaning": "명성을 듣고 찾아오다",
+            "audio": "audio/ep-05/advanced/expr-1.mp3"
+          },
+          {
+            "hanzi": "再合适不过",
+            "pinyin": "zài héshì bùguò",
+            "meaning": "더할 나위 없이 딱 알맞다",
+            "audio": "audio/ep-05/advanced/expr-2.mp3"
+          },
+          {
+            "hanzi": "绝不含糊",
+            "pinyin": "jué bù hánhu",
+            "meaning": "결코 어물쩍 넘기지 않다, 철저히 처리하다",
+            "audio": "audio/ep-05/advanced/expr-3.mp3"
+          },
+          {
+            "hanzi": "赞不绝口",
+            "pinyin": "zànbùjuékǒu",
+            "meaning": "입에 침이 마르도록 칭찬하다, 극찬하다",
+            "audio": "audio/ep-05/advanced/expr-4.mp3"
+          }
+        ]
+      }
+    }
   }
 ]

@@ -1,13 +1,14 @@
 {
-  "episode": 4,
+  "episode": 5,
   "sent_topic_ids": [
     "travel_immigration",
     "daily_cafe_order",
     "travel_hotel_checkin",
-    "daily_hospital_cold"
+    "daily_hospital_cold",
+    "travel_restaurant_order"
   ],
-  "last_published_date": "2026-12-30",
-  "updated_at": "2026-12-30T12:46:39.908796+09:00",
+  "last_published_date": "2027-01-01",
+  "updated_at": "2027-01-01T13:05:59.450798+09:00",
   "records": [
     {
       "episode": 1,
@@ -40,6 +41,14 @@
       "category": "일상",
       "title_ko": "병원에서 감기 진료받기",
       "title_zh": "去医院看感冒"
+    },
+    {
+      "episode": 5,
+      "date": "2027-01-01",
+      "topic_id": "travel_restaurant_order",
+      "category": "여행",
+      "title_ko": "식당에서 음식 주문하기",
+      "title_zh": "在餐厅点菜"
     }
   ]
 }
